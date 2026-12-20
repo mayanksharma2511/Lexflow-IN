@@ -54,7 +54,10 @@ def data(tmp_path):
     raw.mkdir()
     for i, text in texts.items():
         (raw / f"{i}.txt").write_bytes(text.encode())
-    by_user = {u: {i: [annotation(u, t, random_labels(rng, t))] for i, t in texts.items()} for u in (1, 2)}
+    first = {i: random_labels(rng, t) for i, t in texts.items()}
+    # The second annotator agrees with about half of the first one's labels and adds others
+    second = {i: [x for x in first[i] if rng.random() < 0.5] + random_labels(rng, t)[:2] for i, t in texts.items()}
+    by_user = {u: {i: [annotation(u, t, labels[i])] for i, t in texts.items()} for u, labels in ((1, first), (2, second))}
     both = {i: by_user[1][i] + by_user[2][i] for i in IDS}
     paths = {"raw": raw, "passages": tmp_path / "passages", "spans": tmp_path / "spans"}
     for u in (1, 2):

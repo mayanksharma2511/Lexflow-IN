@@ -15,8 +15,9 @@ are used. Contracts labelled by only one annotator are left out and listed.
 Kappa is computed for two units. In each, both annotators answer yes or no for every item and clause type:
 
 - contract: does the contract contain the type?
-- passage: does any labelled span of the type overlap the passage, by at least one character? The rule for passages is
-  in passage_boundaries.py.
+- passage: does any labelled span of the type match the passage, i.e. overlap it by at least half of the shorter of the
+  two? This is the CUAD evaluation's own function (_overlaps in backend/evaluation/cuad_eval.py). The rule for
+  passages is in passage_boundaries.py.
 
 Both are always reported, and neither is marked as the primary one: the team chooses that (annotation guide, section
 5, question 7).
@@ -36,6 +37,7 @@ from passage_boundaries import PASSAGES_DIR
 from strip_ls_export import text_hash
 
 from app.services.ai.clause_classifier import passages
+from evaluation.cuad_eval import _overlaps
 
 UNITS = ("contract", "passage")
 
@@ -117,8 +119,8 @@ def decisions(contract: dict, types: list[str], unit: str) -> np.ndarray:
     gold = contract["gold"]
     if unit == "contract":
         return np.array([[bool(gold.get(t)) for t in types]])
-    return np.array([[any(s < end and start < e for s, e in gold.get(t, [])) for t in types]
-                     for start, end in contract["passages"]], dtype=bool).reshape(-1, len(types))
+    return np.array([[any(_overlaps(p, span) for span in gold.get(t, [])) for t in types]
+                     for p in contract["passages"]], dtype=bool).reshape(-1, len(types))
 
 
 def agreement(one: dict, two: dict, unit: str) -> dict:

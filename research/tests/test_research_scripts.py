@@ -19,6 +19,7 @@ import transfer_eval
 from sklearn.metrics import cohen_kappa_score
 
 from app.services.ai.prompts import CLAUSE_TYPES
+from evaluation import cuad_eval
 from evaluation.cuad_eval import DATA_FILE, load_contracts
 
 A = "TEST FIXTURE alpha alpha alpha alpha alpha alpha."
@@ -127,13 +128,20 @@ def test_agreement_depends_on_unit(tmp_path):
     assert "| Audit Rights | 4 | 0 | 0 | 0 | 100% | undefined |" in text
 
 
-def test_any_overlap_labels_a_passage(tmp_path):
-    touching = (FIRST[1] - 1, SECOND[0])  # the last letter of the first passage and the gap after it
-    crossing = (FIRST[1] - 1, SECOND[0] + 1)
-    one, two = exports(tmp_path, [task("FIXTURE-1", [("Insurance", touching)])], [task("FIXTURE-1", [("Insurance", crossing)])])
+def test_passage_unit_uses_the_cuad_overlap_rule(tmp_path):
+    assert kappa._overlaps is cuad_eval._overlaps
+    half = len(B) // 2
+    spans = {
+        "one character into the next passage": ((FIRST[0], SECOND[0] + 1), [True, False]),
+        "just under half of the next passage": ((FIRST[0], SECOND[0] + half - 1), [True, False]),
+        "half of the next passage": ((FIRST[0], SECOND[0] + len(B) - half), [True, True]),
+        "a short span inside one passage": ((SECOND[0] + 5, SECOND[0] + 12), [False, True]),
+    }
     j = common.incontract_types().index("Insurance")
-    used = [kappa.decisions(x["FIXTURE-1"], common.incontract_types(), "passage")[:, j].tolist() for x in (one, two)]
-    assert used == [[True, False], [True, True]]
+    for name, (span, expected) in spans.items():
+        labelled = [task("FIXTURE-1", [("Insurance", span)])]
+        one, _ = exports(tmp_path, labelled, labelled)
+        assert kappa.decisions(one["FIXTURE-1"], common.incontract_types(), "passage")[:, j].tolist() == expected, name
 
 
 def test_agreement_needs_the_same_contracts(tmp_path):
