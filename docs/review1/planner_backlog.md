@@ -21,7 +21,7 @@ Sprint 1: 20 Dec 2026 – 5 Jan 2027. All Review 1 work is finished by 5 Jan; 6�
 
 | ID | User story | Acceptance criteria | Priority | Sprint |
 |---|---|---|---|---|
-| US2.1 | As a researcher, I want the CUAD clause classifier retrained in a recorded run, so that the baseline used in this project is reproducible. | Training run via `record_run.py`; model file and CUAD test metrics saved in `research/results/`. | Must | 1 |
+| US2.1 | As a researcher, I want the CUAD clause classifier trained in a recorded run, so that the baseline used in this project is reproducible. | Training run via `record_run.py`; model file and CUAD test metrics saved in `research/results/`. | Must | 1 |
 | US2.2 | As a researcher, I want the energy and carbon of the training run measured, so that the sustainability requirement is met. | CodeCarbon installed; one training run logged with its emissions file. | Must | 1 |
 | US2.3 | As a researcher, I want a mapping between CUAD types and InContract types, so that only comparable types are evaluated. | Mapping file lists which types are shared, CUAD-only and India-only, with a reason for each. | Must | 1 |
 | US2.4 | As a researcher, I want the CUAD-trained classifier evaluated on labelled Indian contracts, so that the drop in recall per clause type is measured. | Script uses the same matching rule as the CUAD evaluation; reports recall per shared type; recorded run. | Must | 1 |
@@ -57,7 +57,7 @@ Sprint 1: 20 Dec 2026 – 5 Jan 2027. All Review 1 work is finished by 5 Jan; 6�
 | Task | User story | Owner | Planned dates |
 |---|---|---|---|
 | Set up MS Planner board and OneNote stand-up notebook | — | Both | 20–21 Dec |
-| Retrain CUAD classifier with record_run + CodeCarbon | US2.1, US2.2 | Mayank | 20–21 Dec |
+| Train CUAD classifier with record_run + CodeCarbon | US2.1, US2.2 | Mayank | 20–21 Dec |
 | Collect public contracts (lender agreement formats, SEC EDGAR exhibits) | US1.1 | Pranshu | 20–25 Dec |
 | Collect consented contracts from family and friends; anonymise | US1.1, US1.2 | Pranshu (Mayank helps) | 20–25 Dec |
 | Decide the 7 open questions; finalise guide v1.0 | US1.3 | Both | 20–22 Dec |

@@ -1,4 +1,4 @@
-"""Retrain the CUAD clause classifier, measure its training energy, and score it on CUAD's test contracts.
+"""Train the CUAD clause classifier, measure its training energy, and score it on CUAD's test contracts.
 
 Run from backend/:
 
