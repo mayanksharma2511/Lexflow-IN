@@ -16,10 +16,10 @@ Guide: Dr. V. S. Saranya. Course 21CSP401L. Assessed on **RRL** (Research Readin
 - LexFlow existed before as Mayank's resume project; the guide approved reusing it. Each review shows only the progress that review requires. Do not claim the system is "ready". GitHub is not linked in review materials.
 - The CUAD results already in `README.md` / `backend/evaluation/results/` are from the earlier prototype. They are not presented as major-project results. Sprint 1 re-runs anything it reports.
 
-## Research summary (from Review 0, 31 Oct 2026)
+## Research summary (from Review 0, 31 Oct 2026; InContract scope updated 20 Dec 2026)
 - Title: "LexFlow: Grounded Hybrid Clause Extraction and Risk Flagging for Indian Legal Contracts".
-- Novelty (state narrowly): (1) InContract — a span-level clause-type corpus of **real** Indian contracts with inter-annotator agreement; (2) first measurement found of how US-trained (CUAD) clause extractors transfer to Indian contracts; (3) hybrid LLM + classifier extraction with every quote verified, evaluated on held-out Indian contracts and a user study. The techniques are not new.
-- Objectives / epics: E1 InContract corpus (150+ contracts, 20 clause types incl. 6 India-specific, Cohen's kappa ≥ 0.7); E2 US→India transfer study; E3 grounded hybrid pipeline (≥85% recall, ≤5% unverified findings); E4 web app + user study (20+ people); E5 publication (target: Artificial Intelligence and Law, Springer, Q1).
+- Novelty (state narrowly): (1) InContract — a span-level clause-type corpus of **real** Indian lending, corporate and government agreements from public sources, with inter-annotator agreement; (2) first measurement found of how US-trained (CUAD) clause extractors transfer to Indian contracts; (3) hybrid LLM + classifier extraction with every quote verified, evaluated on held-out Indian contracts and a user study. The techniques are not new.
+- Objectives / epics: E1 InContract corpus (Indian lending, corporate and government agreements from public sources; 150+ contracts, 20 clause types incl. 6 India-specific, Cohen's kappa ≥ 0.7); E2 US→India transfer study; E3 grounded hybrid pipeline (≥85% recall, ≤5% unverified findings); E4 web app + user study (20+ people); E5 publication (target: Artificial Intelligence and Law, Springer, Q1).
 - India-specific clause types: lock-in period; security deposit and refund; notice period; stamp duty and registration; arbitration seat and jurisdiction; Indian governing law.
 - Base paper: Carneiro-Diaz, Grille-Zallas, Lage-Etchart, "Automated legal analysis of rental contract clauses using large language models," SoftwareX vol. 31, 102337, 2025 (Scopus). doi:10.1016/j.softx.2025.102337.
 - SDG 16.3 (primary), 11.1, 8.8, 10.2.
@@ -28,7 +28,7 @@ Guide: Dr. V. S. Saranya. Course 21CSP401L. Assessed on **RRL** (Research Readin
 Deliverables: epics + researcher user stories in MS Planner; Sprint 1 plan; daily scrum reports (OneNote); architecture doc (HLD + LLD with legends); functional doc (module inputs/processing/outputs); demo of 1–2 implemented epics with preliminary results; functional test cases + result analysis; sprint retrospective; RRL declaration with evidence; initial research article (IEEE format); carbon tool installed with one logged run (planned: CodeCarbon); Project Handbook; signed Project Validation Form.
 
 Sprint 1 scope:
-- **E1 InContract v0.1** (owner: Pranshu): collect 40–60 real public contracts (20–25 Dec), annotation guide, Label Studio labelling, double-annotate a shared subset, compute Cohen's kappa.
+- **E1 InContract v0.1** (owner: Pranshu): collect 40–60 real Indian lending, corporate and government agreements from public sources (20–25 Dec), annotation guide, Label Studio labelling, double-annotate a shared subset, compute Cohen's kappa.
 - **E2 Transfer study** (owner: Mayank): train the CUAD classifier, evaluate on the labelled Indian contracts, recall per clause type with bootstrap intervals; CUAD types with no Indian equivalent and India-specific types with no CUAD equivalent are reported separately, not forced.
 
 ## Repo facts (verified 20 Dec 2026)

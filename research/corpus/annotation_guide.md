@@ -1,4 +1,4 @@
-# InContract annotation guide (draft v0.1)
+# InContract annotation guide (draft v0.2)
 
 Started 20 Dec 2026. **Status: draft, not yet reviewed by the team or the guide, and not yet used for labelling.**
 There are 20 clause types: 14 from CUAD and 6 specific to India.
@@ -40,10 +40,10 @@ in the project plan. Mayank and Pranshu must review each one before labelling st
 
 | # | Clause type | Draft definition | Status |
 |---|---|---|---|
-| 15 | Lock-in period | Is there a period during which one or both parties may not end the contract, or must pay if they do? | DRAFT |
-| 16 | Security deposit and refund | Is a party required to pay a security deposit, or does the contract say how it is held, deducted from or refunded? | DRAFT |
+| 15 | Lock-in period | Is there a period during which one or both parties may not end the contract, or must pay if they do? | DRAFT; may be rare in public-only corpus; report counts |
+| 16 | Security deposit and refund | Is a party required to pay a security deposit, or does the contract say how it is held, deducted from or refunded? | DRAFT; may be rare in public-only corpus; report counts |
 | 17 | Notice period | Does the contract state how much notice a party must give to end it? | DRAFT |
-| 18 | Stamp duty and registration | Does the contract say who pays stamp duty or registration charges, or who must get it stamped or registered? | DRAFT |
+| 18 | Stamp duty and registration | Does the contract say who pays stamp duty or registration charges, or who must get it stamped or registered? | DRAFT; may be rare in public-only corpus; report counts |
 | 19 | Arbitration seat and jurisdiction | Does the contract send disputes to arbitration, name the seat or venue, or say which courts have jurisdiction? | DRAFT |
 | 20 | Indian governing law | Does the contract say that the law of India governs it? | DRAFT |
 
@@ -80,3 +80,4 @@ Pending. Examples will be taken from collected, anonymised contracts, with their
 | Version | Date | Change |
 |---|---|---|
 | Draft v0.1 | 20 Dec 2026 | First draft |
+| Draft v0.2 | 20 Dec 2026 | Marked three India-specific types as possibly rare in a public-only corpus. No definitions changed |

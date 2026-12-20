@@ -5,7 +5,7 @@ acceptance criteria in the task's checklist). Nothing here is a result.
 
 Sprint 1: 20 Dec 2026 – 5 Jan 2027. All Review 1 work is finished by 5 Jan; 6–8 Jan is buffer only. Review 1 is on 9 Jan 2027. Sprint 1 epics: E1 and E2.
 
-## E1 — InContract: annotated corpus of real Indian contracts (owner: Pranshu; co-annotator: Mayank)
+## E1 — InContract: annotated corpus of real Indian lending, corporate and government agreements from public sources (owner: Pranshu; co-annotator: Mayank)
 
 | ID | User story | Acceptance criteria | Priority | Sprint |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ Sprint 1: 20 Dec 2026 – 5 Jan 2027. All Review 1 work is finished by 5 Jan; 6�
 | US1.4 | As a researcher, I want a Label Studio project configured for the 20 types, so that contracts can be labelled at span level and exported. | Label Studio runs locally; config has the 20 labels; one test export works. | Must | 1 |
 | US1.5 | As a researcher, I want both annotators to label the same subset independently, so that inter-annotator agreement can be measured. | Shared subset chosen before labelling; labelled without discussion; exports saved. | Must | 1 |
 | US1.6 | As a researcher, I want Cohen's kappa computed by a script on the shared subset, so that annotation reliability is reported with evidence. | Script reads the two exports; reports kappa per clause type and overall; run recorded with `record_run.py`. | Must | 1 |
-| US1.7 | As a researcher, I want the corpus to reach 150+ contracts across rental, employment, service and loan, so that the full experiments have enough data. | 150+ rows in `sources.csv`, all anonymised and labelled. | Must | 2 |
+| US1.7 | As a researcher, I want the corpus to reach 150+ contracts across Indian lending, corporate and government agreements from public sources, so that the full experiments have enough data. | 150+ rows in `sources.csv`, all anonymised and labelled. | Must | 2 |
 
 ## E2 — US → India transfer study (owner: Mayank)
 
