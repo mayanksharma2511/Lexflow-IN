@@ -6,7 +6,8 @@ Run it from the folder the command needs. Creates research/results/NAME/<start t
 
 - run.json: command, folder, start and end time, exit code, git commit, uncommitted files,
   Python version, platform and installed packages;
-- output.txt: everything the command printed.
+- output.txt: everything the command printed;
+- any files the command writes to the folder named in the RUN_DIR environment variable.
 
 "python" as the command means the interpreter running this script, so the recorded packages are the
 ones used. Failed runs are recorded too. Environment variables are not saved, but the command and its
@@ -15,6 +16,7 @@ output are: never pass a secret on the command line or print one.
 
 import argparse
 import json
+import os
 import platform
 import re
 import subprocess
@@ -60,13 +62,14 @@ def main() -> int:
     if record["uncommitted_files"]:
         print("Warning: uncommitted changes, so the commit alone does not identify this code.", file=sys.stderr)
 
-    folder = args.results_dir / args.name / start.strftime("%Y-%m-%dT%H%M%S")
+    folder = args.results_dir.resolve() / args.name / start.strftime("%Y-%m-%dT%H%M%S")
     folder.mkdir(parents=True)
     to_run = [sys.executable, *command[1:]] if command[0] in ("python", "python3") else command
     exit_code = None  # stays null in run.json if the run is interrupted or cannot start
     try:
         with (folder / "output.txt").open("w") as output:
-            process = subprocess.Popen(to_run, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+            process = subprocess.Popen(to_run, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True,
+                                       env={**os.environ, "RUN_DIR": str(folder), "PYTHONUNBUFFERED": "1"})
             assert process.stdout is not None
             for line in process.stdout:
                 print(line, end="", flush=True)

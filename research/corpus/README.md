@@ -22,3 +22,18 @@ Rules:
 - Do not use leaked personal documents found online.
 
 Labelling rules: `annotation_guide.md`.
+
+## Type mapping
+
+`type_mapping.csv` relates InContract's 20 types to CUAD's 41 categories: `shared`, `undecided`, `india_only` or
+`cuad_only`, with a reason. `undecided` rows wait for the team's answers to section 5 of the annotation guide. Whether
+a shared type actually occurs in Indian contracts is not known until contracts are labelled.
+
+## Label Studio
+
+Paste `label_studio_config.xml` into the project's labelling interface (Code view). Import tasks as JSON, with the
+anonymised text only:
+
+    [{"data": {"contract_id": "<ID from sources.csv>", "text": "<full text>"}}]
+
+Each annotator exports their own work as **JSON** (not JSON-MIN), with one annotation per contract.

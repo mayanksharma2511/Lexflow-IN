@@ -44,3 +44,6 @@ backend/ml/
 
 # Raw contracts before anonymisation: never commit
 research/corpus/raw/
+
+# Trained models copied into run folders (metrics.json records their SHA-256)
+research/results/**/*.joblib

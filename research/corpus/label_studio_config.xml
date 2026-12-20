@@ -1,0 +1,29 @@
+<View>
+  <!-- InContract: 20 clause types (14 from CUAD, then 6 India-specific drafts). Rules: annotation_guide.md -->
+  <Header value="$contract_id"/>
+  <Labels name="clause" toName="text" showInline="true">
+    <Label value="Effective Date" background="#e6194b"/>
+    <Label value="Expiration Date" background="#3cb44b"/>
+    <Label value="Renewal Term" background="#ffe119"/>
+    <Label value="Governing Law" background="#4363d8"/>
+    <Label value="Termination For Convenience" background="#f58231"/>
+    <Label value="Anti-Assignment" background="#911eb4"/>
+    <Label value="Exclusivity" background="#46f0f0"/>
+    <Label value="Non-Compete" background="#f032e6"/>
+    <Label value="Cap On Liability" background="#bcf60c"/>
+    <Label value="Insurance" background="#fabebe"/>
+    <Label value="Audit Rights" background="#008080"/>
+    <Label value="License Grant" background="#e6beff"/>
+    <Label value="Change Of Control" background="#9a6324"/>
+    <Label value="Minimum Commitment" background="#808000"/>
+    <Label value="Lock-in period" background="#800000"/>
+    <Label value="Security deposit and refund" background="#aaffc3"/>
+    <Label value="Notice period" background="#000075"/>
+    <Label value="Stamp duty and registration" background="#ffd8b1"/>
+    <Label value="Arbitration seat and jurisdiction" background="#808080"/>
+    <Label value="Indian governing law" background="#a9a9f5"/>
+  </Labels>
+  <View style="white-space: pre-wrap">
+    <Text name="text" value="$text"/>
+  </View>
+</View>

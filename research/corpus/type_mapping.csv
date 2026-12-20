@@ -1,0 +1,48 @@
+incontract_type,cuad_type,status,reason
+Effective Date,Effective Date,shared,InContract uses CUAD's definition word for word.
+Expiration Date,Expiration Date,shared,InContract uses CUAD's definition word for word.
+Renewal Term,Renewal Term,shared,InContract uses CUAD's definition word for word.
+Governing Law,Governing Law,undecided,"Same definition as CUAD, but a clause choosing Indian law also fits Indian governing law. Whether it gets both labels or one is undecided (guide section 5, question 1)."
+Termination For Convenience,Termination For Convenience,undecided,"Same definition as CUAD, but a right to end the contract by notice also fits Notice period. How to separate them is undecided (guide section 5, question 2)."
+Anti-Assignment,Anti-Assignment,shared,InContract uses CUAD's definition word for word.
+Exclusivity,Exclusivity,shared,InContract uses CUAD's definition word for word.
+Non-Compete,Non-Compete,shared,InContract uses CUAD's definition word for word.
+Cap On Liability,Cap On Liability,shared,InContract uses CUAD's definition word for word.
+Insurance,Insurance,shared,InContract uses CUAD's definition word for word.
+Audit Rights,Audit Rights,shared,InContract uses CUAD's definition word for word.
+License Grant,License Grant,shared,InContract uses CUAD's definition word for word.
+Change Of Control,Change Of Control,shared,InContract uses CUAD's definition word for word.
+Minimum Commitment,Minimum Commitment,shared,InContract uses CUAD's definition word for word.
+Lock-in period,,india_only,No category with this meaning among CUAD's 41 category descriptions. Whether a payment for leaving early belongs here is undecided (question 3); CUAD's Liquidated Damages includes termination fees but is not one of our types.
+Security deposit and refund,,india_only,No category with this meaning among CUAD's 41 category descriptions.
+Notice period,,undecided,"CUAD has no category for notice to end a contract in general. Overlaps Termination For Convenience, and CUAD's Notice Period to Terminate Renewal covers renewal only. Undecided (question 2)."
+Stamp duty and registration,,india_only,No category with this meaning among CUAD's 41 category descriptions.
+Arbitration seat and jurisdiction,,india_only,No category with this meaning among CUAD's 41 category descriptions. Whether this stays one type is undecided (question 4).
+Indian governing law,,undecided,A special case of CUAD's Governing Law. Undecided (question 1).
+,Document Name,cuad_only,"Not one of InContract's 20 types, so not labelled and not evaluated."
+,Parties,cuad_only,"Not one of InContract's 20 types, so not labelled and not evaluated."
+,Agreement Date,cuad_only,"Not one of InContract's 20 types, so not labelled and not evaluated."
+,Notice Period to Terminate Renewal,cuad_only,"Not one of InContract's 20 types, so not labelled and not evaluated. Related to Notice period (question 2)."
+,Most Favored Nation,cuad_only,"Not one of InContract's 20 types, so not labelled and not evaluated."
+,No-Solicit of Customers,cuad_only,"Not one of InContract's 20 types, so not labelled and not evaluated."
+,Competitive Restriction Exception,cuad_only,"Not one of InContract's 20 types, so not labelled and not evaluated."
+,No-Solicit of Employees,cuad_only,"Not one of InContract's 20 types, so not labelled and not evaluated."
+,Non-Disparagement,cuad_only,"Not one of InContract's 20 types, so not labelled and not evaluated."
+,Rofr/Rofo/Rofn,cuad_only,"Not one of InContract's 20 types, so not labelled and not evaluated."
+,Revenue/Profit Sharing,cuad_only,"Not one of InContract's 20 types, so not labelled and not evaluated."
+,Price Restrictions,cuad_only,"Not one of InContract's 20 types, so not labelled and not evaluated."
+,Volume Restriction,cuad_only,"Not one of InContract's 20 types, so not labelled and not evaluated."
+,IP Ownership Assignment,cuad_only,"Not one of InContract's 20 types, so not labelled and not evaluated."
+,Joint IP Ownership,cuad_only,"Not one of InContract's 20 types, so not labelled and not evaluated."
+,Non-Transferable License,cuad_only,"Not one of InContract's 20 types, so not labelled and not evaluated."
+,Affiliate License-Licensor,cuad_only,"Not one of InContract's 20 types, so not labelled and not evaluated."
+,Affiliate License-Licensee,cuad_only,"Not one of InContract's 20 types, so not labelled and not evaluated."
+,Unlimited/All-You-Can-Eat-License,cuad_only,"Not one of InContract's 20 types, so not labelled and not evaluated."
+,Irrevocable or Perpetual License,cuad_only,"Not one of InContract's 20 types, so not labelled and not evaluated."
+,Source Code Escrow,cuad_only,"Not one of InContract's 20 types, so not labelled and not evaluated."
+,Post-Termination Services,cuad_only,"Not one of InContract's 20 types, so not labelled and not evaluated."
+,Uncapped Liability,cuad_only,"Not one of InContract's 20 types, so not labelled and not evaluated."
+,Liquidated Damages,cuad_only,"Not one of InContract's 20 types, so not labelled and not evaluated. Includes termination fees, so related to Lock-in period (question 3)."
+,Warranty Duration,cuad_only,"Not one of InContract's 20 types, so not labelled and not evaluated."
+,Covenant Not to Sue,cuad_only,"Not one of InContract's 20 types, so not labelled and not evaluated."
+,Third Party Beneficiary,cuad_only,"Not one of InContract's 20 types, so not labelled and not evaluated."

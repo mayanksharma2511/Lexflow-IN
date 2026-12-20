@@ -1,0 +1,173 @@
+"""Tests for the research scripts.
+
+TEST FIXTURES ONLY. The short texts below are nonsense words, not contracts, and their labels mean nothing. They carry
+TEST_FIXTURE in their data, the scripts refuse them, and they are written only to pytest's temporary folder. The one
+test on real data uses CUAD's own contracts and labels.
+"""
+
+import json
+import re
+import subprocess
+import sys
+import xml.etree.ElementTree as ET
+
+import common
+import kappa
+import numpy as np
+import pytest
+import transfer_eval
+from sklearn.metrics import cohen_kappa_score
+
+from app.services.ai.prompts import CLAUSE_TYPES
+from evaluation.cuad_eval import DATA_FILE, load_contracts
+
+A = "TEST FIXTURE alpha alpha alpha alpha alpha alpha."
+B = "TEST FIXTURE bravo bravo bravo bravo bravo bravo."
+TEXT = f"{A}\n\n{B}"
+FIRST, SECOND = (0, len(A)), (len(A) + 2, len(TEXT))
+
+
+def task(contract_id, labels, text=TEXT, fixture=True):
+    result = [{"type": "labels", "value": {"start": s, "end": e, "text": text[s:e], "labels": [t]}} for t, (s, e) in labels]
+    data = {"contract_id": contract_id, "text": text} | ({common.FIXTURE_KEY: True} if fixture else {})
+    return {"data": data, "annotations": [{"result": result}]}
+
+
+def export(path, tasks):
+    path.write_text(json.dumps(tasks))
+    return path
+
+
+def load(path, tasks):
+    return common.load_export(export(path, tasks), allow_fixtures=True)
+
+
+# ----- Types: the mapping, guide, config and classifier must agree -----
+
+def test_types_agree_everywhere():
+    mapping = common.load_mapping()
+    types = common.incontract_types()
+    assert len(types) == len(set(types)) == 20
+    assert types[:14] == list(CLAUSE_TYPES)
+    assert len([r for r in mapping if r["cuad_type"]]) == 41
+    assert all(r["reason"] for r in mapping)
+    assert {r["status"] for r in mapping} == {"shared", "undecided", "india_only", "cuad_only"}
+    guide = (common.CORPUS / "annotation_guide.md").read_text()
+    assert re.findall(r"^\| \d+ \| ([^|]+) \|", guide, re.M) == types
+    config = ET.parse(common.CORPUS / "label_studio_config.xml")
+    assert [x.get("value") for x in config.iter("Label")] == types
+
+
+# ----- Reading exports -----
+
+def test_export_is_read(tmp_path):
+    [c] = load(tmp_path / "x.json", [task("FIXTURE-1", [("Insurance", FIRST), ("Notice period", SECOND)])])
+    assert c["gold"] == {"Insurance": [FIRST], "Notice period": [SECOND]}
+
+
+def test_fixtures_are_refused_by_default(tmp_path):
+    with pytest.raises(ValueError, match="test fixture"):
+        common.load_export(export(tmp_path / "x.json", [task("FIXTURE-1", [])]))
+
+
+@pytest.mark.parametrize("change, message", [
+    (lambda t: t["annotations"].append({"result": []}), "expected exactly 1"),
+    (lambda t: t["annotations"].clear(), "expected exactly 1"),
+    (lambda t: t["annotations"][0]["result"][0]["value"].update(text="something else"), "not the text"),
+    (lambda t: t["annotations"][0]["result"][0]["value"].update(end=10_000), "outside"),
+    (lambda t: t["annotations"][0]["result"][0]["value"].update(labels=["Nonsense"]), "unknown clause type"),
+])
+def test_bad_exports_stop(tmp_path, change, message):
+    t = task("FIXTURE-1", [("Insurance", FIRST)])
+    change(t)
+    with pytest.raises(ValueError, match=message):
+        load(tmp_path / "x.json", [t])
+
+
+# ----- Kappa -----
+
+def test_kappa_worked_example_and_sklearn():
+    # 20 both yes, 5 + 10 disagree, 15 both no: observed 0.7, expected 0.5, kappa 0.4
+    a = np.array([1] * 25 + [0] * 25, dtype=bool)
+    b = np.array([1] * 20 + [0] * 5 + [1] * 10 + [0] * 15, dtype=bool)
+    assert kappa.cohen_kappa(a, b) == pytest.approx(0.4)
+    rng = np.random.default_rng(0)
+    for _ in range(20):
+        a, b = rng.random(50) < 0.4, rng.random(50) < 0.4
+        assert kappa.cohen_kappa(a, b) == pytest.approx(cohen_kappa_score(a, b))
+
+
+def test_kappa_undefined_when_type_never_used():
+    assert kappa.cohen_kappa(np.zeros(5, dtype=bool), np.zeros(5, dtype=bool)) is None
+
+
+def test_agreement_depends_on_unit(tmp_path):
+    one = load(tmp_path / "1.json", [task("FIXTURE-1", [("Insurance", FIRST)]), task("FIXTURE-2", [])])
+    two = load(tmp_path / "2.json", [task("FIXTURE-2", []), task("FIXTURE-1", [("Insurance", SECOND)])])
+    assert kappa.agreement(one, two, "contract")["by_type"]["Insurance"]["kappa"] == pytest.approx(1.0)
+    passage = kappa.agreement(one, two, "passage")
+    assert passage["by_type"]["Insurance"]["items"] == 4
+    assert passage["by_type"]["Insurance"]["kappa"] == pytest.approx(-1 / 3)
+    assert passage["by_type"]["Audit Rights"]["kappa"] is None
+    assert "undefined" in kappa.report(passage)
+
+
+def test_agreement_needs_the_same_contracts(tmp_path):
+    one = load(tmp_path / "1.json", [task("FIXTURE-1", [])])
+    with pytest.raises(ValueError, match="different contracts"):
+        kappa.agreement(one, load(tmp_path / "2.json", [task("FIXTURE-2", [])]), "contract")
+    with pytest.raises(ValueError, match="different text"):
+        kappa.agreement(one, load(tmp_path / "3.json", [task("FIXTURE-1", [], text=TEXT + " x")]), "contract")
+
+
+def test_command_refuses_fixtures_and_unrecorded_runs(tmp_path, monkeypatch):
+    files = [str(export(tmp_path / f"{i}.json", [task("FIXTURE-1", [("Insurance", span)])]))
+             for i, span in enumerate([FIRST, SECOND])]
+    command = [sys.executable, kappa.__file__, *files, "--unit", "contract"]
+    monkeypatch.delenv("RUN_DIR", raising=False)
+    result = subprocess.run(command, capture_output=True, text=True)
+    assert result.returncode != 0 and "record_run.py" in result.stderr
+    monkeypatch.setenv("RUN_DIR", str(tmp_path))
+    result = subprocess.run(command, capture_output=True, text=True)
+    assert result.returncode != 0 and "test fixture" in result.stderr
+    assert not (tmp_path / "kappa.json").exists()
+
+
+def test_contracts_must_be_in_sources():
+    with pytest.raises(SystemExit, match="FIXTURE-1"):
+        common.require_in_corpus([{"title": "FIXTURE-1"}])
+
+
+# ----- Bootstrap -----
+
+def test_bootstrap_interval():
+    c = np.array([[1, 1]] * 60 + [[0, 1]] * 40 + [[0, 0]] * 10)
+    r = transfer_eval.summarise(c)
+    assert (r["contracts"], r["contracts_with_label"], r["recall"]) == (110, 100, 0.6)
+    # Close to the normal approximation, 0.6 +/- 1.96 * sqrt(0.6 * 0.4 / 100)
+    assert r["ci95"] == pytest.approx([0.504, 0.696], abs=0.03)
+    assert transfer_eval.summarise(c) == r  # same seed, same interval
+
+
+def test_bootstrap_edge_cases():
+    assert transfer_eval.summarise(np.array([[0, 0]] * 3))["recall"] is None
+    assert transfer_eval.summarise(np.array([[1, 1]] * 3))["zero_width"]
+    assert transfer_eval.summarise(np.array([[1, 1], [0, 0]]))["ci95"] == [1.0, 1.0]  # empty samples are left out
+
+
+def test_difference():
+    high, low = np.array([[1, 1]] * 90 + [[0, 1]] * 10), np.array([[1, 1]] * 50 + [[0, 1]] * 50)
+    d = transfer_eval.difference(low, high)
+    assert d["difference"] == pytest.approx(-0.4)
+    assert d["ci95"][0] < -0.4 < d["ci95"][1] < 0
+    assert transfer_eval.difference(np.array([[0, 0]]), high) is None
+
+
+# ----- The export path on real data: CUAD's own labels in Label Studio's format -----
+
+@pytest.mark.skipif(not DATA_FILE.exists(), reason="CUAD is not downloaded")
+def test_cuad_survives_the_label_studio_format(tmp_path):
+    cuad = load_contracts()
+    tasks = [task(c["title"], [(t, s) for t, spans in c["gold"].items() for s in spans], c["text"], fixture=False)
+             for c in cuad]
+    assert common.load_export(export(tmp_path / "cuad.json", tasks)) == cuad
