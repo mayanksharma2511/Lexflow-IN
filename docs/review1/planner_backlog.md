@@ -9,8 +9,8 @@ Sprint 1: 20 Dec 2026 – 5 Jan 2027. All Review 1 work is finished by 5 Jan; 6�
 
 | ID | User story | Acceptance criteria | Priority | Sprint |
 |---|---|---|---|---|
-| US1.1 | As a researcher, I want a log of every collected contract with its source, so that the corpus is traceable and contains only real documents. | Every contract has a row in `research/corpus/sources.csv`; source is a URL or "shared with consent"; signed vs standard-format recorded. | Must | 1 |
-| US1.2 | As a researcher, I want contracts from people anonymised before they enter the repo, so that no personal data is stored or published. | Names, addresses, phone, Aadhaar/PAN, account numbers and amounts removed; raw files only in `research/corpus/raw/` (git-ignored); `anonymised = yes` before commit. | Must | 1 |
+| US1.1 | As a researcher, I want a log of every collected contract with its source, so that the corpus is traceable and contains only real documents. | Every contract has a row in `research/corpus/sources.csv`; source is the URL of a public document from an allowed source (`collection_guide.md`), with its access date; signed vs standard-format recorded. | Must | 1 |
+| US1.2 | As a researcher, I want every contract, public filings included, anonymised before use, so that no personal data is published. | People's names, signatures, addresses, phone numbers, emails, ID numbers, account numbers and individual pay or amounts replaced; company and lender names kept; originals only in `research/corpus/raw/` (git-ignored); `anonymised = yes` after a check by the other member; text committed only for EDGAR or where the site's terms allow redistribution, otherwise only URL, clause spans and labels. | Must | 1 |
 | US1.3 | As a researcher, I want a written annotation guide with definitions for all 20 clause types, so that both annotators label the same way. | 14 CUAD definitions quoted with source; 6 India-specific definitions reviewed by both members; open questions in section 5 decided and recorded. | Must | 1 |
 | US1.4 | As a researcher, I want a Label Studio project configured for the 20 types, so that contracts can be labelled at span level and exported. | Label Studio runs locally; config has the 20 labels; one test export works. | Must | 1 |
 | US1.5 | As a researcher, I want both annotators to label the same subset independently, so that inter-annotator agreement can be measured. | Shared subset chosen before labelling; labelled without discussion; exports saved. | Must | 1 |
@@ -58,8 +58,8 @@ Sprint 1: 20 Dec 2026 – 5 Jan 2027. All Review 1 work is finished by 5 Jan; 6�
 |---|---|---|---|
 | Set up MS Planner board and OneNote stand-up notebook | — | Both | 20–21 Dec |
 | Train CUAD classifier with record_run + CodeCarbon | US2.1, US2.2 | Mayank | 20–21 Dec |
-| Collect public contracts (lender agreement formats, SEC EDGAR exhibits) | US1.1 | Pranshu | 20–25 Dec |
-| Collect consented contracts from family and friends; anonymise | US1.1, US1.2 | Pranshu (Mayank helps) | 20–25 Dec |
+| Collect 40–60 public contracts (lender agreement formats, SEC EDGAR exhibits, government and PSU model agreements) | US1.1 | Pranshu | 20–25 Dec |
+| Anonymise every collected contract | US1.2 | Pranshu (Mayank helps) | 20–25 Dec |
 | Decide the 7 open questions; finalise guide v1.0 | US1.3 | Both | 20–22 Dec |
 | Install and configure Label Studio | US1.4 | Pranshu | 22 Dec |
 | Write CUAD ↔ InContract type mapping | US2.3 | Mayank | 22–23 Dec |

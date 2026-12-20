@@ -8,7 +8,8 @@ Guide: Dr. V. S. Saranya. Course 21CSP401L. Assessed on **RRL** (Research Readin
 2. **No made-up or hardcoded numbers.** Every metric in docs, slides or the paper is produced by a script in this repo and saved under `research/results/` with the command, date, git commit and environment that produced it. If an experiment has not run, write "pending", never an estimate.
 3. **No assumptions stated as facts.** Mark anything unverified as unverified. Cite real sources only.
 4. **No backdated records.** Sprint 1 runs 20 Dec 2026 – 5 Jan 2027 (re-baselined after Review 1 moved to 9 Jan 2027); all Review 1 work must be finished by 5 Jan, 6–8 Jan is buffer only. Daily stand-ups are recorded on the day they happen.
-5. **Privacy.** Real contracts from people are used only with consent and anonymised (names, addresses, phone, Aadhaar/PAN, account numbers, amounts) before they enter the repo. Never use leaked personal documents found online (e.g. Scribd uploads).
+5. **Public sources and privacy.** InContract uses only public documents published by a party to the contract or by a regulator or registry: Indian lenders' agreement formats, Indian companies' SEC EDGAR exhibits governed by Indian law, and government/PSU model agreements and conditions of contract. Log each URL and access date in `sources.csv`. Never use documents uploaded without the parties' permission (Scribd, file-sharing sites, forums) or anything behind a login or paywall. Anonymise every document, public filings included: people's names, signatures, addresses, phone numbers, emails, ID numbers, account numbers, and individual pay or amounts. Keep company and lender names.
+   **Redistribution.** EDGAR text may be committed after anonymisation. For any other source, commit only the URL, clause spans and labels, and keep the text in the git-ignored `research/corpus/raw/`, unless that site's terms allow redistribution.
 6. Do not commit secrets (`.env`), raw un-anonymised contracts, or CUAD data.
 
 ## How the project is presented (guide's instruction)
@@ -27,7 +28,7 @@ Guide: Dr. V. S. Saranya. Course 21CSP401L. Assessed on **RRL** (Research Readin
 Deliverables: epics + researcher user stories in MS Planner; Sprint 1 plan; daily scrum reports (OneNote); architecture doc (HLD + LLD with legends); functional doc (module inputs/processing/outputs); demo of 1–2 implemented epics with preliminary results; functional test cases + result analysis; sprint retrospective; RRL declaration with evidence; initial research article (IEEE format); carbon tool installed with one logged run (planned: CodeCarbon); Project Handbook; signed Project Validation Form.
 
 Sprint 1 scope:
-- **E1 InContract v0.1** (owner: Pranshu): collect 40–60 real contracts, annotation guide, Label Studio labelling, double-annotate a shared subset, compute Cohen's kappa.
+- **E1 InContract v0.1** (owner: Pranshu): collect 40–60 real public contracts (20–25 Dec), annotation guide, Label Studio labelling, double-annotate a shared subset, compute Cohen's kappa.
 - **E2 Transfer study** (owner: Mayank): train the CUAD classifier, evaluate on the labelled Indian contracts, recall per clause type with bootstrap intervals; CUAD types with no Indian equivalent and India-specific types with no CUAD equivalent are reported separately, not forced.
 
 ## Repo facts (verified 20 Dec 2026)
@@ -48,7 +49,7 @@ python -m evaluation.clause_classifier      # downloads CUAD, trains, saves back
 ```
 
 ## Where new major-project work goes
-- `research/corpus/` — anonymised contracts (text), `sources.csv`, annotation guide, Label Studio exports.
+- `research/corpus/` — `sources.csv`, guides, clause spans and labels, and anonymised contract text where redistribution is allowed (rule 5).
 - `research/scripts/` — kappa, transfer study, bootstrap, carbon logging.
 - `research/results/` — every output with its run metadata.
 - `docs/review1/` — architecture, functional, test cases, retrospective, RRL declaration, paper draft.
