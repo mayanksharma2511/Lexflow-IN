@@ -1,0 +1,49 @@
+digraph COMP {
+  graph [rankdir=TB, fontname="DejaVu Sans", fontsize=11, nodesep=0.25, ranksep=0.45, pad=0.2, compound=true];
+  node [fontname="DejaVu Sans", fontsize=9.5, shape=component, style=filled, fillcolor="#DCEBFA", color="#2F6DB5"];
+  edge [fontname="DejaVu Sans", fontsize=8, color="#444444", arrowsize=0.6];
+
+  subgraph cluster_fe { label="frontend/ (React + TypeScript, Vite)"; style=rounded; color="#2F6DB5";
+    pages [label="pages/\nCases, Documents, DocumentDetails,\nAIAnalysis, AnalyticsDashboard, Activity, Login"];
+    apic [label="api/ client.ts, auth.ts, cases.ts\n(HTTP + JWT)"];
+    pages -> apic;
+  }
+  subgraph cluster_api { label="backend/app/api/v1 (FastAPI routers)"; style=rounded; color="#2F6DB5";
+    r1 [label="auth, users"]; r2 [label="cases, documents"]; r3 [label="ai, ai_hybrid,\nintelligence"]; r4 [label="audit"];
+  }
+  subgraph cluster_core { label="core/ + dependencies/"; style=rounded; color="#2F6DB5";
+    sec [label="security, auth (JWT),\nroles, config, logger"];
+  }
+  subgraph cluster_svc { label="backend/app/services"; style=rounded; color="#2F6DB5";
+    s_doc [label="document\n(upload, versions)"]; s_ocr [label="ocr_service\n(PyMuPDF + Tesseract)"];
+    s_case [label="case, user, auth"]; s_aud [label="audit_log"]; s_heal [label="healing_service\n(stalled jobs)"];
+    s_an [label="ai/analysis_service\n(orchestrates; fusion:\nadd_classifier_findings)"];
+    s_llm [label="ai/llm_service\n(sections, pacing,\nJSON parsing)"];
+    s_cls [label="ai/clause_classifier\n(passages, TF-IDF+LR)"];
+    s_gr [label="ai/grounding\n(verify_quote: exact /\nclose >= 90 / not_found)"];
+    s_pr [label="ai/prompts\n(14 CUAD clause types)"];
+    s_hy [label="ai/hybrid_nlp, search_service"];
+  }
+  subgraph cluster_data { label="repositories/ + models/ (SQLAlchemy)"; style=rounded; color="#2F6DB5";
+    repo [label="repositories\n(user, case, case_member,\ndocument, ai_analysis, audit_log)"];
+  }
+  pg [label="PostgreSQL", shape=cylinder, fillcolor="#FFFFFF"];
+  groq [label="Groq API", shape=box, style="rounded,filled", fillcolor="#EEEEEE", color="#777777"];
+  model [label="backend/ml/\nclause_classifier.joblib", shape=cylinder, fillcolor="#FFFFFF", color="#2E7D32"];
+
+
+  apic -> r2 [lhead=cluster_api, label="REST /api/v1"];
+  r3 -> s_an [lhead=cluster_svc];
+  r1 -> sec [lhead=cluster_core, style=dashed];
+  s_an -> s_llm; s_an -> s_cls; s_an -> s_gr; s_llm -> s_gr; s_llm -> s_pr; s_doc -> s_ocr;
+  s_llm -> groq [label="HTTPS"];
+  s_cls -> model [label="load"];
+  s_an -> repo [ltail=cluster_svc]; repo -> pg;
+  s_case -> s_aud [style=invis]; s_heal -> s_hy [style=invis]; s_aud -> s_doc [style=invis];
+  subgraph cluster_legend { label="Legend"; style=rounded; color="#BBBBBB"; fontsize=10;
+    k1 [label="Existing app component", fontsize=8];
+    k3 [label="Data store", shape=cylinder, fillcolor="#FFFFFF", fontsize=8]; k4 [label="External service", shape=box, style="rounded,filled", fillcolor="#EEEEEE", color="#777777", fontsize=8];
+    k5 [label="solid arrow = calls / reads\ndashed = cross-cutting or\nrun through", shape=plaintext, style="", fontsize=8];
+    k1 -> k3 -> k4 -> k5 [style=invis];
+  }
+}

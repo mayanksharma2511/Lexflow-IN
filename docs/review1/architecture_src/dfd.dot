@@ -1,0 +1,60 @@
+digraph DFD {
+  graph [rankdir=TB, fontname="DejaVu Sans", fontsize=11, nodesep=0.4, ranksep=0.6, pad=0.2];
+  node [fontname="DejaVu Sans", fontsize=10];
+  edge [fontname="DejaVu Sans", fontsize=8.5, color="#444444", arrowsize=0.7];
+
+  // external entities
+  E1 [label="Public sources\n(EDGAR, lenders,\ngovt/PSU sites)", shape=box, style=filled, fillcolor="#EEEEEE"];
+  E2 [label="Annotators\n(Mayank, Pranshu)", shape=box, style=filled, fillcolor="#EEEEEE"];
+  E3 [label="CUAD v1 dataset\n(Atticus Project, GitHub)", shape=box, style=filled, fillcolor="#EEEEEE"];
+  E4 [label="Paper, review\nand panel", shape=box, style=filled, fillcolor="#EEEEEE"];
+
+  // processes
+  node [shape=circle, style=filled, fillcolor="#DFF2E1", color="#2E7D32", fixedsize=true, width=1.35];
+  P1 [label="1.0\nCollect and\nlog source"];
+  P2 [label="2.0\nAnonymise"];
+  P3 [label="3.0\nLabel spans\n(Label Studio)"];
+  P4 [label="4.0\nStrip text,\nmake passage\nboundaries"];
+  P5 [label="5.0\nCompute\nkappa"];
+  P6 [label="6.0\nTrain CUAD\nclassifier"];
+  P7 [label="7.0\nEvaluate\ntransfer"];
+
+  // data stores (open-ended rectangles approximated with record)
+  node [shape=record, style=filled, fillcolor="#FFFFFF", color="#555555", fixedsize=false, width=0, height=0];
+  D1 [label="D1 | sources.csv"];
+  D2 [label="D2 | raw/ (original +\nanonymised text, private)"];
+  D3 [label="D3 | Label Studio exports\n(private)"];
+  D4 [label="D4 | spans/ + passages/\n(committed, no text)"];
+  D5 [label="D5 | classifier model\n+ type_mapping.csv"];
+  D6 [label="D6 | results/\n(recorded runs)"];
+
+  E1 -> P1 [label="contract\ndocument + URL"];
+  P1 -> D1 [label="source row,\ndoc_kind, date"];
+  P1 -> D2 [label="original text"];
+  D2 -> P2;
+  P2 -> D2 [label="anonymised text"];
+  P2 -> D1 [label="anonymised = yes"];
+  D2 -> P3 [label="anonymised text"];
+  E2 -> P3 [label="labels"];
+  P3 -> D3 [label="JSON export"];
+  D3 -> P4;
+  D2 -> P4 [label="text for hash\ncheck"];
+  P4 -> D4 [label="offsets, labels,\nSHA-256"];
+  D4 -> P5;
+  P5 -> D6 [label="kappa per type"];
+  E3 -> P6 [label="labelled\nUS contracts"];
+  P6 -> D5;
+  P6 -> D6 [label="CUAD recall,\nemissions"];
+  D5 -> P7; D4 -> P7;
+  P7 -> D6 [label="recall per type,\n95% CI"];
+  D6 -> E4 [label="reported\nnumbers"];
+
+  subgraph cluster_legend { label="Legend (DFD level 1, Yourdon-DeMarco notation)"; style=rounded; color="#BBBBBB"; fontsize=10;
+    node [fixedsize=false];
+    k1 [label="External entity", shape=box, style=filled, fillcolor="#EEEEEE", fontsize=8.5];
+    k2 [label="Process", shape=circle, style=filled, fillcolor="#DFF2E1", color="#2E7D32", fontsize=8.5, width=0.8, fixedsize=true];
+    k3 [label="Dn | Data store", shape=record, fontsize=8.5];
+    k4 [label="arrow = data moving,\nlabelled with what moves", shape=plaintext, fontsize=8.5];
+    k1 -> k2 -> k3 -> k4 [style=invis];
+  }
+}

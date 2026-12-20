@@ -1,0 +1,63 @@
+digraph CLS {
+  graph [rankdir=LR, fontname="DejaVu Sans", fontsize=11, nodesep=0.35, ranksep=0.8, pad=0.2];
+  node [fontname="DejaVu Sans", fontsize=9, shape=plaintext];
+  edge [fontname="DejaVu Sans", fontsize=8.5, color="#444444", arrowsize=0.7];
+
+  User [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" BGCOLOR="#DCEBFA" COLOR="#2F6DB5">
+   <TR><TD BGCOLOR="#2F6DB5"><FONT COLOR="white"><B>User</B> (users)</FONT></TD></TR>
+   <TR><TD ALIGN="LEFT">id: str (PK)<BR ALIGN="LEFT"/>full_name: str<BR ALIGN="LEFT"/>email: str<BR ALIGN="LEFT"/>password_hash: str<BR ALIGN="LEFT"/>role: str<BR ALIGN="LEFT"/>created_at, updated_at<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+  Case [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" BGCOLOR="#DCEBFA" COLOR="#2F6DB5">
+   <TR><TD BGCOLOR="#2F6DB5"><FONT COLOR="white"><B>Case</B> (cases)</FONT></TD></TR>
+   <TR><TD ALIGN="LEFT">id: str (PK)<BR ALIGN="LEFT"/>title, case_number: str<BR ALIGN="LEFT"/>client_name, opposing_party: str<BR ALIGN="LEFT"/>court, description: str<BR ALIGN="LEFT"/>status, priority: str<BR ALIGN="LEFT"/>error_message: str?<BR ALIGN="LEFT"/>owner_id: str (FK users)<BR ALIGN="LEFT"/>created_at, updated_at<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+  CaseMember [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" BGCOLOR="#DCEBFA" COLOR="#2F6DB5">
+   <TR><TD BGCOLOR="#2F6DB5"><FONT COLOR="white"><B>CaseMember</B> (case_members)</FONT></TD></TR>
+   <TR><TD ALIGN="LEFT">id: str (PK)<BR ALIGN="LEFT"/>case_id: str (FK cases)<BR ALIGN="LEFT"/>user_id: str (FK users)<BR ALIGN="LEFT"/>role_in_case: str<BR ALIGN="LEFT"/>created_at<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+  Document [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" BGCOLOR="#DCEBFA" COLOR="#2F6DB5">
+   <TR><TD BGCOLOR="#2F6DB5"><FONT COLOR="white"><B>Document</B> (documents)</FONT></TD></TR>
+   <TR><TD ALIGN="LEFT">id: str (PK)<BR ALIGN="LEFT"/>file_name, file_path: str<BR ALIGN="LEFT"/>extracted_text: str?<BR ALIGN="LEFT"/>document_type: DocumentType<BR ALIGN="LEFT"/>version: int<BR ALIGN="LEFT"/>case_id: str (FK cases)<BR ALIGN="LEFT"/>status, error_message: str?<BR ALIGN="LEFT"/>uploaded_at<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+  AIAnalysis [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" BGCOLOR="#DCEBFA" COLOR="#2F6DB5">
+   <TR><TD BGCOLOR="#2F6DB5"><FONT COLOR="white"><B>AIAnalysis</B> (ai_analyses)</FONT></TD></TR>
+   <TR><TD ALIGN="LEFT">id: str (PK)<BR ALIGN="LEFT"/>document_id: str (FK, cascade)<BR ALIGN="LEFT"/>analysis_type: str<BR ALIGN="LEFT"/>result: text (JSON)<BR ALIGN="LEFT"/>created_at<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+  AuditLog [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" BGCOLOR="#DCEBFA" COLOR="#2F6DB5">
+   <TR><TD BGCOLOR="#2F6DB5"><FONT COLOR="white"><B>AuditLog</B> (audit_logs)</FONT></TD></TR>
+   <TR><TD ALIGN="LEFT">id: str (PK)<BR ALIGN="LEFT"/>user_id: str (FK, cascade)<BR ALIGN="LEFT"/>action, entity_type: str<BR ALIGN="LEFT"/>entity_id: str<BR ALIGN="LEFT"/>details: text?<BR ALIGN="LEFT"/>created_at<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+
+  User -> Case [arrowhead=none, taillabel="1 owner", headlabel="0..*"];
+  Case -> CaseMember [dir=back, arrowtail=diamond, arrowhead=none, taillabel="1", headlabel="0..*"];
+  User -> CaseMember [arrowhead=none, taillabel="1", headlabel="0..*"];
+  Case -> Document [dir=back, arrowtail=diamond, arrowhead=none, taillabel="1", headlabel="0..*"];
+  Document -> AIAnalysis [dir=back, arrowtail=diamond, arrowhead=none, taillabel="1", headlabel="0..*"];
+  User -> AuditLog [arrowhead=none, taillabel="1", headlabel="0..*"];
+
+  subgraph cluster_r { label="Research records (files in research/corpus and research/results)"; style=rounded; color="#2E7D32"; fontsize=10;
+  Source [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" BGCOLOR="#DFF2E1" COLOR="#2E7D32">
+   <TR><TD BGCOLOR="#2E7D32"><FONT COLOR="white"><B>SourceRecord</B> (sources.csv row)</FONT></TD></TR>
+   <TR><TD ALIGN="LEFT">contract_id (key)<BR ALIGN="LEFT"/>contract_type<BR ALIGN="LEFT"/>source (URL)<BR ALIGN="LEFT"/>doc_kind: signed | standard_format<BR ALIGN="LEFT"/>date_collected<BR ALIGN="LEFT"/>anonymised: yes | no<BR ALIGN="LEFT"/>collected_by<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+  Spans [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" BGCOLOR="#DFF2E1" COLOR="#2E7D32">
+   <TR><TD BGCOLOR="#2E7D32"><FONT COLOR="white"><B>SpanFile</B> (spans/&lt;id&gt;.json)</FONT></TD></TR>
+   <TR><TD ALIGN="LEFT">contract_id<BR ALIGN="LEFT"/>text_sha256, text_length<BR ALIGN="LEFT"/>annotations: list of Annotation<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+  Ann [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" BGCOLOR="#DFF2E1" COLOR="#2E7D32">
+   <TR><TD BGCOLOR="#2E7D32"><FONT COLOR="white"><B>Annotation</B></FONT></TD></TR>
+   <TR><TD ALIGN="LEFT">annotator (Label Studio user ID)<BR ALIGN="LEFT"/>completed_at<BR ALIGN="LEFT"/>spans: list of {start, end, label}<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+  Pass [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" BGCOLOR="#DFF2E1" COLOR="#2E7D32">
+   <TR><TD BGCOLOR="#2E7D32"><FONT COLOR="white"><B>PassageFile</B> (passages/&lt;id&gt;.json)</FONT></TD></TR>
+   <TR><TD ALIGN="LEFT">contract_id<BR ALIGN="LEFT"/>text_sha256<BR ALIGN="LEFT"/>passages: list of {start, end}<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+  Map [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" BGCOLOR="#DFF2E1" COLOR="#2E7D32">
+   <TR><TD BGCOLOR="#2E7D32"><FONT COLOR="white"><B>TypeMapping</B> (type_mapping.csv row)</FONT></TD></TR>
+   <TR><TD ALIGN="LEFT">incontract_type<BR ALIGN="LEFT"/>cuad_type<BR ALIGN="LEFT"/>status: shared | india_only | cuad_only | undecided<BR ALIGN="LEFT"/>reason<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+  Run [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" BGCOLOR="#DFF2E1" COLOR="#2E7D32">
+   <TR><TD BGCOLOR="#2E7D32"><FONT COLOR="white"><B>RunRecord</B> (results/&lt;name&gt;/&lt;time&gt;/run.json)</FONT></TD></TR>
+   <TR><TD ALIGN="LEFT">command, folder<BR ALIGN="LEFT"/>start, end, exit code<BR ALIGN="LEFT"/>git commit, uncommitted files<BR ALIGN="LEFT"/>Python version, platform, packages<BR ALIGN="LEFT"/>+ output.txt and result files<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+  Source -> Spans [arrowhead=none, taillabel="1", headlabel="0..1"];
+  Spans -> Ann [dir=back, arrowtail=diamond, arrowhead=none, taillabel="1", headlabel="1..*"];
+  Source -> Pass [arrowhead=none, taillabel="1", headlabel="0..1"];
+  Spans -> Pass [style=dashed, label="same text_sha256", arrowhead=none];
+  }
+
+  subgraph cluster_legend { label="Legend (UML class notation)"; style=rounded; color="#BBBBBB"; fontsize=10;
+    k1 [label=<<TABLE BORDER="1" CELLBORDER="0" BGCOLOR="#DCEBFA" COLOR="#2F6DB5"><TR><TD>App entity (SQLAlchemy table)</TD></TR></TABLE>>, fontsize=8];
+    k2 [label=<<TABLE BORDER="1" CELLBORDER="0" BGCOLOR="#DFF2E1" COLOR="#2E7D32"><TR><TD>Research record (file)</TD></TR></TABLE>>, fontsize=8];
+    k3 [label="line = association, with multiplicity\n(1, 0..*, 0..1, 1..*)\nfilled diamond = composition\n(part deleted with whole)\ndashed line = must match\nPK / FK = primary / foreign key; ? = may be empty", fontsize=8];
+    k1 -> k2 -> k3 [style=invis];
+  }
+}

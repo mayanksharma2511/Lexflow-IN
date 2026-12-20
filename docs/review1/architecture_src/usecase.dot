@@ -1,0 +1,51 @@
+digraph UC {
+  graph [rankdir=LR, fontname="DejaVu Sans", fontsize=11, nodesep=0.22, ranksep=1.0, pad=0.2];
+  node [fontname="DejaVu Sans", fontsize=10];
+  edge [fontname="DejaVu Sans", fontsize=8.5, color="#444444", arrowhead=none];
+
+  node [shape=none, image="", label=""];
+  A1 [shape=box, style="filled", fillcolor="#FFF4CC", color="#B8860B", label="Annotator /\nresearcher\n(Mayank, Pranshu)"];
+  A2 [shape=box, style="filled", fillcolor="#FFF4CC", color="#B8860B", label="App user /\nstudy participant"];
+  A3 [shape=box, style="filled", fillcolor="#EEEEEE", color="#777777", label="Groq LLM API\n(external system)"];
+  A4 [shape=box, style="filled", fillcolor="#EEEEEE", color="#777777", label="Label Studio\n(external tool)"];
+
+  subgraph cluster_r { label="Research pipeline"; style=rounded; color="#2E7D32"; fontsize=10;
+    node [shape=ellipse, style=filled, fillcolor="#DFF2E1", color="#2E7D32"];
+    u1 [label="UC1 Log a public contract"];
+    u2 [label="UC2 Anonymise a contract"];
+    u3 [label="UC3 Label clause spans"];
+    u4 [label="UC4 Strip text from export"];
+    u5 [label="UC5 Compute Cohen's kappa"];
+    u6 [label="UC6 Train CUAD classifier"];
+    u7 [label="UC7 Evaluate transfer to\nIndian contracts"];
+    u8 [label="UC8 Record a run\n(command, commit, emissions)"];
+  }
+  subgraph cluster_a { label="LexFlow web application"; style=rounded; color="#2F6DB5"; fontsize=10;
+    node [shape=ellipse, style=filled, fillcolor="#DCEBFA", color="#2F6DB5"];
+    a1 [label="UC9 Log in"];
+    a2 [label="UC10 Create case,\nupload contract"];
+    a3 [label="UC11 Extract clauses\nwith verified quotes"];
+    a4 [label="UC12 Analyse risks"];
+    a5 [label="UC13 Compare two versions"];
+    a6 [label="UC14 India-specific risk flags\n(Sprint 2)", style="dashed", fillcolor="#FFFFFF", color="#777777"];
+    a7 [label="UC15 Take part in user study\n(Sprint 3)", style="dashed", fillcolor="#FFFFFF", color="#777777"];
+  }
+
+  A1 -> {u1 u2 u3 u4 u5 u6 u7};
+  u3 -> A4;
+  u5 -> u8 [style=dashed, arrowhead=open, label="«include»"];
+  u6 -> u8 [style=dashed, arrowhead=open, label="«include»"];
+  u7 -> u8 [style=dashed, arrowhead=open, label="«include»"];
+  A2 -> {a1 a2 a3 a4 a5 a6 a7};
+  a3 -> A3; a4 -> A3; a5 -> A3;
+
+  subgraph cluster_legend { label="Legend"; style=rounded; color="#BBBBBB"; fontsize=10;
+    k1 [shape=box, style=filled, fillcolor="#FFF4CC", color="#B8860B", label="Human actor", fontsize=8.5];
+    k2 [shape=box, style=filled, fillcolor="#EEEEEE", color="#777777", label="System actor", fontsize=8.5];
+    k3 [shape=ellipse, style=filled, fillcolor="#DFF2E1", color="#2E7D32", label="Use case (research,\nbuilt in Sprint 1)", fontsize=8.5];
+    k4 [shape=ellipse, style=filled, fillcolor="#DCEBFA", color="#2F6DB5", label="Use case (existing app)", fontsize=8.5];
+    k5 [shape=ellipse, style=dashed, color="#777777", label="Planned use case", fontsize=8.5];
+    k6 [shape=plaintext, label="line = actor takes part\ndashed arrow «include» =\nalways runs the target", fontsize=8.5];
+    k1 -> k2 -> k3 -> k4 -> k5 -> k6 [style=invis];
+  }
+}

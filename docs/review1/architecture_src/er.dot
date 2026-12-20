@@ -1,0 +1,58 @@
+digraph ER {
+  graph [rankdir=TB, fontname="DejaVu Sans", fontsize=11, nodesep=0.5, ranksep=1.1, pad=0.2];
+  node [fontname="DejaVu Sans", fontsize=10, shape=plaintext];
+  edge [fontname="DejaVu Sans", fontsize=9, color="#333333", dir=both, arrowsize=0.9];
+  users [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" COLOR="#2F6DB5">
+    <TR><TD BGCOLOR="#2F6DB5" COLSPAN="2"><FONT COLOR="white"><B>users</B></FONT></TD></TR>
+    <TR><TD ALIGN="LEFT"><B>PK</B></TD><TD ALIGN="LEFT"><U>id</U></TD></TR>
+    <TR><TD></TD><TD ALIGN="LEFT">full_name</TD></TR><TR><TD>UQ</TD><TD ALIGN="LEFT">email</TD></TR>
+    <TR><TD></TD><TD ALIGN="LEFT">password_hash</TD></TR><TR><TD></TD><TD ALIGN="LEFT">role</TD></TR>
+    <TR><TD></TD><TD ALIGN="LEFT">created_at, updated_at</TD></TR></TABLE>>];
+  cases [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" COLOR="#2F6DB5">
+    <TR><TD BGCOLOR="#2F6DB5" COLSPAN="2"><FONT COLOR="white"><B>cases</B></FONT></TD></TR>
+    <TR><TD ALIGN="LEFT"><B>PK</B></TD><TD ALIGN="LEFT"><U>id</U></TD></TR>
+    <TR><TD></TD><TD ALIGN="LEFT">title</TD></TR><TR><TD>UQ</TD><TD ALIGN="LEFT">case_number</TD></TR>
+    <TR><TD></TD><TD ALIGN="LEFT">client_name, opposing_party, court</TD></TR>
+    <TR><TD></TD><TD ALIGN="LEFT">description, status, priority</TD></TR><TR><TD></TD><TD ALIGN="LEFT">error_message</TD></TR>
+    <TR><TD ALIGN="LEFT"><B>FK</B></TD><TD ALIGN="LEFT">owner_id</TD></TR>
+    <TR><TD></TD><TD ALIGN="LEFT">created_at, updated_at</TD></TR></TABLE>>];
+  case_members [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" COLOR="#2F6DB5">
+    <TR><TD BGCOLOR="#2F6DB5" COLSPAN="2"><FONT COLOR="white"><B>case_members</B></FONT></TD></TR>
+    <TR><TD ALIGN="LEFT"><B>PK</B></TD><TD ALIGN="LEFT"><U>id</U></TD></TR>
+    <TR><TD ALIGN="LEFT"><B>FK</B></TD><TD ALIGN="LEFT">case_id</TD></TR><TR><TD ALIGN="LEFT"><B>FK</B></TD><TD ALIGN="LEFT">user_id</TD></TR>
+    <TR><TD></TD><TD ALIGN="LEFT">role_in_case</TD></TR><TR><TD></TD><TD ALIGN="LEFT">created_at</TD></TR></TABLE>>];
+  documents [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" COLOR="#2F6DB5">
+    <TR><TD BGCOLOR="#2F6DB5" COLSPAN="2"><FONT COLOR="white"><B>documents</B></FONT></TD></TR>
+    <TR><TD ALIGN="LEFT"><B>PK</B></TD><TD ALIGN="LEFT"><U>id</U></TD></TR>
+    <TR><TD></TD><TD ALIGN="LEFT">file_name, file_path</TD></TR><TR><TD></TD><TD ALIGN="LEFT">extracted_text</TD></TR>
+    <TR><TD></TD><TD ALIGN="LEFT">document_type, version</TD></TR>
+    <TR><TD ALIGN="LEFT"><B>FK</B></TD><TD ALIGN="LEFT">case_id</TD></TR>
+    <TR><TD></TD><TD ALIGN="LEFT">status, error_message</TD></TR><TR><TD></TD><TD ALIGN="LEFT">uploaded_at</TD></TR></TABLE>>];
+  ai_analyses [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" COLOR="#2F6DB5">
+    <TR><TD BGCOLOR="#2F6DB5" COLSPAN="2"><FONT COLOR="white"><B>ai_analyses</B></FONT></TD></TR>
+    <TR><TD ALIGN="LEFT"><B>PK</B></TD><TD ALIGN="LEFT"><U>id</U></TD></TR>
+    <TR><TD ALIGN="LEFT"><B>FK</B></TD><TD ALIGN="LEFT">document_id</TD></TR>
+    <TR><TD></TD><TD ALIGN="LEFT">analysis_type</TD></TR><TR><TD></TD><TD ALIGN="LEFT">result (JSON text)</TD></TR>
+    <TR><TD></TD><TD ALIGN="LEFT">created_at</TD></TR></TABLE>>];
+  audit_logs [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" COLOR="#2F6DB5">
+    <TR><TD BGCOLOR="#2F6DB5" COLSPAN="2"><FONT COLOR="white"><B>audit_logs</B></FONT></TD></TR>
+    <TR><TD ALIGN="LEFT"><B>PK</B></TD><TD ALIGN="LEFT"><U>id</U></TD></TR>
+    <TR><TD ALIGN="LEFT"><B>FK</B></TD><TD ALIGN="LEFT">user_id</TD></TR>
+    <TR><TD></TD><TD ALIGN="LEFT">action, entity_type, entity_id</TD></TR><TR><TD></TD><TD ALIGN="LEFT">details</TD></TR>
+    <TR><TD></TD><TD ALIGN="LEFT">created_at</TD></TR></TABLE>>];
+
+  users -> cases [arrowtail=teetee, arrowhead=crowodot, label="owns"];
+  users -> case_members [arrowtail=teetee, arrowhead=crowodot, label="is member"];
+  cases -> case_members [arrowtail=teetee, arrowhead=crowodot, label="has"];
+  cases -> documents [arrowtail=teetee, arrowhead=crowodot, label="contains"];
+  documents -> ai_analyses [arrowtail=teetee, arrowhead=crowodot, label="analysed in"];
+  users -> audit_logs [arrowtail=teetee, arrowhead=crowodot, label="performs"];
+
+  legend [shape=plaintext, label=<<TABLE BORDER="1" CELLBORDER="0" CELLPADDING="4" COLOR="#BBBBBB">
+    <TR><TD COLSPAN="2"><B>Legend (crow's-foot notation)</B></TD></TR>
+    <TR><TD ALIGN="LEFT">||  (two bars)</TD><TD ALIGN="LEFT">exactly one</TD></TR>
+    <TR><TD ALIGN="LEFT">o&lt;  (circle + crow's foot)</TD><TD ALIGN="LEFT">zero or many</TD></TR>
+    <TR><TD ALIGN="LEFT">PK / FK / UQ</TD><TD ALIGN="LEFT">primary key (underlined) / foreign key / unique</TD></TR>
+    <TR><TD ALIGN="LEFT">ids</TD><TD ALIGN="LEFT">UUID strings</TD></TR></TABLE>>];
+  ai_analyses -> legend [style=invis];
+}

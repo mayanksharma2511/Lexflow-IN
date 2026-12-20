@@ -1,0 +1,59 @@
+digraph HLD {
+  graph [rankdir=LR, fontname="DejaVu Sans", fontsize=11, nodesep=0.35, ranksep=0.55, splines=true, pad=0.2, newrank=true];
+  node  [fontname="DejaVu Sans", fontsize=10, shape=box, style="rounded,filled", penwidth=1.2];
+  edge  [fontname="DejaVu Sans", fontsize=8.5, color="#444444", arrowsize=0.7];
+
+  subgraph cluster_sources { label="External sources"; style="rounded,dashed"; color="#999999"; fontsize=10;
+    src [label="Public Indian agreements\n(SEC EDGAR exhibits,\nlender formats, govt/PSU)", fillcolor="#EEEEEE", color="#777777"];
+    cuad [label="CUAD v1\n(510 US contracts,\nlawyer-labelled)", fillcolor="#EEEEEE", color="#777777"];
+  }
+
+  subgraph cluster_research { label="Research pipeline (offline, on the research laptop)"; style="rounded"; color="#2E7D32"; fontsize=10;
+    collect [label="1. Collect, log and\nanonymise contracts", fillcolor="#FFF4CC", color="#B8860B"];
+    raw [label="Anonymised text\n(raw/, git-ignored)", shape=cylinder, fillcolor="#FFFFFF", color="#2E7D32"];
+    ls [label="2. Label Studio\n(two annotators,\n20 clause types)", fillcolor="#FFF4CC", color="#B8860B"];
+    strip [label="3. strip_ls_export\n+ passage_boundaries", fillcolor="#DFF2E1", color="#2E7D32"];
+    spans [label="Labels as offsets\n(spans/, passages/)", shape=cylinder, fillcolor="#FFFFFF", color="#2E7D32"];
+    kappa [label="4. kappa.py\n(Cohen's kappa)", fillcolor="#DFF2E1", color="#2E7D32"];
+    train [label="5. train_classifier\n(TF-IDF + LR, CodeCarbon)", fillcolor="#DFF2E1", color="#2E7D32"];
+    model [label="Classifier model\n(.joblib)", shape=cylinder, fillcolor="#FFFFFF", color="#2E7D32"];
+    transfer [label="6. transfer_eval\n(recall + bootstrap CI)", fillcolor="#DFF2E1", color="#2E7D32"];
+    results [label="results/ (each run with\ncommand, commit, packages)", shape=cylinder, fillcolor="#FFFFFF", color="#2E7D32"];
+    e3 [label="7. InContract-trained classifier,\nInLegalBERT baseline,\nfused evaluation (Sprint 2)", fillcolor="#FFFFFF", color="#777777", style="rounded,dashed"];
+  }
+
+  subgraph cluster_app { label="LexFlow web application (Docker)"; style="rounded"; color="#2F6DB5"; fontsize=10;
+    fe [label="React + TypeScript UI\n(nginx)", fillcolor="#DCEBFA", color="#2F6DB5"];
+    api [label="FastAPI REST API\n/api/v1 (JWT auth)", fillcolor="#DCEBFA", color="#2F6DB5"];
+    svc [label="Services: documents + OCR,\nLLM clause extraction,\nCUAD classifier, quote\nverification, fusion, audit", fillcolor="#DCEBFA", color="#2F6DB5"];
+    db [label="PostgreSQL\n(users, cases, documents,\nanalyses, audit log)", shape=cylinder, fillcolor="#FFFFFF", color="#2F6DB5"];
+    files [label="Uploaded files\n(uploads/documents)", shape=cylinder, fillcolor="#FFFFFF", color="#2F6DB5"];
+    risk [label="India-specific risk rules\nand 20-type extraction\n(Sprint 2)", fillcolor="#FFFFFF", color="#777777", style="rounded,dashed"];
+  }
+  groq [label="Groq API\n(LLM gpt-oss-20b)", fillcolor="#EEEEEE", color="#777777"];
+  user [label="User / study\nparticipant", shape=box, style="filled", fillcolor="#FFF4CC", color="#B8860B"];
+
+  src -> collect -> raw -> ls -> strip -> spans -> kappa -> results;
+  raw -> strip [style=dotted, label="hash check"];
+  cuad -> train -> model;
+  train -> results;
+  model -> transfer; spans -> transfer; transfer -> results;
+  spans -> e3 [style=dashed, color="#777777"];
+  user -> fe -> api -> svc;
+  svc -> db; svc -> files;
+  svc -> groq [label="HTTPS"];
+  model -> svc [xlabel="backend/ml/ model,\nloaded by the app", style=dashed, color="#2F6DB5", fontcolor="#2F6DB5"];
+  e3 -> risk [style=dashed, color="#777777"];
+
+  subgraph cluster_legend { label="Legend"; style="rounded"; color="#BBBBBB"; fontsize=10;
+    l1 [label="Existing LexFlow app\n(reused, approved by guide)", fillcolor="#DCEBFA", color="#2F6DB5", fontsize=8.5];
+    l2 [label="Built in Sprint 1\n(scripts, tested)", fillcolor="#DFF2E1", color="#2E7D32", fontsize=8.5];
+    l3 [label="Manual step\n(done by the team)", fillcolor="#FFF4CC", color="#B8860B", fontsize=8.5];
+    l4 [label="External system\nor dataset", fillcolor="#EEEEEE", color="#777777", fontsize=8.5];
+    l5 [label="Planned\n(Sprint 2-3)", fillcolor="#FFFFFF", color="#777777", style="rounded,dashed", fontsize=8.5];
+    l6 [label="Data store", shape=cylinder, fillcolor="#FFFFFF", fontsize=8.5];
+    l1 -> l2 -> l3 -> l4 -> l5 -> l6 [style=invis];
+    ln1 [label="solid arrow = data flow\ndotted = integrity check\ndashed = runtime load / planned", shape=plaintext, style="", fontsize=8.5];
+    l6 -> ln1 [style=invis];
+  }
+}

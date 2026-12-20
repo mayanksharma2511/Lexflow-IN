@@ -1,0 +1,51 @@
+digraph DEP {
+  graph [rankdir=LR, fontname="DejaVu Sans", fontsize=11, nodesep=0.3, ranksep=0.7, pad=0.2, compound=true];
+  node [fontname="DejaVu Sans", fontsize=9.5, shape=box, style="rounded,filled", fillcolor="#FFFFFF"];
+  edge [fontname="DejaVu Sans", fontsize=8.5, color="#444444", arrowsize=0.7];
+
+  browser [label="Web browser\n(user's device)", shape=box3d, style=filled, fillcolor="#FFF4CC"];
+
+  subgraph cluster_host { label="«device» Docker host (docker-compose.yml)"; style=rounded; color="#2F6DB5"; fontsize=10; bgcolor="#F5F9FE";
+    subgraph cluster_fe { label="«container» lexflow-frontend\nnginx:alpine, port 80"; style=rounded; color="#2F6DB5";
+      fe [label="React build\n(static files)", fillcolor="#DCEBFA", color="#2F6DB5"]; }
+    subgraph cluster_be { label="«container» lexflow-backend\npython:3.13-slim, port 8000"; style=rounded; color="#2F6DB5";
+      be [label="uvicorn + FastAPI app\nTesseract OCR, PyMuPDF\nbackend/ml/*.joblib (copied\nin at build, if present)", fillcolor="#DCEBFA", color="#2F6DB5"];
+      up [label="uploads/documents", shape=cylinder]; }
+    subgraph cluster_db { label="«container» lexflow-postgres\npostgres:16-alpine, port 5432"; style=rounded; color="#2F6DB5";
+      db [label="lexflow database\n(volume: pgdata)", shape=cylinder]; }
+  }
+  groq [label="Groq cloud API\n(openai/gpt-oss-20b)", shape=box3d, style=filled, fillcolor="#EEEEEE"];
+
+  subgraph cluster_lap { label="«device» Research laptop (MacBook Air M3, macOS 15.5)"; style=rounded; color="#2E7D32"; fontsize=10; bgcolor="#F6FBF6";
+    venv [label="Python 3.13 venv\nresearch/scripts, CodeCarbon", fillcolor="#DFF2E1", color="#2E7D32"];
+    lsn [label="Label Studio (local)\none account per annotator", fillcolor="#FFF4CC", color="#B8860B"];
+    raw [label="research/corpus/raw/\n(private, git-ignored)", shape=cylinder];
+    repo [label="git working copy\n(branch sprint-1-setup)", shape=cylinder];
+  }
+  gh [label="GitHub\n(Lexflow-IN repo)", shape=box3d, style=filled, fillcolor="#EEEEEE"];
+  gd [label="Google Drive\n(model backup)", shape=box3d, style=filled, fillcolor="#EEEEEE"];
+  cuad [label="GitHub: Atticus Project\nCUAD data.zip", shape=box3d, style=filled, fillcolor="#EEEEEE"];
+
+  browser -> fe [label="HTTP :80"];
+  browser -> be [label="REST 127.0.0.1:8000/api/v1\n(JWT; base URL set in\nfrontend/src/api/client.ts)"];
+  fe -> be [label="nginx proxy /api/v1/\n(configured, not used\nby the current client)", style=dashed];
+  be -> db [label="SQL :5432"];
+  be -> up;
+  be -> groq [label="HTTPS"];
+  lsn -> raw [dir=both, label="reads text,\nexports JSON"];
+  venv -> raw;
+  venv -> repo [label="writes spans/,\npassages/, results/"];
+  repo -> gh [label="git push (no raw\ntext, no .env)"];
+  venv -> cuad [label="HTTPS download\n(training)"];
+  venv -> gd [label="manual upload\nof .joblib", style=dashed];
+
+  subgraph cluster_legend { label="Legend (UML deployment notation)"; style=rounded; color="#BBBBBB"; fontsize=10;
+    k1 [label="«device» = physical or\nvirtual machine (outer box)", shape=plaintext, style="", fontsize=8];
+    k2 [label="«container» =\nDocker container", shape=plaintext, style="", fontsize=8];
+    k3 [label="External node", shape=box3d, style=filled, fillcolor="#EEEEEE", fontsize=8];
+    k4 [label="Artifact / process", fillcolor="#DCEBFA", color="#2F6DB5", fontsize=8];
+    k5 [label="Storage", shape=cylinder, fontsize=8];
+    k6 [label="arrow = network or file\naccess (protocol:port)\ndashed = manual step", shape=plaintext, style="", fontsize=8];
+    k1 -> k2 -> k3 -> k4 -> k5 -> k6 [style=invis];
+  }
+}

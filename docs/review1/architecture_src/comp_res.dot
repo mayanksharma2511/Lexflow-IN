@@ -1,0 +1,28 @@
+digraph COMP {
+  graph [rankdir=LR, fontname="DejaVu Sans", fontsize=11, nodesep=0.25, ranksep=0.45, pad=0.2, compound=true];
+  node [fontname="DejaVu Sans", fontsize=9.5, shape=component, style=filled, fillcolor="#DCEBFA", color="#2F6DB5"];
+  edge [fontname="DejaVu Sans", fontsize=8, color="#444444", arrowsize=0.6];
+
+  subgraph cluster_res { label="research/ (Sprint 1)"; style=rounded; color="#2E7D32";
+    node [fillcolor="#DFF2E1", color="#2E7D32"];
+    rr [label="record_run.py\n(run metadata)"]; com [label="common.py\n(paths, mapping,\nLS export reader)"];
+    tr [label="train_classifier.py\n(+ CodeCarbon)"]; te [label="transfer_eval.py\n(recall, bootstrap)"];
+    st [label="strip_ls_export.py\n(leak check)"]; pb [label="passage_boundaries.py"]; kp [label="kappa.py\n(two units)"];
+    ev [label="backend/evaluation/\ncuad_eval.py (_overlaps),\nclause_classifier.py", fillcolor="#DCEBFA", color="#2F6DB5"];
+  }
+
+  s_cls [label="backend/app/services/ai/\nclause_classifier.py\n(passages(), find_clauses)"];
+  model [label="backend/ml/\nclause_classifier.joblib", shape=cylinder, fillcolor="#FFFFFF", color="#2E7D32"];
+  cuad [label="CUAD data.zip\n(Atticus Project, GitHub)", shape=box, style="rounded,filled", fillcolor="#EEEEEE", color="#777777"];
+  raw [label="research/corpus/raw/\n(private)", shape=cylinder, fillcolor="#FFFFFF"];
+  out [label="research/corpus/spans/, passages/\nresearch/results/", shape=cylinder, fillcolor="#FFFFFF", color="#2E7D32"];
+  tr -> ev; te -> ev; kp -> ev; pb -> s_cls [label="passages()"]; tr -> model [label="writes"]; te -> model [label="loads"];
+  st -> com; kp -> com; te -> com; tr -> rr [style=dashed, label="run via"]; te -> rr [style=dashed]; kp -> rr [style=dashed];
+  ev -> cuad [label="download"]; st -> raw [label="hash check"]; pb -> raw; st -> out; pb -> out; rr -> out;
+  subgraph cluster_legend { label="Legend"; style=rounded; color="#BBBBBB"; fontsize=10;
+    k1 [label="Existing app component", fontsize=8]; k2 [label="Sprint 1 research component", fillcolor="#DFF2E1", color="#2E7D32", fontsize=8];
+    k3 [label="Data store", shape=cylinder, fillcolor="#FFFFFF", fontsize=8]; k4 [label="External service", shape=box, style="rounded,filled", fillcolor="#EEEEEE", color="#777777", fontsize=8];
+    k5 [label="solid arrow = calls / reads\ndashed = cross-cutting or\nrun through", shape=plaintext, style="", fontsize=8];
+    k1 -> k2 -> k3 -> k4 -> k5 [style=invis];
+  }
+}
