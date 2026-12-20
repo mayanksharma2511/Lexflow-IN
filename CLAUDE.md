@@ -7,7 +7,7 @@ Guide: Dr. V. S. Saranya. Course 21CSP401L. Assessed on **RRL** (Research Readin
 1. **No fabricated data.** Every contract in the corpus is a real document with its source recorded in `research/corpus/sources.csv`. Never generate, synthesise or "fill in" contracts or labels.
 2. **No made-up or hardcoded numbers.** Every metric in docs, slides or the paper is produced by a script in this repo and saved under `research/results/` with the command, date, git commit and environment that produced it. If an experiment has not run, write "pending", never an estimate.
 3. **No assumptions stated as facts.** Mark anything unverified as unverified. Cite real sources only.
-4. **No backdated records.** Sprint 1 runs 21 Dec 2026 – 8 Jan 2027 (re-baselined after Review 1 moved to 9 Jan 2027). Daily stand-ups are recorded on the day they happen.
+4. **No backdated records.** Sprint 1 runs 20 Dec 2026 – 5 Jan 2027 (re-baselined after Review 1 moved to 9 Jan 2027); all Review 1 work must be finished by 5 Jan, 6–8 Jan is buffer only. Daily stand-ups are recorded on the day they happen.
 5. **Privacy.** Real contracts from people are used only with consent and anonymised (names, addresses, phone, Aadhaar/PAN, account numbers, amounts) before they enter the repo. Never use leaked personal documents found online (e.g. Scribd uploads).
 6. Do not commit secrets (`.env`), raw un-anonymised contracts, or CUAD data.
 

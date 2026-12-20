@@ -3,7 +3,7 @@
 Status: planned on 20 Dec 2026. Paste into MS Planner (one bucket per epic, one task per user story,
 acceptance criteria in the task's checklist). Nothing here is a result.
 
-Sprint 1: 21 Dec 2026 – 8 Jan 2027 (Review 1 on 9 Jan 2027). Sprint 1 epics: E1 and E2.
+Sprint 1: 20 Dec 2026 – 5 Jan 2027. All Review 1 work is finished by 5 Jan; 6–8 Jan is buffer only. Review 1 is on 9 Jan 2027. Sprint 1 epics: E1 and E2.
 
 ## E1 — InContract: annotated corpus of real Indian contracts (owner: Pranshu; co-annotator: Mayank)
 
@@ -56,18 +56,19 @@ Sprint 1: 21 Dec 2026 – 8 Jan 2027 (Review 1 on 9 Jan 2027). Sprint 1 epics: E
 
 | Task | User story | Owner | Planned dates |
 |---|---|---|---|
-| Set up MS Planner board and OneNote stand-up notebook | — | Both | 21 Dec |
-| Collect public contracts (lender agreement formats, SEC EDGAR exhibits) | US1.1 | Pranshu | 21–27 Dec |
-| Collect consented contracts from family and friends; anonymise | US1.1, US1.2 | Pranshu (Mayank helps) | 21–27 Dec |
-| Decide the 7 open questions; finalise guide v1.0 | US1.3 | Both | 21–22 Dec |
+| Set up MS Planner board and OneNote stand-up notebook | — | Both | 20–21 Dec |
+| Retrain CUAD classifier with record_run + CodeCarbon | US2.1, US2.2 | Mayank | 20–21 Dec |
+| Collect public contracts (lender agreement formats, SEC EDGAR exhibits) | US1.1 | Pranshu | 20–25 Dec |
+| Collect consented contracts from family and friends; anonymise | US1.1, US1.2 | Pranshu (Mayank helps) | 20–25 Dec |
+| Decide the 7 open questions; finalise guide v1.0 | US1.3 | Both | 20–22 Dec |
 | Install and configure Label Studio | US1.4 | Pranshu | 22 Dec |
-| Retrain CUAD classifier with record_run + CodeCarbon | US2.1, US2.2 | Mayank | 21–22 Dec |
 | Write CUAD ↔ InContract type mapping | US2.3 | Mayank | 22–23 Dec |
-| Write transfer evaluation + bootstrap script (tested on CUAD first) | US2.4, US2.5 | Mayank | 23–28 Dec |
-| Write kappa script (tested before real labels exist) | US1.6 | Mayank | 26–28 Dec |
-| Double-annotate shared subset | US1.5 | Both | 26–31 Dec |
-| Label remaining Sprint 1 contracts | US1.5 | Both | 28 Dec – 2 Jan |
-| Run kappa and transfer study on real labels | US1.6, US2.4 | Mayank | 2–4 Jan |
-| Architecture, functional, test-case documents | — | Mayank (arch), Pranshu (functional) | 3–6 Jan |
-| IEEE draft | US5.1 | Both | 4–7 Jan |
-| Retrospective, RRL declaration, deck, validation form signed | — | Both | 6–8 Jan |
+| Write transfer evaluation + bootstrap script (tested on CUAD first) | US2.4, US2.5 | Mayank | 22–24 Dec |
+| Write kappa script (tested before real labels exist) | US1.6 | Mayank | 23–24 Dec |
+| Double-annotate shared subset | US1.5 | Both | 24–27 Dec |
+| Label remaining Sprint 1 contracts | US1.5 | Both | 26–30 Dec |
+| Run kappa and transfer study on real labels | US1.6, US2.4 | Mayank | 30–31 Dec |
+| Architecture, functional, test-case documents | — | Mayank (arch), Pranshu (functional) | 29 Dec – 2 Jan |
+| IEEE draft with real results | US5.1 | Both | 31 Dec – 3 Jan |
+| Retrospective, RRL declaration, deck, script | — | Both | 2–4 Jan |
+| Rehearsal; validation form signed by guide | — | Both | 4–5 Jan |
