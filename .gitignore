@@ -41,3 +41,6 @@ backend/evaluation/data/
 
 # Trained clause classifier (created by python -m evaluation.clause_classifier)
 backend/ml/
+
+# Raw contracts before anonymisation: never commit
+research/corpus/raw/

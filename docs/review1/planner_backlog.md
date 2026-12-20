@@ -1,0 +1,73 @@
+# MS Planner backlog: epics, user stories, Sprint 1 plan
+
+Status: planned on 20 Dec 2026. Paste into MS Planner (one bucket per epic, one task per user story,
+acceptance criteria in the task's checklist). Nothing here is a result.
+
+Sprint 1: 21 Dec 2026 – 8 Jan 2027 (Review 1 on 9 Jan 2027). Sprint 1 epics: E1 and E2.
+
+## E1 — InContract: annotated corpus of real Indian contracts (owner: Pranshu; co-annotator: Mayank)
+
+| ID | User story | Acceptance criteria | Priority | Sprint |
+|---|---|---|---|---|
+| US1.1 | As a researcher, I want a log of every collected contract with its source, so that the corpus is traceable and contains only real documents. | Every contract has a row in `research/corpus/sources.csv`; source is a URL or "shared with consent"; signed vs standard-format recorded. | Must | 1 |
+| US1.2 | As a researcher, I want contracts from people anonymised before they enter the repo, so that no personal data is stored or published. | Names, addresses, phone, Aadhaar/PAN, account numbers and amounts removed; raw files only in `research/corpus/raw/` (git-ignored); `anonymised = yes` before commit. | Must | 1 |
+| US1.3 | As a researcher, I want a written annotation guide with definitions for all 20 clause types, so that both annotators label the same way. | 14 CUAD definitions quoted with source; 6 India-specific definitions reviewed by both members; open questions in section 5 decided and recorded. | Must | 1 |
+| US1.4 | As a researcher, I want a Label Studio project configured for the 20 types, so that contracts can be labelled at span level and exported. | Label Studio runs locally; config has the 20 labels; one test export works. | Must | 1 |
+| US1.5 | As a researcher, I want both annotators to label the same subset independently, so that inter-annotator agreement can be measured. | Shared subset chosen before labelling; labelled without discussion; exports saved. | Must | 1 |
+| US1.6 | As a researcher, I want Cohen's kappa computed by a script on the shared subset, so that annotation reliability is reported with evidence. | Script reads the two exports; reports kappa per clause type and overall; run recorded with `record_run.py`. | Must | 1 |
+| US1.7 | As a researcher, I want the corpus to reach 150+ contracts across rental, employment, service and loan, so that the full experiments have enough data. | 150+ rows in `sources.csv`, all anonymised and labelled. | Must | 2 |
+
+## E2 — US → India transfer study (owner: Mayank)
+
+| ID | User story | Acceptance criteria | Priority | Sprint |
+|---|---|---|---|---|
+| US2.1 | As a researcher, I want the CUAD clause classifier retrained in a recorded run, so that the baseline used in this project is reproducible. | Training run via `record_run.py`; model file and CUAD test metrics saved in `research/results/`. | Must | 1 |
+| US2.2 | As a researcher, I want the energy and carbon of the training run measured, so that the sustainability requirement is met. | CodeCarbon installed; one training run logged with its emissions file. | Must | 1 |
+| US2.3 | As a researcher, I want a mapping between CUAD types and InContract types, so that only comparable types are evaluated. | Mapping file lists which types are shared, CUAD-only and India-only, with a reason for each. | Must | 1 |
+| US2.4 | As a researcher, I want the CUAD-trained classifier evaluated on labelled Indian contracts, so that the drop in recall per clause type is measured. | Script uses the same matching rule as the CUAD evaluation; reports recall per shared type; recorded run. | Must | 1 |
+| US2.5 | As a researcher, I want bootstrap confidence intervals over contracts, so that small-sample results are not overstated. | 95% intervals reported for each recall figure; number of contracts stated. | Must | 1 |
+| US2.6 | As a researcher, I want the general LLM evaluated on the same Indian contracts, so that the transfer gap of a model not trained on CUAD can be compared. | Same contracts and matching rule; every model reply saved; quote-verification failures counted. | Should | 2 |
+
+## E3 — Grounded hybrid extraction for Indian contracts (owner: Mayank)
+
+| ID | User story | Acceptance criteria | Priority | Sprint |
+|---|---|---|---|---|
+| US3.1 | As a researcher, I want the classifier retrained on InContract training contracts, so that it covers the India-specific types. | Train/test split fixed before training; test contracts never used for training. | Must | 2 |
+| US3.2 | As a researcher, I want InLegalBERT compared against the classifier, so that a pretrained Indian legal model is a baseline. | Same split and metrics; recorded runs. | Should | 2 |
+| US3.3 | As a researcher, I want LLM and classifier findings fused with every quote verified, so that the hybrid's recall and unverified rate are measured. | Recall and unverified-finding rate on the held-out set; targets ≥85% and ≤5% reported as met or not met. | Must | 2 |
+| US3.4 | As a researcher, I want India-specific risk rules with their legal basis, so that each flagged risk has a stated reason. | Each rule cites its statute or source; rules tested. | Should | 2 |
+
+## E4 — LexFlow application and user study (owner: Pranshu)
+
+| ID | User story | Acceptance criteria | Priority | Sprint |
+|---|---|---|---|---|
+| US4.1 | As a researcher, I want the web app to show InContract clause types and verified quotes, so that participants use the method under test. | India-specific types visible; unverified quotes marked. | Must | 3 |
+| US4.2 | As a researcher, I want a user-study protocol with consent, so that the study is ethical and repeatable. | Protocol, consent form, tasks and questionnaire written before recruiting. | Must | 2 |
+| US4.3 | As a researcher, I want 20+ non-lawyers to answer clause questions with and without LexFlow, so that time and accuracy are compared. | Counterbalanced design; raw responses saved; analysis script recorded. | Must | 3 |
+
+## E5 — Publication (owners: both)
+
+| ID | User story | Acceptance criteria | Priority | Sprint |
+|---|---|---|---|---|
+| US5.1 | As a researcher, I want an IEEE-format draft with problem, related work, method and preliminary results, so that the Review 1 article requirement is met. | Draft in IEEE template; every number traceable to `research/results/`; missing results marked pending. | Must | 1 |
+| US5.2 | As a researcher, I want the full paper submitted to a Scopus/SCI-indexed venue, so that RRL 7 is reached. | Submission confirmation saved. | Must | 3 |
+
+## Sprint 1 tasks (dates are planned, not done)
+
+| Task | User story | Owner | Planned dates |
+|---|---|---|---|
+| Set up MS Planner board and OneNote stand-up notebook | — | Both | 21 Dec |
+| Collect public contracts (lender agreement formats, SEC EDGAR exhibits) | US1.1 | Pranshu | 21–27 Dec |
+| Collect consented contracts from family and friends; anonymise | US1.1, US1.2 | Pranshu (Mayank helps) | 21–27 Dec |
+| Decide the 7 open questions; finalise guide v1.0 | US1.3 | Both | 21–22 Dec |
+| Install and configure Label Studio | US1.4 | Pranshu | 22 Dec |
+| Retrain CUAD classifier with record_run + CodeCarbon | US2.1, US2.2 | Mayank | 21–22 Dec |
+| Write CUAD ↔ InContract type mapping | US2.3 | Mayank | 22–23 Dec |
+| Write transfer evaluation + bootstrap script (tested on CUAD first) | US2.4, US2.5 | Mayank | 23–28 Dec |
+| Write kappa script (tested before real labels exist) | US1.6 | Mayank | 26–28 Dec |
+| Double-annotate shared subset | US1.5 | Both | 26–31 Dec |
+| Label remaining Sprint 1 contracts | US1.5 | Both | 28 Dec – 2 Jan |
+| Run kappa and transfer study on real labels | US1.6, US2.4 | Mayank | 2–4 Jan |
+| Architecture, functional, test-case documents | — | Mayank (arch), Pranshu (functional) | 3–6 Jan |
+| IEEE draft | US5.1 | Both | 4–7 Jan |
+| Retrospective, RRL declaration, deck, validation form signed | — | Both | 6–8 Jan |
