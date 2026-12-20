@@ -49,9 +49,9 @@ def run(tmp_path, monkeypatch):
     raw, out = tmp_path / "raw", tmp_path / "spans"
     raw.mkdir()
 
-    def _run(tasks, *options):
+    def _run(tasks, *options, text=TEXT):
         for t in tasks:
-            (raw / f"{t['data']['contract_id']}.txt").write_bytes(TEXT.encode())
+            (raw / f"{t['data']['contract_id']}.txt").write_bytes(text.encode())
         export = tmp_path / "export.json"
         export.write_text(json.dumps(tasks))
         monkeypatch.setattr(sys, "argv", ["strip", str(export), "--raw-dir", str(raw), "--out", str(out), *options])
@@ -72,12 +72,13 @@ def test_clean_export(run):
     record = json.loads(written)
     assert record == {
         "contract_id": ID, "text_sha256": strip.text_hash(TEXT), "text_length": len(TEXT),
-        "spans": [{"start": SPAN_ONE[0], "end": SPAN_ONE[1], "label": "Insurance", "annotator": 1},
-                  {"start": SPAN_TWO[0], "end": SPAN_TWO[1], "label": "Notice period", "annotator": 1}],
+        "annotations": [{"annotator": 1, "completed_at": "2026-12-20T10:05:00.000000Z", "spans": [
+            {"start": SPAN_ONE[0], "end": SPAN_ONE[1], "label": "Insurance"},
+            {"start": SPAN_TWO[0], "end": SPAN_TWO[1], "label": "Notice period"}]}],
     }
     for word in (ONE + " " + TWO).split():
         assert word not in written
-    assert [s["text"] for s in strip.load_spans(ID, run.raw, run.out)] == [ONE, TWO]
+    assert [(s["annotator"], s["text"]) for s in strip.load_spans(ID, run.raw, run.out)] == [(1, ONE), (1, TWO)]
 
 
 @pytest.mark.parametrize("leak", [ONE, TWO, TWO.replace("\n", "\\n"), ONE[5:35], f"see: {TWO[:30]}"])
@@ -86,7 +87,7 @@ def test_leaked_text_is_refused(run, monkeypatch, leak):
 
     def leaky(t, text):
         record = original(t, text)
-        record["spans"][0]["text"] = leak
+        record["annotations"][0]["spans"][0]["text"] = leak
         return record
 
     monkeypatch.setattr(strip, "strip_task", leaky)
@@ -130,9 +131,43 @@ def test_all_annotators_are_kept(run):
     out = run([task([annotation(1, [result(SPAN_ONE, "Insurance")]),
                      annotation(second, [result(SPAN_ONE, "Insurance"), result(SPAN_TWO, "Audit Rights")], 2), skipped])])
     written = (out / f"{ID}.json").read_text()
-    assert [(s["annotator"], s["start"], s["label"]) for s in json.loads(written)["spans"]] == [
+    assert [(a["annotator"], s["start"], s["label"]) for a in json.loads(written)["annotations"] for s in a["spans"]] == [
         (1, SPAN_ONE[0], "Insurance"), (2, SPAN_ONE[0], "Insurance"), (2, SPAN_TWO[0], "Audit Rights")]
     assert "example.com" not in written and "Person" not in written
+
+
+def test_reviewed_but_labelled_nothing_is_recorded(run):
+    out = run([task([annotation(1, []), annotation(2, [result(SPAN_ONE, "Insurance")], 2)])])
+    assert json.loads((out / f"{ID}.json").read_text())["annotations"] == [
+        {"annotator": 1, "completed_at": "2026-12-20T10:05:00.000000Z", "spans": []},
+        {"annotator": 2, "completed_at": "2026-12-20T10:05:00.000000Z",
+         "spans": [{"start": SPAN_ONE[0], "end": SPAN_ONE[1], "label": "Insurance"}]}]
+
+
+def test_one_annotator_cannot_appear_twice(run):
+    with pytest.raises(SystemExit, match="more than one annotation"):
+        run([task([annotation(1, []), annotation(1, [], 2)])])
+
+
+LABEL = "Arbitration seat and jurisdiction"
+
+
+@pytest.mark.parametrize("heading", [LABEL, f'"{LABEL}"', f'"label": "{LABEL}"'])
+def test_label_name_in_the_contract_is_not_a_leak(run, heading):
+    assert len(LABEL) > strip.LEAK_CHARS and LABEL in strip.config_labels()
+    text = f"TEST FIXTURE\n{heading}\n{ONE}\n"
+    span = (text.index(ONE), text.index(ONE) + len(ONE))
+    out = run([task([annotation(1, [result(span, LABEL, text)])], text=text)], text=text)
+    assert json.loads((out / f"{ID}.json").read_text())["annotations"][0]["spans"][0]["label"] == LABEL
+
+
+@pytest.mark.parametrize("leak", [f"{LABEL} zorvex", f"1. {LABEL}", LABEL[:30], ONE])
+def test_text_around_a_label_name_is_still_a_leak(leak):
+    text = f"TEST FIXTURE 1. {LABEL} zorvex. {ONE}"
+    record = {"contract_id": ID, "label": LABEL}
+    strip.check_no_text([record], {ID: text})
+    with pytest.raises(ValueError, match="Contract text"):
+        strip.check_no_text([record | {"x": leak}], {ID: text})
 
 
 def _change(path, value):
@@ -153,6 +188,7 @@ VALUE = ("annotations", 0, "result", 0, "value")
     ((*VALUE, "end"), 10_000, "outside the text"),
     ((*VALUE, "labels"), ["Nonsense"], "not one of the 20"),
     (("annotations", 0, "completed_by"), None, "no annotator ID"),
+    (("annotations", 0, "updated_at"), "Zorvex", "no valid updated_at"),
 ])
 def test_bad_exports_are_refused(run, path, value, message):
     with pytest.raises(SystemExit, match=message):

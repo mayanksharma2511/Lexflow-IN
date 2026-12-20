@@ -65,8 +65,8 @@ A Label Studio export contains the contract's full text and the text of each lab
 
     venv/bin/python ../research/scripts/strip_ls_export.py ../research/corpus/raw/<export>.json
 
-This writes one file per contract to `research/corpus/spans/` with positions, labels and the annotator's Label Studio
-user ID, but no text. It refuses to write if it finds contract text in its output. If the two annotators export
+This writes one file per contract to `research/corpus/spans/` with, for each annotator, their Label Studio user ID, when
+they last saved, and the positions and labels, but no text. An annotator who found no clauses is recorded too. It refuses to write if it finds contract text in its output. If the two annotators export
 separately, use a different `--out` folder for each.
 
 ## 4. Logging (sources.csv)
