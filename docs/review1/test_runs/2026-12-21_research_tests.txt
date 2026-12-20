@@ -1,0 +1,73 @@
+pytest -v research/tests, run 21 Dec 2026, before 02:45 IST on a fresh clone of sprint-1-setup at 284826d, Python 3.13.18 (Linux); CUAD data not present, so one test is skipped.
+
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /home/claude/v/bin/python
+rootdir: /home/claude/lx
+plugins: anyio-4.14.2
+collecting ... collected 54 items
+
+../research/tests/test_kappa_stripped.py::test_both_paths_give_the_same_kappa PASSED [  1%]
+../research/tests/test_kappa_stripped.py::test_passage_files_have_positions_and_no_text PASSED [  3%]
+../research/tests/test_kappa_stripped.py::test_passages_need_the_labelled_text PASSED [  5%]
+../research/tests/test_kappa_stripped.py::test_single_annotator_contracts_are_left_out_and_listed PASSED [  7%]
+../research/tests/test_kappa_stripped.py::test_mismatched_files_stop PASSED [  9%]
+../research/tests/test_kappa_stripped.py::test_commands_keep_invented_contracts_out_of_results PASSED [ 11%]
+../research/tests/test_kappa_stripped.py::test_command_writes_both_units PASSED [ 12%]
+../research/tests/test_research_scripts.py::test_types_agree_everywhere PASSED [ 14%]
+../research/tests/test_research_scripts.py::test_export_is_read PASSED   [ 16%]
+../research/tests/test_research_scripts.py::test_fixtures_are_refused_by_default PASSED [ 18%]
+../research/tests/test_research_scripts.py::test_bad_exports_stop[<lambda>-expected exactly 1_0] PASSED [ 20%]
+../research/tests/test_research_scripts.py::test_bad_exports_stop[<lambda>-expected exactly 1_1] PASSED [ 22%]
+../research/tests/test_research_scripts.py::test_bad_exports_stop[<lambda>-not the text] PASSED [ 24%]
+../research/tests/test_research_scripts.py::test_bad_exports_stop[<lambda>-outside] PASSED [ 25%]
+../research/tests/test_research_scripts.py::test_bad_exports_stop[<lambda>-unknown clause type] PASSED [ 27%]
+../research/tests/test_research_scripts.py::test_kappa_worked_example_and_sklearn PASSED [ 29%]
+../research/tests/test_research_scripts.py::test_kappa_undefined_when_type_never_used PASSED [ 31%]
+../research/tests/test_research_scripts.py::test_kappa_is_defined_for_one_yes_in_many PASSED [ 33%]
+../research/tests/test_research_scripts.py::test_agreement_depends_on_unit PASSED [ 35%]
+../research/tests/test_research_scripts.py::test_passage_unit_uses_the_cuad_overlap_rule PASSED [ 37%]
+../research/tests/test_research_scripts.py::test_agreement_needs_the_same_contracts PASSED [ 38%]
+../research/tests/test_research_scripts.py::test_command_refuses_fixtures_and_unrecorded_runs PASSED [ 40%]
+../research/tests/test_research_scripts.py::test_contracts_must_be_in_sources PASSED [ 42%]
+../research/tests/test_research_scripts.py::test_bootstrap_interval PASSED [ 44%]
+../research/tests/test_research_scripts.py::test_bootstrap_edge_cases PASSED [ 46%]
+../research/tests/test_research_scripts.py::test_difference PASSED       [ 48%]
+../research/tests/test_research_scripts.py::test_cuad_survives_the_label_studio_format SKIPPED [ 50%]
+../research/tests/test_strip_ls_export.py::test_clean_export PASSED      [ 51%]
+../research/tests/test_strip_ls_export.py::test_leaked_text_is_refused[Zorvex blimmon quatly frendle oppish tarvoo \u201cwexil\u201d n\xe9pta grundle.] PASSED [ 53%]
+../research/tests/test_strip_ls_export.py::test_leaked_text_is_refused[Mubble skarn vintoo hespril\ndraxon felmick yorbit cantle wimsor plonk.] PASSED [ 55%]
+../research/tests/test_strip_ls_export.py::test_leaked_text_is_refused[Mubble skarn vintoo hespril\\ndraxon felmick yorbit cantle wimsor plonk.] PASSED [ 57%]
+../research/tests/test_strip_ls_export.py::test_leaked_text_is_refused[x blimmon quatly frendle oppis] PASSED [ 59%]
+../research/tests/test_strip_ls_export.py::test_leaked_text_is_refused[see: Mubble skarn vintoo hespril\ndr] PASSED [ 61%]
+../research/tests/test_strip_ls_export.py::test_leak_limit_is_30_characters PASSED [ 62%]
+../research/tests/test_strip_ls_export.py::test_one_leak_stops_every_file PASSED [ 64%]
+../research/tests/test_strip_ls_export.py::test_loader_refuses_changed_text PASSED [ 66%]
+../research/tests/test_strip_ls_export.py::test_all_annotators_are_kept PASSED [ 68%]
+../research/tests/test_strip_ls_export.py::test_reviewed_but_labelled_nothing_is_recorded PASSED [ 70%]
+../research/tests/test_strip_ls_export.py::test_one_annotator_cannot_appear_twice PASSED [ 72%]
+../research/tests/test_strip_ls_export.py::test_label_name_in_the_contract_is_not_a_leak[Arbitration seat and jurisdiction] PASSED [ 74%]
+../research/tests/test_strip_ls_export.py::test_label_name_in_the_contract_is_not_a_leak["Arbitration seat and jurisdiction"] PASSED [ 75%]
+../research/tests/test_strip_ls_export.py::test_label_name_in_the_contract_is_not_a_leak["label": "Arbitration seat and jurisdiction"] PASSED [ 77%]
+../research/tests/test_strip_ls_export.py::test_text_around_a_label_name_is_still_a_leak[Arbitration seat and jurisdiction zorvex] PASSED [ 79%]
+../research/tests/test_strip_ls_export.py::test_text_around_a_label_name_is_still_a_leak[1. Arbitration seat and jurisdiction] PASSED [ 81%]
+../research/tests/test_strip_ls_export.py::test_text_around_a_label_name_is_still_a_leak[Arbitration seat and jurisdict] PASSED [ 83%]
+../research/tests/test_strip_ls_export.py::test_text_around_a_label_name_is_still_a_leak[Zorvex blimmon quatly frendle oppish tarvoo \u201cwexil\u201d n\xe9pta grundle.] PASSED [ 85%]
+../research/tests/test_strip_ls_export.py::test_bad_exports_are_refused[path0-value0-differs from the private text] PASSED [ 87%]
+../research/tests/test_strip_ls_export.py::test_bad_exports_are_refused[path1-17-not the text that was labelled] PASSED [ 88%]
+../research/tests/test_strip_ls_export.py::test_bad_exports_are_refused[path2-10000-outside the text] PASSED [ 90%]
+../research/tests/test_strip_ls_export.py::test_bad_exports_are_refused[path3-value3-not one of the 20] PASSED [ 92%]
+../research/tests/test_strip_ls_export.py::test_bad_exports_are_refused[path4-None-no annotator ID] PASSED [ 94%]
+../research/tests/test_strip_ls_export.py::test_bad_exports_are_refused[path5-Zorvex-no valid updated_at] PASSED [ 96%]
+../research/tests/test_strip_ls_export.py::test_existing_files_need_overwrite PASSED [ 98%]
+../research/tests/test_strip_ls_export.py::test_fixtures_and_unsafe_ids_stay_out_of_the_repo PASSED [100%]
+
+=============================== warnings summary ===============================
+../../v/lib/python3.13/site-packages/anyio/pytest_plugin.py:14
+  /home/claude/v/lib/python3.13/site-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=================== 53 passed, 1 skipped, 1 warning in 6.01s ===================
