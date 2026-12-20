@@ -1,0 +1,179 @@
+{
+  "data_sha256": {
+    "train_separate_questions.json": "7de21d2bb741ac939e2a839ef9640634a5e0f9f40ea2b82c6833baf7db33dab4",
+    "test.json": "007b6a40b0c65247f881627375c3d2e9b6aeeb5dfa89957494feed0765a1a073"
+  },
+  "model_sha256": "8efdf01d4ed732fa0013b7624f7ab7ad43c0786e84bdb2259487180f82afa9b2",
+  "training_contracts": 408,
+  "training_passages": 102631,
+  "test_contracts": 102,
+  "all_types": {
+    "labelled": 636,
+    "found": 538,
+    "recall": 0.8459119496855346,
+    "findings": 861,
+    "findings_matching_a_label": 595,
+    "share_matching_a_label": 0.6910569105691057
+  },
+  "all_types_strict_matching": {
+    "labelled": 636,
+    "found": 495,
+    "recall": 0.7783018867924528,
+    "findings": 861,
+    "findings_matching_a_label": 551,
+    "share_matching_a_label": 0.6399535423925667
+  },
+  "near_duplicate_test_contracts": 1,
+  "all_types_without_near_duplicates": {
+    "labelled": 630,
+    "found": 532,
+    "recall": 0.8444444444444444,
+    "findings": 851,
+    "findings_matching_a_label": 589,
+    "share_matching_a_label": 0.6921269095182139
+  },
+  "by_type": {
+    "Effective Date": {
+      "labelled": 70,
+      "found": 45,
+      "recall": 0.6428571428571429,
+      "findings": 89,
+      "findings_matching_a_label": 45,
+      "share_matching_a_label": 0.5056179775280899,
+      "threshold": 0.7,
+      "max_passages": 1
+    },
+    "Expiration Date": {
+      "labelled": 78,
+      "found": 71,
+      "recall": 0.9102564102564102,
+      "findings": 82,
+      "findings_matching_a_label": 71,
+      "share_matching_a_label": 0.8658536585365854,
+      "threshold": 0.3,
+      "max_passages": 1
+    },
+    "Renewal Term": {
+      "labelled": 26,
+      "found": 25,
+      "recall": 0.9615384615384616,
+      "findings": 38,
+      "findings_matching_a_label": 25,
+      "share_matching_a_label": 0.6578947368421053,
+      "threshold": 0.5,
+      "max_passages": 1
+    },
+    "Governing Law": {
+      "labelled": 83,
+      "found": 80,
+      "recall": 0.963855421686747,
+      "findings": 83,
+      "findings_matching_a_label": 80,
+      "share_matching_a_label": 0.963855421686747,
+      "threshold": 0.5,
+      "max_passages": 1
+    },
+    "Termination For Convenience": {
+      "labelled": 29,
+      "found": 25,
+      "recall": 0.8620689655172413,
+      "findings": 70,
+      "findings_matching_a_label": 28,
+      "share_matching_a_label": 0.4,
+      "threshold": 0.9,
+      "max_passages": 2
+    },
+    "Anti-Assignment": {
+      "labelled": 72,
+      "found": 66,
+      "recall": 0.9166666666666666,
+      "findings": 72,
+      "findings_matching_a_label": 66,
+      "share_matching_a_label": 0.9166666666666666,
+      "threshold": 0.5,
+      "max_passages": 1
+    },
+    "Exclusivity": {
+      "labelled": 33,
+      "found": 26,
+      "recall": 0.7878787878787878,
+      "findings": 60,
+      "findings_matching_a_label": 32,
+      "share_matching_a_label": 0.5333333333333333,
+      "threshold": 0.8,
+      "max_passages": 2
+    },
+    "Non-Compete": {
+      "labelled": 23,
+      "found": 16,
+      "recall": 0.6956521739130435,
+      "findings": 30,
+      "findings_matching_a_label": 16,
+      "share_matching_a_label": 0.5333333333333333,
+      "threshold": 0.7,
+      "max_passages": 1
+    },
+    "Cap On Liability": {
+      "labelled": 44,
+      "found": 42,
+      "recall": 0.9545454545454546,
+      "findings": 65,
+      "findings_matching_a_label": 63,
+      "share_matching_a_label": 0.9692307692307692,
+      "threshold": 0.9,
+      "max_passages": 2
+    },
+    "Insurance": {
+      "labelled": 32,
+      "found": 26,
+      "recall": 0.8125,
+      "findings": 32,
+      "findings_matching_a_label": 26,
+      "share_matching_a_label": 0.8125,
+      "threshold": 0.9,
+      "max_passages": 1
+    },
+    "Audit Rights": {
+      "labelled": 38,
+      "found": 33,
+      "recall": 0.868421052631579,
+      "findings": 63,
+      "findings_matching_a_label": 52,
+      "share_matching_a_label": 0.8253968253968254,
+      "threshold": 0.8,
+      "max_passages": 2
+    },
+    "License Grant": {
+      "labelled": 50,
+      "found": 41,
+      "recall": 0.82,
+      "findings": 47,
+      "findings_matching_a_label": 41,
+      "share_matching_a_label": 0.8723404255319149,
+      "threshold": 0.9,
+      "max_passages": 1
+    },
+    "Change Of Control": {
+      "labelled": 26,
+      "found": 21,
+      "recall": 0.8076923076923077,
+      "findings": 102,
+      "findings_matching_a_label": 29,
+      "share_matching_a_label": 0.28431372549019607,
+      "threshold": 0.5,
+      "max_passages": 3
+    },
+    "Minimum Commitment": {
+      "labelled": 32,
+      "found": 21,
+      "recall": 0.65625,
+      "findings": 28,
+      "findings_matching_a_label": 21,
+      "share_matching_a_label": 0.75,
+      "threshold": 0.9,
+      "max_passages": 1
+    }
+  },
+  "training_emissions_kg_co2eq": 0.00037573761379562767,
+  "note": "Share matching a label is a lower bound on precision: CUAD does not label every fitting passage."
+}

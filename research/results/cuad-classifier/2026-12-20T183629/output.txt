@@ -1,0 +1,259 @@
+[codecarbon INFO @ 18:36:30] offline tracker init
+[codecarbon WARNING @ 18:36:30] Multiple instances of codecarbon are allowed to run at the same time.
+/Users/mayanksharma/lexflow-in/backend/../research/scripts/train_classifier.py:36: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  tracker = OfflineEmissionsTracker(
+[codecarbon INFO @ 18:36:30] Emissions data (if any) will be saved to file /Users/mayanksharma/lexflow-in/research/results/cuad-classifier/2026-12-20T183629/emissions.csv
+[codecarbon WARNING @ 18:36:30] Error while trying to count physical CPUs: [Errno 2] No such file or directory: 'lscpu'. Defaulting to 1.
+[codecarbon INFO @ 18:36:30] [setup] RAM Tracking...
+[codecarbon INFO @ 18:36:30] [setup] CPU Tracking...
+[codecarbon INFO @ 18:36:30] [setup] GPU Tracking...
+[codecarbon INFO @ 18:36:30] No GPU found.
+[codecarbon WARNING @ 18:36:30] No CPU tracking mode found. Falling back on CPU load mode.
+[codecarbon INFO @ 18:36:30] The below tracking methods have been set up:
+                RAM Tracking Method: RAM power estimation model
+                CPU Tracking Method: cpu_load
+                GPU Tracking Method: Unspecified
+            
+[codecarbon INFO @ 18:36:30] >>> Tracker's metadata:
+[codecarbon INFO @ 18:36:30]   Platform system: macOS-15.5-arm64-arm-64bit-Mach-O
+[codecarbon INFO @ 18:36:30]   Python version: 3.13.14
+[codecarbon INFO @ 18:36:30]   CodeCarbon version: 3.3.3
+[codecarbon INFO @ 18:36:30]   Available RAM : 8.000 GB
+[codecarbon INFO @ 18:36:30]   CPU count: 8 thread(s) in 1 physical CPU(s)
+[codecarbon INFO @ 18:36:30]   CPU model: Apple M3
+[codecarbon INFO @ 18:36:30]   GPU count: 0
+[codecarbon INFO @ 18:36:30]   GPU model: 
+[codecarbon INFO @ 18:36:30] Energy consumed for RAM : 0.000000 kWh. RAM Power : 3.0 W
+[codecarbon INFO @ 18:36:30] Delta energy consumed for CPU with cpu_load : 0.000000 kWh, power : 8.5 W
+[codecarbon INFO @ 18:36:30] Energy consumed for All CPU : 0.000000 kWh
+[codecarbon INFO @ 18:36:30] 0.000000 kWh of electricity and 0.000000 L of water were used since the beginning.
+Tuning on 327 training contracts, validating on 81 ...
+[codecarbon INFO @ 18:36:45] Energy consumed for RAM : 0.000013 kWh. RAM Power : 3.0 W
+[codecarbon INFO @ 18:36:45] Delta energy consumed for CPU with cpu_load : 0.000036 kWh, power : 8.72964353137011 W
+[codecarbon INFO @ 18:36:45] Energy consumed for All CPU : 0.000036 kWh
+[codecarbon INFO @ 18:36:45] 0.000049 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 18:37:00] Energy consumed for RAM : 0.000025 kWh. RAM Power : 3.0 W
+[codecarbon INFO @ 18:37:00] Delta energy consumed for CPU with cpu_load : 0.000037 kWh, power : 8.801866477761779 W
+[codecarbon INFO @ 18:37:00] Energy consumed for All CPU : 0.000073 kWh
+[codecarbon INFO @ 18:37:00] 0.000098 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 18:37:15] Energy consumed for RAM : 0.000038 kWh. RAM Power : 3.0 W
+[codecarbon INFO @ 18:37:15] Delta energy consumed for CPU with cpu_load : 0.000036 kWh, power : 8.744406134709887 W
+[codecarbon INFO @ 18:37:15] Energy consumed for All CPU : 0.000110 kWh
+[codecarbon INFO @ 18:37:15] 0.000147 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 18:37:30] Energy consumed for RAM : 0.000050 kWh. RAM Power : 3.0 W
+[codecarbon INFO @ 18:37:30] Delta energy consumed for CPU with cpu_load : 0.000036 kWh, power : 8.748678337323492 W
+[codecarbon INFO @ 18:37:30] Energy consumed for All CPU : 0.000146 kWh
+[codecarbon INFO @ 18:37:30] 0.000196 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 18:37:45] Energy consumed for RAM : 0.000063 kWh. RAM Power : 3.0 W
+[codecarbon INFO @ 18:37:45] Delta energy consumed for CPU with cpu_load : 0.000036 kWh, power : 8.72752614786787 W
+[codecarbon INFO @ 18:37:45] Energy consumed for All CPU : 0.000182 kWh
+[codecarbon INFO @ 18:37:45] 0.000245 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 18:38:00] Energy consumed for RAM : 0.000075 kWh. RAM Power : 3.0 W
+[codecarbon INFO @ 18:38:00] Delta energy consumed for CPU with cpu_load : 0.000041 kWh, power : 9.779743015156901 W
+[codecarbon INFO @ 18:38:00] Energy consumed for All CPU : 0.000223 kWh
+[codecarbon INFO @ 18:38:00] 0.000298 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 18:38:15] Energy consumed for RAM : 0.000088 kWh. RAM Power : 3.0 W
+[codecarbon INFO @ 18:38:15] Delta energy consumed for CPU with cpu_load : 0.000036 kWh, power : 8.736645357394542 W
+[codecarbon INFO @ 18:38:15] Energy consumed for All CPU : 0.000259 kWh
+[codecarbon INFO @ 18:38:15] 0.000347 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 18:38:15] 0.002211 g.CO2eq/s mean an estimation of 69.71698128621527 kg.CO2eq/year
+[codecarbon INFO @ 18:38:30] Energy consumed for RAM : 0.000100 kWh. RAM Power : 3.0 W
+[codecarbon INFO @ 18:38:30] Delta energy consumed for CPU with cpu_load : 0.000036 kWh, power : 8.751243843655674 W
+[codecarbon INFO @ 18:38:30] Energy consumed for All CPU : 0.000296 kWh
+[codecarbon INFO @ 18:38:30] 0.000396 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 18:38:45] Energy consumed for RAM : 0.000113 kWh. RAM Power : 3.0 W
+[codecarbon INFO @ 18:38:45] Delta energy consumed for CPU with cpu_load : 0.000037 kWh, power : 8.993832369444071 W
+[codecarbon INFO @ 18:38:45] Energy consumed for All CPU : 0.000333 kWh
+[codecarbon INFO @ 18:38:45] 0.000446 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 18:39:00] Energy consumed for RAM : 0.000125 kWh. RAM Power : 3.0 W
+[codecarbon INFO @ 18:39:00] Delta energy consumed for CPU with cpu_load : 0.000036 kWh, power : 8.722230921238705 W
+[codecarbon INFO @ 18:39:00] Energy consumed for All CPU : 0.000370 kWh
+[codecarbon INFO @ 18:39:00] 0.000495 kWh of electricity and 0.000000 L of water were used since the beginning.
+Refitting on all 408 training contracts ...
+[codecarbon INFO @ 18:39:15] Energy consumed for RAM : 0.000138 kWh. RAM Power : 3.0 W
+[codecarbon INFO @ 18:39:15] Delta energy consumed for CPU with cpu_load : 0.000037 kWh, power : 8.848218673321066 W
+[codecarbon INFO @ 18:39:15] Energy consumed for All CPU : 0.000407 kWh
+[codecarbon INFO @ 18:39:15] 0.000544 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 18:39:20] Energy consumed for RAM : 0.000142 kWh. RAM Power : 3.0 W
+[codecarbon INFO @ 18:39:20] Delta energy consumed for CPU with cpu_load : 0.000012 kWh, power : 8.759468810949947 W
+[codecarbon INFO @ 18:39:20] Energy consumed for All CPU : 0.000419 kWh
+[codecarbon INFO @ 18:39:20] 0.000561 kWh of electricity and 0.000000 L of water were used since the beginning.
+{
+  "data_sha256": {
+    "train_separate_questions.json": "7de21d2bb741ac939e2a839ef9640634a5e0f9f40ea2b82c6833baf7db33dab4",
+    "test.json": "007b6a40b0c65247f881627375c3d2e9b6aeeb5dfa89957494feed0765a1a073"
+  },
+  "model_sha256": "8efdf01d4ed732fa0013b7624f7ab7ad43c0786e84bdb2259487180f82afa9b2",
+  "training_contracts": 408,
+  "training_passages": 102631,
+  "test_contracts": 102,
+  "all_types": {
+    "labelled": 636,
+    "found": 538,
+    "recall": 0.8459119496855346,
+    "findings": 861,
+    "findings_matching_a_label": 595,
+    "share_matching_a_label": 0.6910569105691057
+  },
+  "all_types_strict_matching": {
+    "labelled": 636,
+    "found": 495,
+    "recall": 0.7783018867924528,
+    "findings": 861,
+    "findings_matching_a_label": 551,
+    "share_matching_a_label": 0.6399535423925667
+  },
+  "near_duplicate_test_contracts": 1,
+  "all_types_without_near_duplicates": {
+    "labelled": 630,
+    "found": 532,
+    "recall": 0.8444444444444444,
+    "findings": 851,
+    "findings_matching_a_label": 589,
+    "share_matching_a_label": 0.6921269095182139
+  },
+  "by_type": {
+    "Effective Date": {
+      "labelled": 70,
+      "found": 45,
+      "recall": 0.6428571428571429,
+      "findings": 89,
+      "findings_matching_a_label": 45,
+      "share_matching_a_label": 0.5056179775280899,
+      "threshold": 0.7,
+      "max_passages": 1
+    },
+    "Expiration Date": {
+      "labelled": 78,
+      "found": 71,
+      "recall": 0.9102564102564102,
+      "findings": 82,
+      "findings_matching_a_label": 71,
+      "share_matching_a_label": 0.8658536585365854,
+      "threshold": 0.3,
+      "max_passages": 1
+    },
+    "Renewal Term": {
+      "labelled": 26,
+      "found": 25,
+      "recall": 0.9615384615384616,
+      "findings": 38,
+      "findings_matching_a_label": 25,
+      "share_matching_a_label": 0.6578947368421053,
+      "threshold": 0.5,
+      "max_passages": 1
+    },
+    "Governing Law": {
+      "labelled": 83,
+      "found": 80,
+      "recall": 0.963855421686747,
+      "findings": 83,
+      "findings_matching_a_label": 80,
+      "share_matching_a_label": 0.963855421686747,
+      "threshold": 0.5,
+      "max_passages": 1
+    },
+    "Termination For Convenience": {
+      "labelled": 29,
+      "found": 25,
+      "recall": 0.8620689655172413,
+      "findings": 70,
+      "findings_matching_a_label": 28,
+      "share_matching_a_label": 0.4,
+      "threshold": 0.9,
+      "max_passages": 2
+    },
+    "Anti-Assignment": {
+      "labelled": 72,
+      "found": 66,
+      "recall": 0.9166666666666666,
+      "findings": 72,
+      "findings_matching_a_label": 66,
+      "share_matching_a_label": 0.9166666666666666,
+      "threshold": 0.5,
+      "max_passages": 1
+    },
+    "Exclusivity": {
+      "labelled": 33,
+      "found": 26,
+      "recall": 0.7878787878787878,
+      "findings": 60,
+      "findings_matching_a_label": 32,
+      "share_matching_a_label": 0.5333333333333333,
+      "threshold": 0.8,
+      "max_passages": 2
+    },
+    "Non-Compete": {
+      "labelled": 23,
+      "found": 16,
+      "recall": 0.6956521739130435,
+      "findings": 30,
+      "findings_matching_a_label": 16,
+      "share_matching_a_label": 0.5333333333333333,
+      "threshold": 0.7,
+      "max_passages": 1
+    },
+    "Cap On Liability": {
+      "labelled": 44,
+      "found": 42,
+      "recall": 0.9545454545454546,
+      "findings": 65,
+      "findings_matching_a_label": 63,
+      "share_matching_a_label": 0.9692307692307692,
+      "threshold": 0.9,
+      "max_passages": 2
+    },
+    "Insurance": {
+      "labelled": 32,
+      "found": 26,
+      "recall": 0.8125,
+      "findings": 32,
+      "findings_matching_a_label": 26,
+      "share_matching_a_label": 0.8125,
+      "threshold": 0.9,
+      "max_passages": 1
+    },
+    "Audit Rights": {
+      "labelled": 38,
+      "found": 33,
+      "recall": 0.868421052631579,
+      "findings": 63,
+      "findings_matching_a_label": 52,
+      "share_matching_a_label": 0.8253968253968254,
+      "threshold": 0.8,
+      "max_passages": 2
+    },
+    "License Grant": {
+      "labelled": 50,
+      "found": 41,
+      "recall": 0.82,
+      "findings": 47,
+      "findings_matching_a_label": 41,
+      "share_matching_a_label": 0.8723404255319149,
+      "threshold": 0.9,
+      "max_passages": 1
+    },
+    "Change Of Control": {
+      "labelled": 26,
+      "found": 21,
+      "recall": 0.8076923076923077,
+      "findings": 102,
+      "findings_matching_a_label": 29,
+      "share_matching_a_label": 0.28431372549019607,
+      "threshold": 0.5,
+      "max_passages": 3
+    },
+    "Minimum Commitment": {
+      "labelled": 32,
+      "found": 21,
+      "recall": 0.65625,
+      "findings": 28,
+      "findings_matching_a_label": 21,
+      "share_matching_a_label": 0.75,
+      "threshold": 0.9,
+      "max_passages": 1
+    }
+  },
+  "training_emissions_kg_co2eq": 0.00037573761379562767,
+  "note": "Share matching a label is a lower bound on precision: CUAD does not label every fitting passage."
+}
