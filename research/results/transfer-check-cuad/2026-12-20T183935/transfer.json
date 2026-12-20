@@ -1,0 +1,202 @@
+{
+  "target": "cuad",
+  "model_sha256": "8efdf01d4ed732fa0013b7624f7ab7ad43c0786e84bdb2259487180f82afa9b2",
+  "seed": 2027,
+  "bootstrap_samples": 2000,
+  "contracts": 102,
+  "results": {
+    "All shared types": {
+      "contracts": 102,
+      "contracts_with_label": 95,
+      "labelled": 524,
+      "found": 433,
+      "recall": 0.8263358778625954,
+      "ci95": [
+        0.7912306329437926,
+        0.8595045141381892
+      ],
+      "zero_width": false
+    },
+    "All 14 CUAD types, undecided included": {
+      "contracts": 102,
+      "contracts_with_label": 95,
+      "labelled": 636,
+      "found": 538,
+      "recall": 0.8459119496855346,
+      "ci95": [
+        0.8164218409964347,
+        0.8742091912309287
+      ],
+      "zero_width": false
+    },
+    "Effective Date": {
+      "contracts": 102,
+      "contracts_with_label": 70,
+      "labelled": 70,
+      "found": 45,
+      "recall": 0.6428571428571429,
+      "ci95": [
+        0.5312263257575758,
+        0.7536231884057971
+      ],
+      "zero_width": false
+    },
+    "Expiration Date": {
+      "contracts": 102,
+      "contracts_with_label": 78,
+      "labelled": 78,
+      "found": 71,
+      "recall": 0.9102564102564102,
+      "ci95": [
+        0.84,
+        0.9722222222222222
+      ],
+      "zero_width": false
+    },
+    "Renewal Term": {
+      "contracts": 102,
+      "contracts_with_label": 26,
+      "labelled": 26,
+      "found": 25,
+      "recall": 0.9615384615384616,
+      "ci95": [
+        0.8695652173913043,
+        1.0
+      ],
+      "zero_width": false
+    },
+    "Anti-Assignment": {
+      "contracts": 102,
+      "contracts_with_label": 72,
+      "labelled": 72,
+      "found": 66,
+      "recall": 0.9166666666666666,
+      "ci95": [
+        0.8428571428571429,
+        0.9733333333333334
+      ],
+      "zero_width": false
+    },
+    "Exclusivity": {
+      "contracts": 102,
+      "contracts_with_label": 33,
+      "labelled": 33,
+      "found": 26,
+      "recall": 0.7878787878787878,
+      "ci95": [
+        0.6285714285714286,
+        0.918918918918919
+      ],
+      "zero_width": false
+    },
+    "Non-Compete": {
+      "contracts": 102,
+      "contracts_with_label": 23,
+      "labelled": 23,
+      "found": 16,
+      "recall": 0.6956521739130435,
+      "ci95": [
+        0.5,
+        0.8947368421052632
+      ],
+      "zero_width": false
+    },
+    "Cap On Liability": {
+      "contracts": 102,
+      "contracts_with_label": 44,
+      "labelled": 44,
+      "found": 42,
+      "recall": 0.9545454545454546,
+      "ci95": [
+        0.8888364779874214,
+        1.0
+      ],
+      "zero_width": false
+    },
+    "Insurance": {
+      "contracts": 102,
+      "contracts_with_label": 32,
+      "labelled": 32,
+      "found": 26,
+      "recall": 0.8125,
+      "ci95": [
+        0.6666666666666666,
+        0.9354838709677419
+      ],
+      "zero_width": false
+    },
+    "Audit Rights": {
+      "contracts": 102,
+      "contracts_with_label": 38,
+      "labelled": 38,
+      "found": 33,
+      "recall": 0.868421052631579,
+      "ci95": [
+        0.7450752393980848,
+        0.9705882352941176
+      ],
+      "zero_width": false
+    },
+    "License Grant": {
+      "contracts": 102,
+      "contracts_with_label": 50,
+      "labelled": 50,
+      "found": 41,
+      "recall": 0.82,
+      "ci95": [
+        0.7083333333333334,
+        0.92
+      ],
+      "zero_width": false
+    },
+    "Change Of Control": {
+      "contracts": 102,
+      "contracts_with_label": 26,
+      "labelled": 26,
+      "found": 21,
+      "recall": 0.8076923076923077,
+      "ci95": [
+        0.6521739130434783,
+        0.9523809523809523
+      ],
+      "zero_width": false
+    },
+    "Minimum Commitment": {
+      "contracts": 102,
+      "contracts_with_label": 32,
+      "labelled": 32,
+      "found": 21,
+      "recall": 0.65625,
+      "ci95": [
+        0.4826896551724138,
+        0.8095559845559844
+      ],
+      "zero_width": false
+    },
+    "Governing Law": {
+      "contracts": 102,
+      "contracts_with_label": 83,
+      "labelled": 83,
+      "found": 80,
+      "recall": 0.963855421686747,
+      "ci95": [
+        0.9178041901692183,
+        1.0
+      ],
+      "zero_width": false
+    },
+    "Termination For Convenience": {
+      "contracts": 102,
+      "contracts_with_label": 29,
+      "labelled": 29,
+      "found": 25,
+      "recall": 0.8620689655172413,
+      "ci95": [
+        0.7297297297297297,
+        0.967741935483871
+      ],
+      "zero_width": false
+    }
+  },
+  "india_only": null
+}
