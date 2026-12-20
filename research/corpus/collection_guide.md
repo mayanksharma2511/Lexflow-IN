@@ -12,7 +12,7 @@ Only documents published by a party to the contract, or by a regulator or regist
    as PDFs on their websites. Verified example (20 Dec 2026): AU Small Finance Bank's "Rupee Facility Agreement",
    https://www.au.bank.in/pdfs/au-forms/loan-agreements/facility-agreement-nbfc-nbfcfacilityagreementpdf.pdf
    - Search: `"loan agreement" filetype:pdf site:<bank or NBFC domain>`.
-   - Record these as `standard-format` in `signed_or_standard`: they are the lender's format, not a signed copy.
+   - Record these as `standard_format` in `doc_kind`: they are the lender's format, not a signed copy.
    - Skip documents that are only a Key Facts Statement or MITC with blanks and no clauses.
 2. **Agreements of Indian companies filed with the US SEC (EDGAR, public).** Indian companies listed in the US file
    material contracts as exhibits. Verified example (20 Dec 2026): an Infosys executive agreement filed with its
@@ -21,10 +21,10 @@ Only documents published by a party to the contract, or by a regulator or regist
    - Use EDGAR's full-text search on sec.gov and search for phrases such as
      `"governed by the laws of India" "agreement"`.
    - Check each document's governing-law clause before using it. Keep only contracts under Indian law.
-   - Record these as `real-signed` only if the filed copy is an executed agreement; otherwise `standard-format`.
+   - Record these as `signed` only if the filed copy is an executed agreement; otherwise `standard_format`.
 3. **Model agreements and conditions of contract published by the Indian government and public sector
    undertakings (PSUs).** Take them from the issuing body's own website. No example has been verified yet.
-   - Record these as `standard-format`, unless the published copy is an executed agreement.
+   - Record these as `standard_format`, unless the published copy is an executed agreement.
 
 ### Never use
 
@@ -60,13 +60,21 @@ Then set `anonymised` to `yes` and get the other team member to check it once.
 | Any other source | The URL, the clause spans (start and end positions) and the labels | The original and the anonymised text |
 | Any other source whose site terms allow redistribution | As for EDGAR. Note the terms page and the date it was checked in the commit message | The original |
 
-A Label Studio export contains the contract's full text and the text of each labelled clause. Do not commit an export
-as it is unless every contract in it may be redistributed.
+A Label Studio export contains the contract's full text and the text of each labelled clause. Keep exports in
+`raw/` and commit the label files instead. From `backend/`:
+
+    venv/bin/python ../research/scripts/strip_ls_export.py ../research/corpus/raw/<export>.json
+
+This writes one file per contract to `research/corpus/spans/` with positions, labels and the annotator's Label Studio
+user ID, but no text. It refuses to write if it finds contract text in its output. If the two annotators export
+separately, use a different `--out` folder for each.
 
 ## 4. Logging (sources.csv)
 
 One row per contract, on the day it is collected:
-`contract_id, contract_type, source, signed_or_standard, date_collected, anonymised, collected_by`
+`contract_id, contract_type, source, doc_kind, date_collected, anonymised, collected_by`
 - `contract_id`: e.g. `IN-LOAN-001`, `IN-EMP-001`, `IN-SERV-001`.
 - `source`: the full URL of the document.
+- `doc_kind`: `signed` (the published copy is an executed agreement) or `standard_format` (a template, model agreement
+  or lender's format). If it is not clear that the copy was executed, use `standard_format`.
 - `date_collected`: the access date, i.e. the day the document was downloaded from that URL, YYYY-MM-DD.

@@ -1,1 +1,1 @@
-contract_id,contract_type,source,signed_or_standard,date_collected,anonymised,collected_by
+contract_id,contract_type,source,doc_kind,date_collected,anonymised,collected_by

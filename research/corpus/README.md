@@ -8,7 +8,7 @@ when a contract is actually collected.
 | `contract_id` | Unique ID, also used as the text file's name |
 | `contract_type` | Kind of contract, e.g. loan, employment |
 | `source` | The URL of the public document |
-| `signed_or_standard` | `real-signed` or `standard-format` |
+| `doc_kind` | `signed` or `standard_format` |
 | `date_collected` | The access date: the day it was downloaded, YYYY-MM-DD |
 | `anonymised` | `yes` or `no` |
 | `collected_by` | Name of the team member |
@@ -18,7 +18,8 @@ Rules:
 - Allowed sources, the anonymisation checklist and what may be committed: `collection_guide.md`.
 - Originals stay in `raw/`, which git ignores. Anonymised text is committed only for SEC EDGAR documents or where
   the site's terms allow redistribution. For the rest, commit only the URL, clause spans and labels.
-- Label Studio exports contain the contract text, so the same limit applies to them.
+- Label Studio exports contain the contract text. Keep them in `raw/` and commit the label files made by
+  `research/scripts/strip_ls_export.py`, which have positions and labels but no text.
 
 Labelling rules: `annotation_guide.md`.
 
