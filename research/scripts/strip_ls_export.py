@@ -173,16 +173,25 @@ def strip_export(export: Path, raw_dir: Path, out: Path, overwrite: bool = False
     return paths
 
 
-def load_spans(contract_id: str, raw_dir: Path = RAW_DIR, spans_dir: Path = SPANS_DIR) -> list[dict]:
-    """Every annotator's spans as {start, end, label, annotator, text}, with the text cut from the private text. Stops if that text has changed."""
+def checked_text(contract_id: str, raw_dir: Path, spans_dir: Path) -> tuple[str, dict]:
+    """The private text and the contract's label file. Stops if the text is not the one that was labelled."""
     text = read_text(contract_id, raw_dir)
-    record = json.loads((spans_dir / f"{contract_id}.json").read_text(encoding="utf-8"))
+    path = spans_dir / f"{contract_id}.json"
+    if not path.exists():
+        raise ValueError(f"{contract_id}: no label file at {path}")
+    record = json.loads(path.read_text(encoding="utf-8"))
     if len(text) != record["text_length"]:
         raise ValueError(f"{contract_id}: the private text has {len(text)} characters, but {record['text_length']} were "
                          "labelled. It has changed, so the offsets cannot be trusted.")
     if text_hash(text) != record["text_sha256"]:
         raise ValueError(f"{contract_id}: the private text's SHA-256 does not match the labelled text. It has changed, "
                          "so the offsets cannot be trusted.")
+    return text, record
+
+
+def load_spans(contract_id: str, raw_dir: Path = RAW_DIR, spans_dir: Path = SPANS_DIR) -> list[dict]:
+    """Every annotator's spans as {start, end, label, annotator, text}, with the text cut from the private text. Stops if that text has changed."""
+    text, record = checked_text(contract_id, raw_dir, spans_dir)
     return [{**s, "annotator": a["annotator"], "text": text[s["start"]:s["end"]]}
             for a in record["annotations"] for s in a["spans"]]
 

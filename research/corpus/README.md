@@ -19,7 +19,7 @@ Rules:
 - Originals stay in `raw/`, which git ignores. Anonymised text is committed only for SEC EDGAR documents or where
   the site's terms allow redistribution. For the rest, commit only the URL, clause spans and labels.
 - Label Studio exports contain the contract text. Keep them in `raw/` and commit the label files made by
-  `research/scripts/strip_ls_export.py`, which have positions and labels but no text.
+  `research/scripts/strip_ls_export.py`, which have positions and labels but no text. Commit the passage boundaries from `passage_boundaries.py` with them.
 
 Labelling rules: `annotation_guide.md`.
 

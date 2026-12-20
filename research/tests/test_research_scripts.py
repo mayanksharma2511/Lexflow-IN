@@ -101,29 +101,53 @@ def test_kappa_undefined_when_type_never_used():
     assert kappa.cohen_kappa(np.zeros(5, dtype=bool), np.zeros(5, dtype=bool)) is None
 
 
+def exports(tmp_path, first, second):
+    return kappa.from_exports(export(tmp_path / "1.json", first), export(tmp_path / "2.json", second), allow_fixtures=True)
+
+
+def test_kappa_is_defined_for_one_yes_in_many():
+    a = np.zeros(1_000_000, dtype=bool)
+    b = a.copy()
+    a[0] = True
+    assert kappa.cohen_kappa(a, b) == pytest.approx(0)
+    assert kappa.cohen_kappa(a, a) == pytest.approx(1)
+
+
 def test_agreement_depends_on_unit(tmp_path):
-    one = load(tmp_path / "1.json", [task("FIXTURE-1", [("Insurance", FIRST)]), task("FIXTURE-2", [])])
-    two = load(tmp_path / "2.json", [task("FIXTURE-2", []), task("FIXTURE-1", [("Insurance", SECOND)])])
-    assert kappa.agreement(one, two, "contract")["by_type"]["Insurance"]["kappa"] == pytest.approx(1.0)
-    passage = kappa.agreement(one, two, "passage")
-    assert passage["by_type"]["Insurance"]["items"] == 4
-    assert passage["by_type"]["Insurance"]["kappa"] == pytest.approx(-1 / 3)
-    assert passage["by_type"]["Audit Rights"]["kappa"] is None
-    assert "undefined" in kappa.report(passage)
+    one, two = exports(tmp_path, [task("FIXTURE-1", [("Insurance", FIRST)]), task("FIXTURE-2", [])],
+                       [task("FIXTURE-2", []), task("FIXTURE-1", [("Insurance", SECOND)])])
+    units = {u: kappa.agreement(one, two, u) for u in kappa.UNITS}
+    assert units["contract"]["by_type"]["Insurance"]["kappa"] == pytest.approx(1.0)
+    insurance = units["passage"]["by_type"]["Insurance"]
+    assert (insurance["items"], insurance["first_yes"], insurance["second_yes"]) == (4, 1, 1)
+    assert insurance["kappa"] == pytest.approx(-1 / 3)
+    assert units["passage"]["by_type"]["Audit Rights"]["kappa"] is None
+    text = kappa.report(units, [])
+    assert "| Audit Rights | 2 | 0 | 0 | 0 | 100% | undefined |" in text
+    assert "| Audit Rights | 4 | 0 | 0 | 0 | 100% | undefined |" in text
+
+
+def test_any_overlap_labels_a_passage(tmp_path):
+    touching = (FIRST[1] - 1, SECOND[0])  # the last letter of the first passage and the gap after it
+    crossing = (FIRST[1] - 1, SECOND[0] + 1)
+    one, two = exports(tmp_path, [task("FIXTURE-1", [("Insurance", touching)])], [task("FIXTURE-1", [("Insurance", crossing)])])
+    j = common.incontract_types().index("Insurance")
+    used = [kappa.decisions(x["FIXTURE-1"], common.incontract_types(), "passage")[:, j].tolist() for x in (one, two)]
+    assert used == [[True, False], [True, True]]
 
 
 def test_agreement_needs_the_same_contracts(tmp_path):
-    one = load(tmp_path / "1.json", [task("FIXTURE-1", [])])
     with pytest.raises(ValueError, match="different contracts"):
-        kappa.agreement(one, load(tmp_path / "2.json", [task("FIXTURE-2", [])]), "contract")
+        exports(tmp_path, [task("FIXTURE-1", [])], [task("FIXTURE-2", [])])
+    one, two = exports(tmp_path, [task("FIXTURE-1", [])], [task("FIXTURE-1", [], text=TEXT + " x")])
     with pytest.raises(ValueError, match="different text"):
-        kappa.agreement(one, load(tmp_path / "3.json", [task("FIXTURE-1", [], text=TEXT + " x")]), "contract")
+        kappa.agreement(one, two, "contract")
 
 
 def test_command_refuses_fixtures_and_unrecorded_runs(tmp_path, monkeypatch):
     files = [str(export(tmp_path / f"{i}.json", [task("FIXTURE-1", [("Insurance", span)])]))
              for i, span in enumerate([FIRST, SECOND])]
-    command = [sys.executable, kappa.__file__, *files, "--unit", "contract"]
+    command = [sys.executable, kappa.__file__, "exports", *files]
     monkeypatch.delenv("RUN_DIR", raising=False)
     result = subprocess.run(command, capture_output=True, text=True)
     assert result.returncode != 0 and "record_run.py" in result.stderr

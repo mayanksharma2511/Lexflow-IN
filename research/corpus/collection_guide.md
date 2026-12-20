@@ -69,6 +69,10 @@ This writes one file per contract to `research/corpus/spans/` with, for each ann
 they last saved, and the positions and labels, but no text. An annotator who found no clauses is recorded too. It refuses to write if it finds contract text in its output. If the two annotators export
 separately, use a different `--out` folder for each.
 
+Then write the passage boundaries, which kappa per passage needs. These files also have no text, so commit them too:
+
+    venv/bin/python ../research/scripts/passage_boundaries.py
+
 ## 4. Logging (sources.csv)
 
 One row per contract, on the day it is collected:
