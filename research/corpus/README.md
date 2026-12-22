@@ -33,6 +33,18 @@ subset, and both contracts always go on the same side of any train/test split.
 | IN-LOAN-006 | IN-LOAN-005 | Two versions of IDFC First Bank's term loan agreement format |
 | IN-JV-003 | IN-JV-002 | Two Minda IMPCO joint venture agreements of the same date between the same groups |
 
+## Double-annotated subset
+
+Team decision, 22 Dec 2026. These 11 contracts are the kappa subset:
+
+IN-LEASE-013, IN-LEASE-011, IN-LEASE-016, IN-LEASE-009, IN-LEASE-001, IN-SUP-002, IN-LIC-001, IN-SERV-004,
+IN-EMP-001, IN-DEB-001, IN-LOAN-007
+
+- Chosen before any labelling.
+- No near-duplicate pairs (see the table above).
+- Both annotators label all 11 independently, each in their own Label Studio project (see Label Studio below).
+- As for every import, a contract is imported only once it is `anonymised = yes` in `sources.csv`.
+
 ## Type mapping
 
 `type_mapping.csv` relates InContract's 20 types to CUAD's 41 categories: `shared`, `india_only` or `cuad_only`,
