@@ -80,6 +80,9 @@ Team decisions (Pranshu, 22 Dec 2026):
 - Premises location (street, road, survey/plot/khata numbers, village, hobli, building or project name) becomes
   [ADDRESS_n]. Area, floor, unit number, car parks and specifications are kept. (Team decision, Pranshu, 22 Dec 2026;
   replaces the earlier wording the same day, because some licensors are individuals or HUFs.)
+- Building abbreviations used as defined terms (e.g. ITPC, ITPB) are kept.
+- Sale-deed and registration document numbers, Sub-Registrar office names, generic boundaries ("Road", "Open
+  Space"), taluka and city are kept.
 - Company CIN and LLPIN numbers are kept.
 - E-stamp numbers (certificate number, unique document reference) become `[ID]`.
 - Cheque numbers become `[ACCOUNT]`.
