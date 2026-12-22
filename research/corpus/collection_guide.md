@@ -75,9 +75,17 @@ Replace, do not just delete, so the sentence still reads.
 Keep the names of companies and lenders. Keep everything else unchanged: clause wording, durations (e.g. "11 months",
 "2 months' notice"), dates of general terms, and the governing law. These are what the annotation needs.
 
-`research/scripts/anonymise.py` does a first pass (see its help for how to run it). Its lists of real names and
-addresses for each contract are kept in `research/corpus/raw/anonymise_lists.json`, which is git-ignored and never
-committed. A person then checks every file.
+Team decisions (Pranshu, 22 Dec 2026):
+
+- The leased premises description is kept (company property, not a person's address).
+- Company CIN and LLPIN numbers are kept.
+- E-stamp numbers (certificate number, unique document reference) become `[ID]`.
+- Cheque numbers become `[ACCOUNT]`.
+
+`research/scripts/anonymise.py` does a first pass (see its help for how to run it). Its lists of real names,
+addresses, ID numbers and account numbers for each contract are kept in `research/corpus/raw/anonymise_lists.json`,
+which is git-ignored and never committed. Anything a person finds the first pass missed is added to that file, so a
+rerun keeps the fix. A person then checks every file.
 
 Then set `anonymised` to `yes` and get the other team member to check it once.
 
