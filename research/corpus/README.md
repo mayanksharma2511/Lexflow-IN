@@ -45,6 +45,22 @@ IN-EMP-001, IN-DEB-001, IN-LOAN-007
 - Both annotators label all 11 independently, each in their own Label Studio project (see Label Studio below).
 - As for every import, a contract is imported only once it is `anonymised = yes` in `sources.csv`.
 
+## Anonymisation check log
+
+| contract | checked by | date | Mayank's pass |
+|---|---|---|---|
+| IN-LEASE-013 | Pranshu (tool-assisted) | 22 Dec 2026 | |
+| IN-LEASE-011 | Pranshu (tool-assisted) | 22 Dec 2026 | |
+| IN-LEASE-016 | Pranshu (tool-assisted) | 22 Dec 2026 | |
+| IN-LEASE-009 | Pranshu (tool-assisted) | 22 Dec 2026 | |
+| IN-LEASE-001 | Pranshu (tool-assisted) | 22 Dec 2026 | |
+| IN-SUP-002 | Pranshu (tool-assisted) | 22 Dec 2026 | |
+| IN-LIC-001 | Pranshu (tool-assisted) | 22 Dec 2026 | |
+| IN-SERV-004 | Pranshu (tool-assisted) | 22 Dec 2026 | |
+| IN-EMP-001 | Pranshu (tool-assisted) | 22 Dec 2026 | |
+| IN-DEB-001 | Pranshu (tool-assisted) | 22 Dec 2026 | |
+| IN-LOAN-007 | Pranshu (tool-assisted) | 22 Dec 2026 | |
+
 ## Sprint 1 labelling plan
 
 Team decision, 22 Dec 2026:

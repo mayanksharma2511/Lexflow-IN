@@ -90,6 +90,9 @@ Team decisions (Pranshu, 22 Dec 2026):
 - Company CIN and LLPIN numbers are kept.
 - E-stamp numbers (certificate number, unique document reference) become `[ID]`.
 - Cheque numbers become `[ACCOUNT]`.
+- Anonymisation check of the kappa subset (22 Dec 2026): every file was read in full with tool assistance; the
+  leftovers found were fixed through anonymise_lists.json and the script changes in b49b185 and 97a32c0; Pranshu
+  reviewed and confirmed the findings. Mayank checks each file once before it is imported.
 
 `research/scripts/anonymise.py` does a first pass (see its help for how to run it). Its lists of real names,
 addresses, premises locations (`locations`), ID, account and phone numbers for each contract are kept in
