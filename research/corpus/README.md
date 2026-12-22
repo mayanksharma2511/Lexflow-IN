@@ -45,6 +45,21 @@ IN-EMP-001, IN-DEB-001, IN-LOAN-007
 - Both annotators label all 11 independently, each in their own Label Studio project (see Label Studio below).
 - As for every import, a contract is imported only once it is `anonymised = yes` in `sources.csv`.
 
+## Sprint 1 labelling plan
+
+Team decision, 22 Dec 2026:
+
+| Dates | Work |
+|---|---|
+| 24-27 Dec 2026 | Both annotators label the 11 contracts of the double-annotated subset, independently. |
+| 26-30 Dec 2026 | Each annotator labels 8-10 more contracts alone (single-annotated), shortest first. The two lists do not overlap. |
+| Sprint 2 | The remaining contracts are labelled. |
+
+- A contract is imported only once it is `anonymised = yes` in `sources.csv`, so each contract must be checked before
+  its labelling date.
+- Single-annotated contracts are imported only into the project of the annotator who labels them.
+- Mayank and Pranshu split the single-annotation list between them; the split is recorded here when made.
+
 ## Type mapping
 
 `type_mapping.csv` relates InContract's 20 types to CUAD's 41 categories: `shared`, `india_only` or `cuad_only`,
