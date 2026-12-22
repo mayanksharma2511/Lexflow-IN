@@ -42,8 +42,22 @@ a shared type actually occurs in Indian contracts is not known until contracts a
 
 ## Label Studio
 
-Paste `label_studio_config.xml` into the project's labelling interface (Code view). Import tasks as JSON, with the
-anonymised text only:
+Setup (decided 22 Dec 2026): one local Label Studio on Mayank's laptop (http://localhost:8080, reachable from that
+laptop only), used by Mayank and Pranshu in turns, each with their own account. For independent double annotation
+there are two projects with the same `label_studio_config.xml`:
+
+| Project | Used only by |
+|---|---|
+| InContract v0.1 - Mayank | Mayank |
+| InContract v0.1 - Pranshu | Pranshu |
+
+Each annotator opens only their own project, does not look at the other project, and exports from their own project
+separately. Label Studio itself does not stop either account from opening the other project, so this is a rule the
+team keeps. The two exports are stripped separately (`strip_ls_export.py --out` with a different folder for each) and
+compared with `kappa.py`. Import the same anonymised contracts into both projects for the double-annotated subset.
+
+Import only contracts with `anonymised = yes` in `sources.csv`. If a project's config is changed, change this file
+first and paste the same version into both projects. Import tasks as JSON, with the anonymised text only:
 
     [{"data": {"contract_id": "<ID from sources.csv>", "text": "<full text>"}}]
 
