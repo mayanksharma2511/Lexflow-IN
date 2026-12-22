@@ -108,6 +108,30 @@ def test_text_after_residing_at_is_always_replaced():
     assert run("Zorvex, residing at Plonk Nursing Home,\n\nWexil")[0] == "Zorvex, residing at [ADDRESS_1]\n\nWexil"
 
 
+def test_listed_ids_and_accounts_are_replaced():
+    text = "Certificate No.\n\nZQ-XY9876543210Q\n\nvide cheques no. 112233 and\nno. 445566 drawn on Plonk Bank"
+    out = an.anonymise(text, [], ids=["ZQ-XY9876543210Q"], accounts=["112233", "445566"])
+    assert out == "Certificate No.\n\n[ID]\n\nvide cheques no. [ACCOUNT] and\nno. [ACCOUNT] drawn on Plonk Bank"
+
+
+def test_spellings_of_one_address_share_a_tag_and_company_names_stay_visible():
+    text = ("registered office at c/o Plonk Holdings (Zorvia) Limited, Ninth Floor, Wexil House, Zorvia City "
+            "(hereinafter Licensor)\n\nAddress:\nc/o Plonk Holdings (Zorvia) Limited\n\nNinth Floor\nWexil House\n\n"
+            "Zorvia City\n\nAddress:\n\nQuibble Widgets Pvt. Ltd\n\nUnit 9, Snorp Lane\n")
+    out = an.anonymise(text, [], ["Ninth Floor Wexil House Zorvia City | Ninth Floor, Wexil House, Zorvia City",
+                                  "Unit 9, Snorp Lane"])
+    # Tags are numbered longest listed spelling first.
+    assert out == ("registered office at c/o Plonk Holdings (Zorvia) Limited, [ADDRESS_1] (hereinafter Licensor)\n\n"
+                   "Address:\nc/o Plonk Holdings (Zorvia) Limited\n\n[ADDRESS_1]\n\nAddress:\n\n"
+                   "Quibble Widgets Pvt. Ltd\n\n[ADDRESS_2]\n")
+
+
+def test_locations_are_tagged_last_without_changing_address_tags():
+    text = "residing at Flat 9, Snorp Lane, Plonkville\n\nThe premises in Wexil Tower on Survey No. 12/3, area 900 sq ft."
+    out = an.anonymise(text, [], locations=["Wexil Tower", "Survey No. 12/3"])
+    assert out == "residing at [ADDRESS_1]\n\nThe premises in [ADDRESS_3] on [ADDRESS_2], area 900 sq ft."
+
+
 def test_same_address_gets_the_same_tag():
     text = "office at 7 Grundle Road, Pune 411 997; and also office at 7 Grundle Road, Pune 411 997; done"
     assert run(text)[0] == "office at [ADDRESS_1]; and also office at [ADDRESS_1]; done"

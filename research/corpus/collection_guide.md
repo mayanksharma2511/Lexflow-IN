@@ -77,13 +77,15 @@ Keep the names of companies and lenders. Keep everything else unchanged: clause 
 
 Team decisions (Pranshu, 22 Dec 2026):
 
-- The leased premises description is kept (company property, not a person's address).
+- Premises location (street, road, survey/plot/khata numbers, village, hobli, building or project name) becomes
+  [ADDRESS_n]. Area, floor, unit number, car parks and specifications are kept. (Team decision, Pranshu, 22 Dec 2026;
+  replaces the earlier wording the same day, because some licensors are individuals or HUFs.)
 - Company CIN and LLPIN numbers are kept.
 - E-stamp numbers (certificate number, unique document reference) become `[ID]`.
 - Cheque numbers become `[ACCOUNT]`.
 
 `research/scripts/anonymise.py` does a first pass (see its help for how to run it). Its lists of real names,
-addresses, ID numbers and account numbers for each contract are kept in `research/corpus/raw/anonymise_lists.json`,
+addresses, premises locations (`locations`), ID numbers and account numbers for each contract are kept in `research/corpus/raw/anonymise_lists.json`,
 which is git-ignored and never committed. Anything a person finds the first pass missed is added to that file, so a
 rerun keeps the fix. A person then checks every file.
 

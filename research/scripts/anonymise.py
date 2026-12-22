@@ -10,13 +10,18 @@ This is a first pass only. A person checks every output file before `anonymised`
 The real names and addresses to replace are listed per contract in research/corpus/raw/anonymise_lists.json, which is
 git-ignored and must never be committed:
 
-    {"IN-LEASE-001": {"people": ["Full Name | Other spelling", ...], "addresses": ["exact address text", ...]}}
+    {"IN-LEASE-001": {"people": ["Full Name | Other spelling", ...], "addresses": ["exact address text", ...],
+                      "locations": ["exact premises location text", ...],
+                      "ids": ["exact ID text", ...], "accounts": ["exact account or cheque number", ...]}}
 
 Each entry in "people" is one person, with spellings of the same person separated by " | ". Every occurrence,
 ignoring case and allowing line breaks between words, becomes that person's [PERSON_n] tag. Each entry in "addresses"
-becomes an [ADDRESS_n] tag. Patterns then replace signatures, emails, phone and fax numbers, ID numbers (PAN, TAN,
+becomes an [ADDRESS_n] tag (spellings of the same address separated by " | " get the same tag), each entry in "ids" (such as e-stamp certificate numbers) [ID], and each entry in
+"accounts" (such as cheque numbers) [ACCOUNT]. Patterns then replace signatures, emails, phone and fax numbers, ID numbers (PAN, TAN,
 GSTIN, Aadhaar, passport), account, IFSC and cheque numbers, amounts of money, ages, and addresses that follow an
-address phrase or end in a PIN code. In employment contracts (IDs starting IN-EMP-) bare figures on their own lines,
+address phrase or end in a PIN code (text after an address phrase that is only a company name is kept). Last, each
+entry in "locations" (premises location: street, survey number, village, building name; " | " as for addresses)
+becomes an [ADDRESS_n] tag wherever it is still visible, so the address tags above are not changed. In employment contracts (IDs starting IN-EMP-) bare figures on their own lines,
 as in a salary table, are amounts too. The output is written only inside research/corpus/raw/.
 """
 
@@ -50,6 +55,8 @@ ADDR_WORD = (r"(?i)\b(?:road|rd\.|street|st\.|nagar|layout|floor|building|bldg|c
              r"district|post|highway|chawl|room no|house|survey no|cts no|khata|katha|apartment|flat|wing|society|"
              r"circus|pura|halli|puram|bagh|chowk|park)\b|^\s*(?:no\.|#)\s*\d")
 VERB = r"(?i)\b(?:shall|will|agree|agrees|hereby|lessee|lessor|licensee|licensor|is|are|be|the parties)\b"
+COMPANY = (r"(?is)(?:c/o\s+)?[^\d\[\]\n]{2,150}?\b(?:limited|ltd|pvt\.?\s*ltd|private\s+limited|inc|llp|llc|"
+           r"corporation)\.?")
 STOPLINE = (r"(?i)\b(?:limited|ltd|llp|inc|pvt|private|company|bank|trust|foundation|attention|attn|name|"
             r"designation)\b|\[(?!ADDRESS_)[A-Z]+|:\s*$")
 BLOCK_TAGS = {"p", "div", "br", "tr", "li", "h1", "h2", "h3", "h4", "h5", "h6", "table", "title", "hr", "center"}
@@ -106,8 +113,18 @@ def _words(value: str) -> str:
     return r"(?<![A-Za-z])" + r"\s+".join(words) + r"(?![A-Za-z])"
 
 
+def _spellings(entries: list[str] | None) -> list[tuple[str, str]]:
+    """(spelling, first spelling of its entry) for entries whose spellings are separated by " | ", longest first."""
+    pairs = []
+    for entry in entries or []:
+        parts = [s.strip() for s in entry.split("|") if s.strip()]
+        pairs += [(s, parts[0]) for s in parts]
+    return sorted(pairs, key=lambda x: -len(x[0]))
+
+
 def anonymise(text: str, people: list[str], addresses: list[str] | None = None, salary_table: bool = False,
-              counts: Counter | None = None) -> str:
+              counts: Counter | None = None, ids: list[str] | None = None, accounts: list[str] | None = None,
+              locations: list[str] | None = None) -> str:
     counts = Counter() if counts is None else counts
     seen: dict[str, str] = {}  # address text -> its tag
 
@@ -116,13 +133,22 @@ def anonymise(text: str, people: list[str], addresses: list[str] | None = None, 
         text, n = re.subn(pattern, repl, text, flags=flags)
         counts[key or repl] += n
 
-    def address_tag(value: str) -> str:
+    def address_tag(value: str, key: str | None = None) -> str:
         counts["[ADDRESS]"] += 1
-        return seen.setdefault(re.sub(r"\s+", " ", value).strip().lower(), f"[ADDRESS_{len(seen) + 1}]")
+        return seen.setdefault(re.sub(r"\s+", " ", key or value).strip().lower(), f"[ADDRESS_{len(seen) + 1}]")
+
+    def listed(entries: list[str] | None) -> None:
+        nonlocal text
+        for spelling, key in _spellings(entries):
+            def tag(m: re.Match[str], key: str = key) -> str:
+                return address_tag(m.group(0), key)
+            text = re.sub(_words(spelling), tag, text, flags=re.I)
 
     # Listed addresses first, before the number patterns change their text.
-    for value in sorted(addresses or [], key=len, reverse=True):
-        text = re.sub(_words(value), lambda m: address_tag(m.group(0)), text, flags=re.I)
+    listed(addresses)
+    for values, tag in ((ids, "[ID]"), (accounts, "[ACCOUNT]")):
+        for value in sorted(values or [], key=len, reverse=True):
+            sub(_words(value), tag)
     # People, longest spelling first, so "Padma Rao Kini" is replaced before "Rao Kini".
     spellings = [(s.strip(), n) for n, person in enumerate(people, 1) for s in person.split("|") if s.strip()]
     for spelling, n in sorted(spellings, key=lambda x: -len(x[0])):
@@ -161,13 +187,18 @@ def anonymise(text: str, people: list[str], addresses: list[str] | None = None, 
         # date ..." is not one. After the other phrases ("residing at", "address:", ...) the text is always replaced.
         looks_like_address = re.search(r"\d", value) or re.search(ADDR_WORD, value) or re.search(CITY, value, re.I)
         loose = m.group(1).strip().lower() == "office at"
+        rest = re.sub(r"\[ADDRESS_\d+\]", "", value).strip(" ,;\n")
         if value.lstrip().startswith("[") or len(value.strip()) < 8 or (loose and not looks_like_address):
+            return m.group(0)
+        if not rest or re.fullmatch(COMPANY, rest):  # a company name (with an address already tagged) stays visible
             return m.group(0)
         return m.group(1) + " " + address_tag(value)
     text = re.sub(rf"({ADDR_LEAD})\s*(.{{8,400}}?){ADDR_END}", after_phrase, text, flags=re.I | re.S)
     text = _address_blocks(text, address_tag)
     text = re.sub(rf"(?:(?<=\bat )|(?<=\bat, )|(?<=: )|(?<=office ))[^;:()“\n\[]{{0,220}}?{CITY}\s*[-–—,]?\s*{PIN}"
                   rf"(?:,?\s*{STATE})*", lambda m: address_tag(m.group(0)), text, flags=re.I)
+    # Premises locations last, only where still visible.
+    listed(locations)
     return text
 
 
@@ -246,7 +277,8 @@ def main(argv: list[str] | None = None) -> None:
         entry = lists.get(cid, {})
         counts: Counter = Counter()
         text = anonymise((args.raw_dir / f"{cid}.txt").read_text(encoding="utf-8"), entry.get("people", []),
-                         entry.get("addresses", []), cid.startswith("IN-EMP-"), counts)
+                         entry.get("addresses", []), cid.startswith("IN-EMP-"), counts, entry.get("ids", []),
+                         entry.get("accounts", []), entry.get("locations", []))
         (args.out / f"{cid}.txt").write_text(text, encoding="utf-8")
         print(cid, dict(sorted((k, v) for k, v in counts.items() if v)))
 
