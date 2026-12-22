@@ -49,29 +49,29 @@ IN-EMP-001, IN-DEB-001, IN-LOAN-007
 
 | contract | checked by | date | Mayank's pass |
 |---|---|---|---|
-| IN-LEASE-013 | Pranshu (tool-assisted) | 22 Dec 2026 | |
-| IN-LEASE-011 | Pranshu (tool-assisted) | 22 Dec 2026 | |
-| IN-LEASE-016 | Pranshu (tool-assisted) | 22 Dec 2026 | |
-| IN-LEASE-009 | Pranshu (tool-assisted) | 22 Dec 2026 | |
-| IN-LEASE-001 | Pranshu (tool-assisted) | 22 Dec 2026 | |
-| IN-SUP-002 | Pranshu (tool-assisted) | 22 Dec 2026 | |
-| IN-LIC-001 | Pranshu (tool-assisted) | 22 Dec 2026 | |
-| IN-SERV-004 | Pranshu (tool-assisted) | 22 Dec 2026 | |
-| IN-EMP-001 | Pranshu (tool-assisted) | 22 Dec 2026 | |
-| IN-DEB-001 | Pranshu (tool-assisted) | 22 Dec 2026 | |
-| IN-LOAN-007 | Pranshu (tool-assisted) | 22 Dec 2026 | |
-| IN-GOV-001 | Pranshu (tool-assisted) | 23 Dec 2026 | |
-| IN-SERV-001 | Pranshu (tool-assisted) | 23 Dec 2026 | |
-| IN-LEASE-012 | Pranshu (tool-assisted) | 23 Dec 2026 | |
-| IN-SERV-005 | Pranshu (tool-assisted) | 23 Dec 2026 | |
-| IN-LEASE-015 | Pranshu (tool-assisted) | 23 Dec 2026 | |
-| IN-SUP-001 | Pranshu (tool-assisted) | 23 Dec 2026 | |
-| IN-GOV-002 | Pranshu (tool-assisted) | 23 Dec 2026 | |
-| IN-LEASE-014 | Pranshu (tool-assisted) | 23 Dec 2026 | |
-| IN-GOV-003 | Pranshu (tool-assisted) | 23 Dec 2026 | |
-| IN-SHA-001 | Pranshu (tool-assisted) | 23 Dec 2026 | |
-| IN-LEASE-002 | Pranshu (tool-assisted) | 23 Dec 2026 | |
-| IN-SERV-002 | Pranshu (tool-assisted) | 23 Dec 2026 | |
+| IN-LEASE-013 | Pranshu (tool-assisted) | 22 Dec 2026 | Mayank, 23 Dec 2026 |
+| IN-LEASE-011 | Pranshu (tool-assisted) | 22 Dec 2026 | Mayank, 23 Dec 2026 |
+| IN-LEASE-016 | Pranshu (tool-assisted) | 22 Dec 2026 | Mayank, 23 Dec 2026 |
+| IN-LEASE-009 | Pranshu (tool-assisted) | 22 Dec 2026 | Mayank, 23 Dec 2026 |
+| IN-LEASE-001 | Pranshu (tool-assisted) | 22 Dec 2026 | Mayank, 23 Dec 2026 |
+| IN-SUP-002 | Pranshu (tool-assisted) | 22 Dec 2026 | Mayank, 23 Dec 2026 |
+| IN-LIC-001 | Pranshu (tool-assisted) | 22 Dec 2026 | Mayank, 23 Dec 2026 |
+| IN-SERV-004 | Pranshu (tool-assisted) | 22 Dec 2026 | Mayank, 23 Dec 2026 |
+| IN-EMP-001 | Pranshu (tool-assisted) | 22 Dec 2026 | Mayank, 23 Dec 2026 |
+| IN-DEB-001 | Pranshu (tool-assisted) | 22 Dec 2026 | Mayank, 23 Dec 2026 |
+| IN-LOAN-007 | Pranshu (tool-assisted) | 22 Dec 2026 | Mayank, 23 Dec 2026 |
+| IN-GOV-001 | Pranshu (tool-assisted) | 23 Dec 2026 | Mayank, 23 Dec 2026 |
+| IN-SERV-001 | Pranshu (tool-assisted) | 23 Dec 2026 | Mayank, 23 Dec 2026 |
+| IN-LEASE-012 | Pranshu (tool-assisted) | 23 Dec 2026 | Mayank, 23 Dec 2026 |
+| IN-SERV-005 | Pranshu (tool-assisted) | 23 Dec 2026 | Mayank, 23 Dec 2026 |
+| IN-LEASE-015 | Pranshu (tool-assisted) | 23 Dec 2026 | Mayank, 23 Dec 2026 |
+| IN-SUP-001 | Pranshu (tool-assisted) | 23 Dec 2026 | Mayank, 23 Dec 2026 |
+| IN-GOV-002 | Pranshu (tool-assisted) | 23 Dec 2026 | Mayank, 23 Dec 2026 |
+| IN-LEASE-014 | Pranshu (tool-assisted) | 23 Dec 2026 | Mayank, 23 Dec 2026 |
+| IN-GOV-003 | Pranshu (tool-assisted) | 23 Dec 2026 | Mayank, 23 Dec 2026 |
+| IN-SHA-001 | Pranshu (tool-assisted) | 23 Dec 2026 | Mayank, 23 Dec 2026 |
+| IN-LEASE-002 | Pranshu (tool-assisted) | 23 Dec 2026 | Mayank, 23 Dec 2026 |
+| IN-SERV-002 | Pranshu (tool-assisted) | 23 Dec 2026 | Mayank, 23 Dec 2026 |
 
 ## Sprint 1 labelling plan
 
