@@ -27,7 +27,13 @@ Only documents published by a party to the contract, or by a regulator or regist
    - Check each document's governing-law clause before using it. Keep only contracts under Indian law.
    - Record these as `signed` only if the filed copy is an executed agreement; otherwise `standard_format`.
 3. **Model agreements and conditions of contract published by the Indian government and public sector
-   undertakings (PSUs).** Take them from the issuing body's own website. No example has been verified yet.
+   undertakings (PSUs).** Take them from the issuing body's own website. Verified example (22 Dec 2026, logged as
+   IN-GOV-001): the General Conditions of Contract on BARC's website, which say "This Contract shall be governed by and
+   interpreted in accordance with the Laws of Republic India for the time being in force":
+   https://www.barc.gov.in/tenders/GCC-LPS.pdf
+   - Only from the issuing body's own domain (gov.in, nic.in, or the PSU's own domain), not from copies elsewhere.
+   - Conditions of contract made for work abroad may choose the local law (for example a GCC for a pavilion in
+     Japan); check the governing-law clause as for any other source.
    - Record these as `standard_format`, unless the published copy is an executed agreement.
 
 ### Governing-law rule (team decision, 22 Dec 2026)
