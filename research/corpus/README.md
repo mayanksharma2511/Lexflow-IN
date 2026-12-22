@@ -25,8 +25,9 @@ Labelling rules: `annotation_guide.md`.
 
 ## Type mapping
 
-`type_mapping.csv` relates InContract's 20 types to CUAD's 41 categories: `shared`, `undecided`, `india_only` or
-`cuad_only`, with a reason. `undecided` rows wait for the team's answers to section 5 of the annotation guide. Whether
+`type_mapping.csv` relates InContract's 20 types to CUAD's 41 categories: `shared`, `india_only` or `cuad_only`,
+with a reason. The overlaps that were undecided were settled by the team's decisions of 22 Dec 2026 (annotation
+guide section 5, questions 1-4), and the reasons cite those questions. Whether
 a shared type actually occurs in Indian contracts is not known until contracts are labelled.
 
 ## Label Studio

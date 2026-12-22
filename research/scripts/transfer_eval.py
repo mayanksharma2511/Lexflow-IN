@@ -9,8 +9,9 @@ Run from backend/ through record_run.py:
 
 A labelled clause type counts as found in a contract by the same rule as backend/evaluation/cuad_eval.py.
 The classifier and its thresholds are used as trained on CUAD; nothing is tuned here. Types are grouped by
-research/corpus/type_mapping.csv: shared types make up the main figure, undecided ones are reported separately,
-and India-only types, which the classifier does not know, are only counted.
+research/corpus/type_mapping.csv: shared types make up the main figure and are reported one by one, and
+India-only types, which the classifier does not know, are only counted. The script refuses a mapping row whose
+status is not shared, india_only or cuad_only.
 
 Intervals are 95% percentile bootstrap intervals, resampling whole contracts. When every labelled clause is
 found (or none is), the interval has zero width; that is a limit of the method, not certainty, and is marked.
@@ -66,17 +67,21 @@ def difference(target: np.ndarray, baseline: np.ndarray) -> dict | None:
     return {"difference": float(tf / tl - bf / bl), "ci95": _interval(diffs)}
 
 
+STATUSES = ("shared", "india_only", "cuad_only")
+
+
 def groups() -> dict[str, list[str]]:
     mapping = load_mapping()
-    return {status: [r["incontract_type"] for r in mapping if r["status"] == status and r["cuad_type"]]
-            for status in ("shared", "undecided")} | {
-        "india": [r["incontract_type"] for r in mapping if r["incontract_type"] and not r["cuad_type"]]}
+    unknown = sorted({r["status"] for r in mapping} - set(STATUSES))
+    if unknown:
+        raise ValueError(f"type_mapping.csv has a status this script does not handle: {', '.join(unknown)}")
+    return {"shared": [r["incontract_type"] for r in mapping if r["status"] == "shared"],
+            "india": [r["incontract_type"] for r in mapping if r["status"] == "india_only"]}
 
 
 def evaluate(scores: list[dict], baseline: list[dict] | None) -> dict:
     g = groups()
-    rows = {"All shared types": g["shared"], "All 14 CUAD types, undecided included": g["shared"] + g["undecided"]}
-    rows |= {t: [t] for t in g["shared"] + g["undecided"]}
+    rows = {"All shared types": g["shared"]} | {t: [t] for t in g["shared"]}
     result = {}
     for name, types in rows.items():
         c = counts(scores, types)
@@ -96,14 +101,13 @@ def _cell(r: dict) -> str:
 
 
 def report(title: str, n: int, results: dict, india: dict[str, int] | None) -> str:
-    undecided = set(groups()["undecided"])
     compared = any("cuad" in r for r in results.values())
     lines = [f"# {title}", "", f"{n} contracts. Recall with 95% bootstrap intervals over contracts "
              f"({BOOTSTRAP_SAMPLES} samples, seed {SEED}).", "",
              "| Clause type | Mapping | Recall |" + (" CUAD test | Difference (points) |" if compared else ""),
              "|---|---|---|" + ("---|---|" if compared else "")]
     for name, r in results.items():
-        line = f"| {name} | {'undecided' if name in undecided else '' if name.startswith('All') else 'shared'} | {_cell(r)} |"
+        line = f"| {name} | {'' if name.startswith('All') else 'shared'} | {_cell(r)} |"
         if compared:
             d = r["minus_cuad"]
             line += f" {_cell(r['cuad'])} | " + (

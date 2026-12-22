@@ -195,6 +195,27 @@ def test_difference():
     assert transfer_eval.difference(np.array([[0, 0]]), high) is None
 
 
+def test_report_has_only_shared_types():
+    shared = transfer_eval.groups()["shared"]
+    assert len(shared) == 14 and transfer_eval.groups()["india"] == common.incontract_types()[14:]
+    # Invented scores for two test contracts; never written to research/results.
+    scores = [{t: {"labelled": True, "found": i == 0} for t in shared} for i in range(2)]
+    results = transfer_eval.evaluate(scores, None)
+    assert list(results) == ["All shared types", *shared]
+    assert results["All shared types"]["recall"] == 0.5
+    text = transfer_eval.report("TEST FIXTURE", 2, results, None)
+    assert "undecided" not in text.lower()
+    assert text.count("| shared |") == 14
+
+
+def test_unknown_mapping_status_is_refused(monkeypatch):
+    rows = common.load_mapping()
+    rows[0] = {**rows[0], "status": "undecided"}
+    monkeypatch.setattr(transfer_eval, "load_mapping", lambda: rows)
+    with pytest.raises(ValueError, match="undecided"):
+        transfer_eval.groups()
+
+
 # ----- The export path on real data: CUAD's own labels in Label Studio's format -----
 
 @pytest.mark.skipif(not DATA_FILE.exists(), reason="CUAD is not downloaded")

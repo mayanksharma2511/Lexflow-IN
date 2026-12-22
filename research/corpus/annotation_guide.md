@@ -1,6 +1,8 @@
 # InContract annotation guide (draft v0.3)
 
-Started 20 Dec 2026. **Status: draft, not yet reviewed by the team or the guide, and not yet used for labelling.**
+Started 20 Dec 2026. **Status: draft, not yet used for labelling.** The 7 questions in section 5 were decided by
+Mayank Sharma and Pranshu Kaushik together on 22 Dec 2026. The 6 India-specific definitions are still DRAFT. Not yet
+reviewed by the project guide, Dr. V. S. Saranya.
 There are 20 clause types: 14 from CUAD and 6 specific to India.
 
 ## 1. CUAD types (14)
