@@ -26,6 +26,13 @@ Only documents published by a party to the contract, or by a regulator or regist
    undertakings (PSUs).** Take them from the issuing body's own website. No example has been verified yet.
    - Record these as `standard_format`, unless the published copy is an executed agreement.
 
+### Governing-law rule (team decision, 22 Dec 2026)
+
+Keep a contract only if it has a clause choosing Indian law for the contract itself. A clause that names only the law of
+the arbitration or of the dispute proceedings, or only a court or an arbitration seat, does not count. Contracts with no
+such clause are not logged in `sources.csv`. Batch 1 (22 Dec 2026) excluded IN-LEASE-007, IN-LEASE-008, IN-LEASE-010
+and IN-LEASE-017 under this rule.
+
 ### Never use
 
 - Documents someone uploaded without the parties' permission: Scribd, file-sharing sites, forums.
@@ -46,9 +53,14 @@ Replace, do not just delete, so the sentence still reads.
 | ID numbers (Aadhaar, PAN, passport, voter ID) | `[ID]` |
 | Account numbers | `[ACCOUNT]` |
 | An individual's pay or other amounts (salary, bonus, loan, rent) | `[AMOUNT]` (keep the unit, e.g. "[AMOUNT] per month") |
+| Ages | `[AGE]` (keep the unit, e.g. "aged [AGE] years") |
 
 Keep the names of companies and lenders. Keep everything else unchanged: clause wording, durations (e.g. "11 months",
 "2 months' notice"), dates of general terms, and the governing law. These are what the annotation needs.
+
+`research/scripts/anonymise.py` does a first pass (see its help for how to run it). Its lists of real names and
+addresses for each contract are kept in `research/corpus/raw/anonymise_lists.json`, which is git-ignored and never
+committed. A person then checks every file.
 
 Then set `anonymised` to `yes` and get the other team member to check it once.
 
