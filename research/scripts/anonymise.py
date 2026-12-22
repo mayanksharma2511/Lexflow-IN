@@ -40,9 +40,9 @@ SCALE = r"(?:\s*(?:lakhs?|lacs?|crores?|million|thousand|mn|cr)\b)?"
 CITY = r"(?:Bangalore|Bengaluru|Mumbai|Pune|Chennai|Gurgaon|Gurugram|New Delhi|Delhi|Kolkata|Hyderabad|Noida)"
 PIN = r"(?<![\d.,])\d{3}\s?\d{3}(?![\d,])"
 STATE = r"(?:Karnataka|Maharashtra|Haryana|Tamil Nadu|West Bengal|Telangana|Andhra Pradesh|India|INDIA)"
-ADDR_LEAD = (r"residing at|resident of|r/o|having (?:its|their) (?:registered |corporate |head |principal )?office"
+ADDR_LEAD = (r"\b(?:residing at|resident of|r/o|having (?:its|their) (?:registered |corporate |head |principal )?office"
              r"(?: at| in)?|(?:registered|corporate|principal|head) office (?:at|is at|situated at)|office at|"
-             r"having (?:his |her |their )?address at|address(?:ed)? (?:at|is)|address\s*:|bank address\s*:")
+             r"having (?:his |her |their )?address at|address(?:ed)? (?:at|is)|address\s*:|bank address\s*:)")
 ADDR_END = (r"(?=\s*\(hereinafter|\s*hereinafter|,?\s*(?:and )?(?:represented|acting|holder of|through)|"
             r"\s*\(“|\s*\(\"|;|\n\s*\n)")
 ADDR_WORD = (r"(?i)\b(?:road|rd\.|street|st\.|nagar|layout|floor|building|bldg|complex|tower|block|sector|phase|lane|"
@@ -157,7 +157,11 @@ def anonymise(text: str, people: list[str], addresses: list[str] | None = None, 
 
     def after_phrase(m):
         value = m.group(2)
-        if value.lstrip().startswith("[") or len(value.strip()) < 8:
+        # After the loose phrase "office at", only text that looks like an address: "his office at the time and
+        # date ..." is not one. After the other phrases ("residing at", "address:", ...) the text is always replaced.
+        looks_like_address = re.search(r"\d", value) or re.search(ADDR_WORD, value) or re.search(CITY, value, re.I)
+        loose = m.group(1).strip().lower() == "office at"
+        if value.lstrip().startswith("[") or len(value.strip()) < 8 or (loose and not looks_like_address):
             return m.group(0)
         return m.group(1) + " " + address_tag(value)
     text = re.sub(rf"({ADDR_LEAD})\s*(.{{8,400}}?){ADDR_END}", after_phrase, text, flags=re.I | re.S)

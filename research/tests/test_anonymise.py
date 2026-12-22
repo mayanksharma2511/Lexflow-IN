@@ -96,6 +96,18 @@ def test_address_after_a_phrase_and_multi_line_address_blocks():
                    "The Lessee shall pay the Rent.\n")
 
 
+@pytest.mark.parametrize("text", [
+    "The term Purchaser shall mean the President of India or his successors or assigns.",
+    "Tenders shall be opened by an officer at his office at the time and date as specified in the notice.",
+])
+def test_address_phrases_need_an_address(text):
+    assert run(text)[0] == text
+
+
+def test_text_after_residing_at_is_always_replaced():
+    assert run("Zorvex, residing at Plonk Nursing Home,\n\nWexil")[0] == "Zorvex, residing at [ADDRESS_1]\n\nWexil"
+
+
 def test_same_address_gets_the_same_tag():
     text = "office at 7 Grundle Road, Pune 411 997; and also office at 7 Grundle Road, Pune 411 997; done"
     assert run(text)[0] == "office at [ADDRESS_1]; and also office at [ADDRESS_1]; done"
