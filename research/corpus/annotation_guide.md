@@ -37,8 +37,8 @@ for bringing claims.
 
 ## 2. India-specific types (6): DRAFT definitions for team review
 
-**These are not from CUAD, a statute or any published source.** Claude Code drafted them from the type names
-in the project plan. Mayank and Pranshu must review each one before labelling starts.
+**These are not from CUAD, a statute or any published source.** They were drafted with tool assistance from the
+type names in the project plan. Mayank and Pranshu must review each one before labelling starts.
 
 | # | Clause type | Draft definition | Status |
 |---|---|---|---|
