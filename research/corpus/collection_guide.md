@@ -81,15 +81,19 @@ Team decisions (Pranshu, 22 Dec 2026):
   [ADDRESS_n]. Area, floor, unit number, car parks and specifications are kept. (Team decision, Pranshu, 22 Dec 2026;
   replaces the earlier wording the same day, because some licensors are individuals or HUFs.)
 - Building abbreviations used as defined terms (e.g. ITPC, ITPB) are kept.
-- Sale-deed and registration document numbers, Sub-Registrar office names, generic boundaries ("Road", "Open
-  Space"), taluka and city are kept.
+- Sale-deed and registration document numbers are kept when the owner is a company; when the owner is an individual
+  or HUF the number becomes [ID]. (Replaces the earlier sale-deed wording, 22 Dec 2026.)
+- Sub-Registrar office names, generic boundaries ("Road", "Open Space"), taluka and city are kept.
+- Phone numbers include company hotlines and helplines.
+- Known limitation: a job title plus company can identify a person in a public filing (e.g. IN-EMP-001). Kept, because
+  the filing is public and the role is needed for the clauses.
 - Company CIN and LLPIN numbers are kept.
 - E-stamp numbers (certificate number, unique document reference) become `[ID]`.
 - Cheque numbers become `[ACCOUNT]`.
 
 `research/scripts/anonymise.py` does a first pass (see its help for how to run it). Its lists of real names,
-addresses, premises locations (`locations`), ID numbers and account numbers for each contract are kept in `research/corpus/raw/anonymise_lists.json`,
-which is git-ignored and never committed. Anything a person finds the first pass missed is added to that file, so a
+addresses, premises locations (`locations`), ID, account and phone numbers for each contract are kept in
+`research/corpus/raw/anonymise_lists.json`, which is git-ignored and never committed. Anything a person finds the first pass missed is added to that file, so a
 rerun keeps the fix. A person then checks every file.
 
 Then set `anonymised` to `yes` and get the other team member to check it once.

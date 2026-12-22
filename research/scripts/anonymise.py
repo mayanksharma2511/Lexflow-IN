@@ -12,12 +12,13 @@ git-ignored and must never be committed:
 
     {"IN-LEASE-001": {"people": ["Full Name | Other spelling", ...], "addresses": ["exact address text", ...],
                       "locations": ["exact premises location text", ...],
-                      "ids": ["exact ID text", ...], "accounts": ["exact account or cheque number", ...]}}
+                      "ids": ["exact ID text", ...], "accounts": ["exact account or cheque number", ...],
+                      "phones": ["exact phone number", ...]}}
 
 Each entry in "people" is one person, with spellings of the same person separated by " | ". Every occurrence,
 ignoring case and allowing line breaks between words, becomes that person's [PERSON_n] tag. Each entry in "addresses"
 becomes an [ADDRESS_n] tag (spellings of the same address separated by " | " get the same tag), each entry in "ids" (such as e-stamp certificate numbers) [ID], and each entry in
-"accounts" (such as cheque numbers) [ACCOUNT]. Patterns then replace signatures, emails, phone and fax numbers, ID numbers (PAN, TAN,
+"accounts" (such as cheque numbers) [ACCOUNT], and each entry in "phones" [PHONE]. Patterns then replace signatures, emails, phone and fax numbers, ID numbers (PAN, TAN,
 GSTIN, Aadhaar, passport), account, IFSC and cheque numbers, amounts of money, ages, and addresses that follow an
 address phrase or end in a PIN code (text after an address phrase that is only a company name is kept). Last, each
 entry in "locations" (premises location: street, survey number, village, building name; " | " as for addresses)
@@ -41,6 +42,9 @@ LISTS_FILE = RAW_DIR / "anonymise_lists.json"
 
 CUR = r"(?<![A-Za-z])(?:Rs\.?|INR|₹|USD|US\$|\$)"
 NUM = r"\d(?:[\d,.]|\s(?=[\d,]))*(?:\s*/-)?"
+NUMBER_WORD = (r"(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|"
+               r"sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|"
+               r"thousand|lakhs?|lacs?|crores?|million|billion|and|only|rupees|dollars|paise|cents|minus)")
 SCALE = r"(?:\s*(?:lakhs?|lacs?|crores?|million|thousand|mn|cr)\b)?"
 CITY = r"(?:Bangalore|Bengaluru|Mumbai|Pune|Chennai|Gurgaon|Gurugram|New Delhi|Delhi|Kolkata|Hyderabad|Noida)"
 PIN = r"(?<![\d.,])\d{3}\s?\d{3}(?![\d,])"
@@ -124,7 +128,7 @@ def _spellings(entries: list[str] | None) -> list[tuple[str, str]]:
 
 def anonymise(text: str, people: list[str], addresses: list[str] | None = None, salary_table: bool = False,
               counts: Counter | None = None, ids: list[str] | None = None, accounts: list[str] | None = None,
-              locations: list[str] | None = None) -> str:
+              locations: list[str] | None = None, phones: list[str] | None = None) -> str:
     counts = Counter() if counts is None else counts
     seen: dict[str, str] = {}  # address text -> its tag
 
@@ -146,7 +150,7 @@ def anonymise(text: str, people: list[str], addresses: list[str] | None = None, 
 
     # Listed addresses first, before the number patterns change their text.
     listed(addresses)
-    for values, tag in ((ids, "[ID]"), (accounts, "[ACCOUNT]")):
+    for values, tag in ((ids, "[ID]"), (accounts, "[ACCOUNT]"), (phones, "[PHONE]")):
         for value in sorted(values or [], key=len, reverse=True):
             sub(_words(value), tag)
     # People, longest spelling first, so "Padma Rao Kini" is replaced before "Rao Kini".
@@ -172,11 +176,13 @@ def anonymise(text: str, people: list[str], addresses: list[str] | None = None, 
     sub(r"\b[A-Z]{4}0[A-Z0-9]{6}\b", "[ACCOUNT]", flags=0)  # IFSC
     sub(r"(cheque\s*(?:no\.?|nos\.?|numbers?)\s*[:.]?\s*)\d[\d,\s&and]*\d", r"\1[ACCOUNT]", key="[ACCOUNT]")
     sub(r"[‘'’]?\b\d{9,18}\b", "[ACCOUNT]", flags=0)
-    sub(rf"{CUR}\s*{NUM}{SCALE}", "[AMOUNT]")
+    sub(rf"{CUR}\s*-?\s*{NUM}{SCALE}", "[AMOUNT]")  # "-?": a stray hyphen, as in "Rs. -900,000"
     sub(r"\((?:Indian\s+)?Rupees\b[^()]{3,400}\)", "([AMOUNT])", key="[AMOUNT]")
     sub(r"\((?:US\s+)?Dollars\b[^()]{3,250}\)", "([AMOUNT])", key="[AMOUNT]")
     sub(r"\bRupees\s+(?:[A-Z][a-z]+[\s-]+){1,12}(?:only|Only|ONLY)\b", "[AMOUNT]", flags=0)
     sub(r"\b\d{1,3}(?:,\d{2,3})+(?:\.\d+)?\s*/-", "[AMOUNT]")
+    # An amount in words in brackets right after an [AMOUNT] tag, e.g. "[AMOUNT] (Forty-Four Lakh ... Only)".
+    sub(rf"(\[AMOUNT\]\s*)\(\s*-?{NUMBER_WORD}(?:[\s,-]+{NUMBER_WORD})*\s*\.?\s*\)", r"\1([AMOUNT])", key="[AMOUNT]")
     if salary_table:
         sub(r"(?m)^([ \t]*)\d{1,3}(?:,\d{2,3})+(?:\.\d+)?[ \t]*$", r"\1[AMOUNT]", key="[AMOUNT]")
     sub(r"\b(aged?)(\s*:?\s*)\d{1,3}(?=\s*(?:years|yrs|y\b|,|\.|\s*$))", r"\1\2[AGE]", key="[AGE]")
@@ -278,7 +284,7 @@ def main(argv: list[str] | None = None) -> None:
         counts: Counter = Counter()
         text = anonymise((args.raw_dir / f"{cid}.txt").read_text(encoding="utf-8"), entry.get("people", []),
                          entry.get("addresses", []), cid.startswith("IN-EMP-"), counts, entry.get("ids", []),
-                         entry.get("accounts", []), entry.get("locations", []))
+                         entry.get("accounts", []), entry.get("locations", []), entry.get("phones", []))
         (args.out / f"{cid}.txt").write_text(text, encoding="utf-8")
         print(cid, dict(sorted((k, v) for k, v in counts.items() if v)))
 

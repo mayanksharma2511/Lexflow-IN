@@ -132,6 +132,18 @@ def test_locations_are_tagged_last_without_changing_address_tags():
     assert out == "residing at [ADDRESS_1]\n\nThe premises in [ADDRESS_3] on [ADDRESS_2], area 900 sq ft."
 
 
+def test_amount_in_words_after_an_amount_tag_is_replaced():
+    text = ("a deposit of Rs. 4,36,250 (Forty-Four Lakh Thirty-Six Thousand Two Hundred and Fifty Only) and a fee of "
+            "Rs. -900,000 per month; the Zorvex (Plonk Holdings) clause stays.")
+    assert run(text)[0] == ("a deposit of [AMOUNT] ([AMOUNT]) and a fee of [AMOUNT] per month; "
+                            "the Zorvex (Plonk Holdings) clause stays.")
+
+
+def test_listed_phones_are_replaced():
+    out = an.anonymise("Plonkland: 800-555-0199\nHelpline : 1860 555 0100", [], phones=["800-555-0199", "1860 555 0100"])
+    assert out == "Plonkland: [PHONE]\nHelpline : [PHONE]"
+
+
 def test_same_address_gets_the_same_tag():
     text = "office at 7 Grundle Road, Pune 411 997; and also office at 7 Grundle Road, Pune 411 997; done"
     assert run(text)[0] == "office at [ADDRESS_1]; and also office at [ADDRESS_1]; done"
