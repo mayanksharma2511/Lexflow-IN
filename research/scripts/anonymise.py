@@ -47,7 +47,8 @@ NUMBER_WORD = (r"(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven
                r"thousand|lakhs?|lacs?|crores?|million|billion|and|only|rupees|dollars|paise|cents|minus)")
 SCALE = r"(?:\s*(?:lakhs?|lacs?|crores?|million|thousand|mn|cr)\b)?"
 CITY = r"(?:Bangalore|Bengaluru|Mumbai|Pune|Chennai|Gurgaon|Gurugram|New Delhi|Delhi|Kolkata|Hyderabad|Noida)"
-PIN = r"(?<![\d.,])\d{3}\s?\d{3}(?![\d,])"
+PIN = (r"(?:(?<![\w.,])\d{3}\s?\d{3}"  # not inside a word such as the file name "d684206dex1021.htm"
+       r"|(?:(?<=,)|(?<=, )|(?<=-)|(?<=- ))\d{2}\s\d{2}\s\d{2})(?![\d,])")  # "India, 11 09 99"
 STATE = r"(?:Karnataka|Maharashtra|Haryana|Tamil Nadu|West Bengal|Telangana|Andhra Pradesh|India|INDIA)"
 ADDR_LEAD = (r"\b(?:residing at|resident of|r/o|having (?:its|their) (?:registered |corporate |head |principal )?office"
              r"(?: at| in)?|(?:registered|corporate|principal|head) office (?:at|is at|situated at)|office at|"
@@ -166,11 +167,12 @@ def anonymise(text: str, people: list[str], addresses: list[str] | None = None, 
     sub(r"\b[A-Z]{4}\d{5}[A-Z]\b", "[ID]", flags=0)  # TAN
     sub(r"\b\d{4}\s\d{4}\s\d{4}\b", "[ID]", flags=0)  # Aadhaar
     sub(r"(passport\s*(?:no\.?|number)?\s*[:.]?\s*)[A-Z]\d{7}\b", r"\1[ID]", key="[ID]")
-    sub(r"((?:tel(?:ephone)?|phone|ph|fax|mobile|mob|cell)\.?\s*(?:no\.?|nos\.?|number)?\s*[:.]?\s*)"
+    sub(r"((?:tel(?:ephone)?|phone|ph|fax|facsimile|mobile|mob|cell)\.?\s*(?:no\.?|nos\.?|number)?\s*[:.]?\s*)"
         r"\+?[\d(][\d\s()/-]{6,}\d", r"\1[PHONE]", key="[PHONE]")
     sub(r"\(?\+\s?91[\s\-–)]*\d[\d\s\-–]{6,}\d", "[PHONE]")
     sub(r"\+\s?\d{1,3}[\s-]?\(?\d{1,4}\)?[\s-]?\d{3,5}[\s-]?\d{3,5}\b", "[PHONE]")
     sub(r"\b0\d{2,4}\s?-\s?\d{3,4}\s?\d{3,5}\b", "[PHONE]")
+    sub(r"(?<![\d.,/-])\b91-\d{2,4}-\d{6,8}\b", "[PHONE]")  # country code without "+", e.g. "91-11-55501234"
     sub(r"\b0{2}1-\d{3}-\d{3}-\d{3}\b|\b000-\d{3}-\d{3}-\d{3}\b", "[PHONE]")
     sub(r"((?:a/c|account)\s*(?:no\.?|number|#)?\s*[:.]?\s*)[‘'’]?\d[\d\s-]{5,24}\d", r"\1[ACCOUNT]", key="[ACCOUNT]")
     sub(r"\b[A-Z]{4}0[A-Z0-9]{6}\b", "[ACCOUNT]", flags=0)  # IFSC
@@ -195,6 +197,8 @@ def anonymise(text: str, people: list[str], addresses: list[str] | None = None, 
         loose = m.group(1).strip().lower() == "office at"
         rest = re.sub(r"\[ADDRESS_\d+\]", "", value).strip(" ,;\n")
         if value.lstrip().startswith("[") or len(value.strip()) < 8 or (loose and not looks_like_address):
+            return m.group(0)
+        if re.fullmatch(r"[^\n:\[\]]{1,40}:\s*\[EMAIL\]", value.strip()):  # "Address:" then "Name: [EMAIL]"
             return m.group(0)
         if not rest or re.fullmatch(COMPANY, rest):  # a company name (with an address already tagged) stays visible
             return m.group(0)

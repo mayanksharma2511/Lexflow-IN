@@ -144,6 +144,31 @@ def test_listed_phones_are_replaced():
     assert out == "Plonkland: [PHONE]\nHelpline : [PHONE]"
 
 
+def test_pin_written_in_pairs_and_phone_numbers_with_country_code_without_plus():
+    text = ("TEST FIXTURE. Notices to:\n4th Floor, Wexil Bhavan 12-13, Plonk Place,\nNew Delhi, India, 11 09 99\n"
+            "Facsimile Number: 91-11-55501234\nOr call 91-22-5550123 at any time.\n")
+    out, _ = run(text)
+    assert out == ("TEST FIXTURE. Notices to:\n[ADDRESS_1]\n\n"
+                   "Facsimile Number: [PHONE]\nOr call [PHONE] at any time.\n")
+
+
+@pytest.mark.parametrize("text", [
+    "TEST FIXTURE. Exhibit file x123456dex99.htm",           # digits inside a file name are not a PIN
+    "TEST FIXTURE. Clause 12 05 20 of the Schedule applies.",  # pairs of digits on a clause line, no address
+    "TEST FIXTURE. Clause 4.91-11 and Ref 2019-91-11-12345678 stay.",
+])
+def test_numbers_that_are_not_pins_or_phones_are_kept(text):
+    assert run(text)[0] == text
+
+
+def test_label_and_email_after_address_phrase_keep_the_label():
+    text = ("TEST FIXTURE. by electronic mail to the following email address:\n\nLessors 1: zorvex@plonk.example\n\n"
+            "Lessors 2 : mubble@plonk.example\n")
+    out, _ = run(text)
+    assert out == ("TEST FIXTURE. by electronic mail to the following email address:\n\nLessors 1: [EMAIL]\n\n"
+                   "Lessors 2 : [EMAIL]\n")
+
+
 def test_same_address_gets_the_same_tag():
     text = "office at 7 Grundle Road, Pune 411 997; and also office at 7 Grundle Road, Pune 411 997; done"
     assert run(text)[0] == "office at [ADDRESS_1]; and also office at [ADDRESS_1]; done"
