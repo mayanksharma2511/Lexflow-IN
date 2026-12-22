@@ -13,12 +13,13 @@ git-ignored and must never be committed:
     {"IN-LEASE-001": {"people": ["Full Name | Other spelling", ...], "addresses": ["exact address text", ...],
                       "locations": ["exact premises location text", ...],
                       "ids": ["exact ID text", ...], "accounts": ["exact account or cheque number", ...],
-                      "phones": ["exact phone number", ...]}}
+                      "phones": ["exact phone number", ...], "amounts": ["exact amount text", ...]}}
 
 Each entry in "people" is one person, with spellings of the same person separated by " | ". Every occurrence,
 ignoring case and allowing line breaks between words, becomes that person's [PERSON_n] tag. Each entry in "addresses"
 becomes an [ADDRESS_n] tag (spellings of the same address separated by " | " get the same tag), each entry in "ids" (such as e-stamp certificate numbers) [ID], and each entry in
-"accounts" (such as cheque numbers) [ACCOUNT], and each entry in "phones" [PHONE]. Patterns then replace signatures, emails, phone and fax numbers, ID numbers (PAN, TAN,
+"accounts" (such as cheque numbers) [ACCOUNT], each entry in "phones" [PHONE], and each entry in "amounts" (amounts the
+patterns below miss, such as bare figures in a rent table or "7 Crores") [AMOUNT], never inside a longer number. Patterns then replace signatures, emails, phone and fax numbers, ID numbers (PAN, TAN,
 GSTIN, Aadhaar, passport), account, IFSC and cheque numbers, amounts of money, ages, and addresses that follow an
 address phrase or end in a PIN code (text after an address phrase that is only a company name is kept). Last, each
 entry in "locations" (premises location: street, survey number, village, building name; " | " as for addresses)
@@ -51,10 +52,11 @@ PIN = (r"(?:(?<![\w.,])\d{3}\s?\d{3}"  # not inside a word such as the file name
        r"|(?:(?<=,)|(?<=, )|(?<=-)|(?<=- ))\d{2}\s\d{2}\s\d{2})(?![\d,])")  # "India, 11 09 99"
 STATE = r"(?:Karnataka|Maharashtra|Haryana|Tamil Nadu|West Bengal|Telangana|Andhra Pradesh|India|INDIA)"
 ADDR_LEAD = (r"\b(?:residing at|resident of|r/o|having (?:its|their) (?:registered |corporate |head |principal )?office"
-             r"(?: at| in)?|(?:registered|corporate|principal|head) office (?:at|is at|situated at)|office at|"
+             r"(?: at| in)?|having (?:a |its |their )?(?:principal )?place of business (?:at|in)|"
+             r"(?:registered|corporate|principal|head) office (?:at|is at|situated at)|office at|"
              r"having (?:his |her |their )?address at|address(?:ed)? (?:at|is)|address\s*:|bank address\s*:)")
 ADDR_END = (r"(?=\s*\(hereinafter|\s*hereinafter|,?\s*(?:and )?(?:represented|acting|holder of|through)|"
-            r"\s*\(“|\s*\(\"|;|\n\s*\n)")
+            r"\s*\((?:the\s+)?[“\"]|;|\n\s*\n)")  # "(the “Company”)" ends an address too
 ADDR_WORD = (r"(?i)\b(?:road|rd\.|street|st\.|nagar|layout|floor|building|bldg|complex|tower|block|sector|phase|lane|"
              r"marg|avenue|suite|drive|plot|gate|colony|cross|main|estate|mall|near|opp\.?|behind|village|taluk|"
              r"district|post|highway|chawl|room no|house|survey no|cts no|khata|katha|apartment|flat|wing|society|"
@@ -129,7 +131,8 @@ def _spellings(entries: list[str] | None) -> list[tuple[str, str]]:
 
 def anonymise(text: str, people: list[str], addresses: list[str] | None = None, salary_table: bool = False,
               counts: Counter | None = None, ids: list[str] | None = None, accounts: list[str] | None = None,
-              locations: list[str] | None = None, phones: list[str] | None = None) -> str:
+              locations: list[str] | None = None, phones: list[str] | None = None,
+              amounts: list[str] | None = None) -> str:
     counts = Counter() if counts is None else counts
     seen: dict[str, str] = {}  # address text -> its tag
 
@@ -154,6 +157,8 @@ def anonymise(text: str, people: list[str], addresses: list[str] | None = None, 
     for values, tag in ((ids, "[ID]"), (accounts, "[ACCOUNT]"), (phones, "[PHONE]")):
         for value in sorted(values or [], key=len, reverse=True):
             sub(_words(value), tag)
+    for value in sorted(amounts or [], key=len, reverse=True):  # not inside a longer number: "4321" is not in "14321"
+        sub(rf"(?<![\d.,])(?:{CUR}\s*-?\s*)?" + _words(value) + r"(?![\d,]|\.\d)", "[AMOUNT]")
     # People, longest spelling first, so "Padma Rao Kini" is replaced before "Rao Kini".
     spellings = [(s.strip(), n) for n, person in enumerate(people, 1) for s in person.split("|") if s.strip()]
     for spelling, n in sorted(spellings, key=lambda x: -len(x[0])):
@@ -187,7 +192,8 @@ def anonymise(text: str, people: list[str], addresses: list[str] | None = None, 
     sub(rf"(\[AMOUNT\]\s*)\(\s*-?{NUMBER_WORD}(?:[\s,-]+{NUMBER_WORD})*\s*\.?\s*\)", r"\1([AMOUNT])", key="[AMOUNT]")
     if salary_table:
         sub(r"(?m)^([ \t]*)\d{1,3}(?:,\d{2,3})+(?:\.\d+)?[ \t]*$", r"\1[AMOUNT]", key="[AMOUNT]")
-    sub(r"\b(aged?)(\s*:?\s*)\d{1,3}(?=\s*(?:years|yrs|y\b|,|\.|\s*$))", r"\1\2[AGE]", key="[AGE]")
+    sub(r"\b(aged?)(\s*:?\s*(?:(?:about|around|approximately|approx\.)\s+)?)\d{1,3}"  # "Age about NN years"
+        r"(?=\s*(?:years|yrs|y\b|,|\.|\s*$))", r"\1\2[AGE]", key="[AGE]")
 
     def after_phrase(m):
         value = m.group(2)
@@ -200,6 +206,10 @@ def anonymise(text: str, people: list[str], addresses: list[str] | None = None, 
             return m.group(0)
         if re.fullmatch(r"[^\n:\[\]]{1,40}:\s*\[EMAIL\]", value.strip()):  # "Address:" then "Name: [EMAIL]"
             return m.group(0)
+        if value.strip().endswith(":"):  # only a label, e.g. "email address:" then a heading "LANDLORD:"
+            return m.group(0)
+        if re.fullmatch(r"(?i)(?:registered|corporate|head|principal)?\s*office(?: at)?", rest):
+            return m.group(0)  # "registered office at registered office [ADDRESS_1]": the address is already tagged
         if not rest or re.fullmatch(COMPANY, rest):  # a company name (with an address already tagged) stays visible
             return m.group(0)
         return m.group(1) + " " + address_tag(value)
@@ -288,7 +298,8 @@ def main(argv: list[str] | None = None) -> None:
         counts: Counter = Counter()
         text = anonymise((args.raw_dir / f"{cid}.txt").read_text(encoding="utf-8"), entry.get("people", []),
                          entry.get("addresses", []), cid.startswith("IN-EMP-"), counts, entry.get("ids", []),
-                         entry.get("accounts", []), entry.get("locations", []), entry.get("phones", []))
+                         entry.get("accounts", []), entry.get("locations", []), entry.get("phones", []),
+                         entry.get("amounts", []))
         (args.out / f"{cid}.txt").write_text(text, encoding="utf-8")
         print(cid, dict(sorted((k, v) for k, v in counts.items() if v)))
 

@@ -180,6 +180,39 @@ def test_clause_wording_and_company_names_are_kept():
     assert out == text
 
 
+def test_listed_amounts_become_amount_tags_but_not_inside_longer_numbers():
+    text = "TEST FIXTURE. Rent 4321 and 98765.5 per month; profit of 7 Wuzzles. Area 14321 sq ft, clause 4321.5, ref 4321,00."
+    out = an.anonymise(text, [], amounts=["4321", "98765.5", "7 Wuzzles"])
+    assert out == ("TEST FIXTURE. Rent [AMOUNT] and [AMOUNT] per month; profit of [AMOUNT]. Area 14321 sq ft, "
+                   "clause 4321.5, ref 4321,00.")
+    assert an.anonymise("TEST FIXTURE. A deposit of Rs. 4321 is paid.", [], amounts=["4321"]) == (
+        "TEST FIXTURE. A deposit of [AMOUNT] is paid.")
+
+
+def test_address_phrase_stops_at_a_definition_and_keeps_a_repeated_office_phrase():
+    text = ("TEST FIXTURE. Wexil Plonk Limited, having its registered office at registered office 12 Glimby Road, "
+            "Snorbury (the “Wexil”), Mubble Inc. (the “Mubble”) and Mr. Zorvex Blimmon (“Adviser”).")
+    out, _ = run(text, PEOPLE, addresses=["12 Glimby Road, Snorbury"])
+    assert out == ("TEST FIXTURE. Wexil Plonk Limited, having its registered office at registered office [ADDRESS_1] "
+                   "(the “Wexil”), Mubble Inc. (the “Mubble”) and Mr. [PERSON_1] (“Adviser”).")
+
+
+def test_place_of_business_is_an_address_phrase():
+    out, _ = run("TEST FIXTURE. Wexil Plonk Limited, having a place of business at 12 Glimby Road, Snorbury (“Wexil”).")
+    assert out == "TEST FIXTURE. Wexil Plonk Limited, having a place of business at [ADDRESS_1] (“Wexil”)."
+
+
+def test_age_about_n_years():
+    out, _ = run("TEST FIXTURE. Zorvex Blimmon, Age about 61 years, aged around 47 years.", PEOPLE)
+    assert out == "TEST FIXTURE. [PERSON_1], Age about [AGE] years, aged around [AGE] years."
+
+
+def test_label_after_address_phrase_is_kept():
+    text = "TEST FIXTURE. Notices go by email to the following email address:\n\nTHE WEXIL PARTIES:\n\nMr. Zorvex Blimmon"
+    out, _ = run(text, PEOPLE)
+    assert out == "TEST FIXTURE. Notices go by email to the following email address:\n\nTHE WEXIL PARTIES:\n\nMr. [PERSON_1]"
+
+
 def test_html_to_text():
     html = b"<html><style>p{}</style><p>One&nbsp;two</p><table><tr><td>A</td><td>B</td></tr></table><br>Three</html>"
     assert an.html_to_text(html) == "One two\n\nA B\n\nThree\n"
