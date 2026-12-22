@@ -52,7 +52,7 @@ def test_types_agree_everywhere():
     assert types[:14] == list(CLAUSE_TYPES)
     assert len([r for r in mapping if r["cuad_type"]]) == 41
     assert all(r["reason"] for r in mapping)
-    assert {r["status"] for r in mapping} == {"shared", "undecided", "india_only", "cuad_only"}
+    assert {r["status"] for r in mapping} == {"shared", "india_only", "cuad_only"}
     guide = (common.CORPUS / "annotation_guide.md").read_text()
     assert re.findall(r"^\| \d+ \| ([^|]+) \|", guide, re.M) == types
     config = ET.parse(common.CORPUS / "label_studio_config.xml")

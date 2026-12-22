@@ -1,4 +1,4 @@
-# InContract annotation guide (draft v0.2)
+# InContract annotation guide (draft v0.3)
 
 Started 20 Dec 2026. **Status: draft, not yet reviewed by the team or the guide, and not yet used for labelling.**
 There are 20 clause types: 14 from CUAD and 6 specific to India.
@@ -63,17 +63,29 @@ Pending. Examples will be taken from collected, anonymised contracts, with their
 
 ## 5. Questions to decide before labelling
 
+Decided by Mayank Sharma and Pranshu Kaushik together on 22 Dec 2026.
+
 1. **Governing Law and Indian governing law.** A clause choosing Indian law fits both definitions. Does it get both
    labels, or only one? This affects the transfer study, because a CUAD-trained classifier already looks for Governing Law.
+   **Decision (22 Dec 2026):** It gets BOTH labels: Governing Law and Indian governing law.
 2. **Notice period and Termination For Convenience.** "Either party may terminate with a stated period of notice" fits both.
    CUAD also has a separate type, "Notice Period to Terminate Renewal", which is not one of our 14.
+   **Decision (22 Dec 2026):** "Terminate with X days' notice" gets BOTH labels: Termination For Convenience
+   and Notice period.
 3. **Lock-in period.** Is a payment for leaving early part of the lock-in clause?
+   **Decision (22 Dec 2026):** Yes. Lock-in period includes any payment for leaving early.
 4. **Arbitration seat and jurisdiction.** Should arbitration and court jurisdiction stay one type? Does an arbitration
    clause that names no seat count?
+   **Decision (22 Dec 2026):** It stays ONE type. An arbitration clause with no seat named still counts.
 5. **Stamp duty and registration.** Does a stamp paper heading or certificate count, or only a clause in the text?
+   **Decision (22 Dec 2026):** Only clauses in the agreement text. Stamp-paper headings and certificates are
+   not labelled.
 6. **Dates.** For Effective Date and Expiration Date, do we label only the date or the full sentence (rule 2)?
+   **Decision (22 Dec 2026):** Label the full sentence, not only the date.
 7. **Unit for Cohen's kappa.** Kappa needs a fixed list of items that both annotators judge. Is the item a contract and
    clause type (present or absent), or a passage and clause type? This must be fixed before double annotation.
+   **Decision (22 Dec 2026):** The main unit is passage x clause type. Contract x clause type is also
+   reported, as secondary.
 
 ## 6. Changes
 
@@ -81,3 +93,4 @@ Pending. Examples will be taken from collected, anonymised contracts, with their
 |---|---|---|
 | Draft v0.1 | 20 Dec 2026 | First draft |
 | Draft v0.2 | 20 Dec 2026 | Marked three India-specific types as possibly rare in a public-only corpus. No definitions changed |
+| Draft v0.3 | 22 Dec 2026 | Recorded the team's decisions on the 7 questions in section 5 (Mayank Sharma and Pranshu Kaushik, 22 Dec 2026). The 6 India-specific definitions are unchanged and still DRAFT |
