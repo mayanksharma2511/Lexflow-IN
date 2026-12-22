@@ -9,8 +9,12 @@ it is collected.
 Only documents published by a party to the contract, or by a regulator or registry.
 
 1. **Agreement formats published by Indian lenders.** Banks and NBFCs host the agreement formats they use
-   as PDFs on their websites. Verified example (20 Dec 2026): AU Small Finance Bank's "Rupee Facility Agreement",
-   https://www.au.bank.in/pdfs/au-forms/loan-agreements/facility-agreement-nbfc-nbfcfacilityagreementpdf.pdf
+   as PDFs on their websites. Verified example (22 Dec 2026, logged as IN-LOAN-005): IDFC First Bank's "BBG Term
+   Loan Agreement", which says "The Parties agree that this Agreement shall be governed by the laws of India":
+   https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/loans/BBG-Term-Loan-Agreement.pdf
+   - The earlier example, AU Small Finance Bank's "Rupee Facility Agreement", was excluded on 22 Dec 2026 under the
+     governing-law rule below: its clause 24, headed "Governing law and jurisdiction", only sets arbitration and its
+     seat (Jaipur) and does not choose a law for the agreement.
    - Search: `"loan agreement" filetype:pdf site:<bank or NBFC domain>`.
    - Record these as `standard_format` in `doc_kind`: they are the lender's format, not a signed copy.
    - Skip documents that are only a Key Facts Statement or MITC with blanks and no clauses.
@@ -32,6 +36,13 @@ Keep a contract only if it has a clause choosing Indian law for the contract its
 the arbitration or of the dispute proceedings, or only a court or an arbitration seat, does not count. Contracts with no
 such clause are not logged in `sources.csv`. Batch 1 (22 Dec 2026) excluded IN-LEASE-007, IN-LEASE-008, IN-LEASE-010
 and IN-LEASE-017 under this rule.
+
+Team decisions on batch 2 (22 Dec 2026):
+- Wording such as "This Agreement shall be interpreted in accordance with Laws of India" counts as choosing Indian law.
+  IN-SUP-002 is kept on this wording.
+- A filed exhibit that bundles several agreements under different laws is excluded. The Cadmus joint venture exhibit
+  (an Indian-law joint venture agreement filed with content services agreements, some under Virginia law) was not
+  logged for this reason.
 
 ### Never use
 

@@ -23,6 +23,16 @@ Rules:
 
 Labelling rules: `annotation_guide.md`.
 
+## Near-duplicates
+
+Some contracts share much of their text (checked 22 Dec 2026). Such a pair is never both in the double-annotated kappa
+subset, and both contracts always go on the same side of any train/test split.
+
+| contract_id | near_duplicate_of | Why |
+|---|---|---|
+| IN-LOAN-006 | IN-LOAN-005 | Two versions of IDFC First Bank's term loan agreement format |
+| IN-JV-003 | IN-JV-002 | Two Minda IMPCO joint venture agreements of the same date between the same groups |
+
 ## Type mapping
 
 `type_mapping.csv` relates InContract's 20 types to CUAD's 41 categories: `shared`, `india_only` or `cuad_only`,
