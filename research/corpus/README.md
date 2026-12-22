@@ -52,13 +52,24 @@ Team decision, 22 Dec 2026:
 | Dates | Work |
 |---|---|
 | 24-27 Dec 2026 | Both annotators label the 11 contracts of the double-annotated subset, independently. |
-| 26-30 Dec 2026 | Each annotator labels 8-10 more contracts alone (single-annotated), shortest first. The two lists do not overlap. |
+| 26-30 Dec 2026 | Each annotator labels 6 more contracts each (committed), plus 2 stretch each if time allows, alone (single-annotated), shortest first. The two lists do not overlap. |
 | Sprint 2 | The remaining contracts are labelled. |
+
+Reason: the 11-contract subset is about 57k words per annotator, so the committed load is about 100k words each over
+24-30 Dec.
+
+Split (team decision, 22 Dec 2026):
+
+| Annotator | Committed | Stretch |
+|---|---|---|
+| Mayank | IN-GOV-001, IN-SERV-001, IN-LEASE-012, IN-SERV-005, IN-LEASE-015, IN-SUP-001 | IN-DEB-002, IN-JV-001 |
+| Pranshu | IN-GOV-002, IN-LEASE-014, IN-GOV-003, IN-SHA-001, IN-LEASE-002, IN-SERV-002 | IN-JV-002, IN-DEB-003 |
+
+All other contracts, including IN-JV-003, are labelled in Sprint 2.
 
 - A contract is imported only once it is `anonymised = yes` in `sources.csv`, so each contract must be checked before
   its labelling date.
 - Single-annotated contracts are imported only into the project of the annotator who labels them.
-- Mayank and Pranshu split the single-annotation list between them; the split is recorded here when made.
 
 ## Type mapping
 
