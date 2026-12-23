@@ -1,5 +1,5 @@
 <View>
-  <!-- InContract: 20 clause types (14 from CUAD, then 6 India-specific drafts). Rules: annotation_guide.md -->
+  <!-- InContract: 20 clause types (14 from CUAD, then 6 India-specific, agreed 24 Dec 2026). Rules: annotation_guide.md -->
   <Header value="$contract_id"/>
   <Labels name="clause" toName="text" showInline="true">
     <Label value="Effective Date" background="#e6194b"/>
