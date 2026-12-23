@@ -41,11 +41,17 @@ RAW_DIR = CORPUS / "raw"
 OUT_DIR = RAW_DIR / "anonymised"
 LISTS_FILE = RAW_DIR / "anonymise_lists.json"
 
-CUR = r"(?<![A-Za-z])(?:Rs\.?|INR|₹|USD|US\$|\$)"
+CUR = r"(?<![A-Za-z])(?:Rs\.?|Rupees|INR|₹|USD|US\$|\$)"  # "Rupees 7/-"; the amount rule needs a digit after it
 NUM = r"\d(?:[\d,.]|\s(?=[\d,]))*(?:\s*/-)?"
 NUMBER_WORD = (r"(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|"
                r"sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|"
                r"thousand|lakhs?|lacs?|crores?|million|billion|and|only|rupees|dollars|paise|cents|minus)")
+# Number words that can start or carry an amount in words (not "and", "only" or a currency name).
+NUM_WORD = (r"(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|"
+            r"seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand|"
+            r"lakhs?|lacs?|crores?|million|billion)\b")
+AMOUNT_WORDS = (rf"{NUM_WORD}(?:[\s-]+(?:and[\s-]+)?{NUM_WORD})*"
+                rf"(?:\s+and\s+paise\s+{NUM_WORD}(?:[\s-]+{NUM_WORD})*)?")  # "... Forty-Two and Paise Seven"
 SCALE = r"(?:\s*(?:lakhs?|lacs?|crores?|million|thousand|mn|cr)\b)?"
 CITY = r"(?:Bangalore|Bengaluru|Mumbai|Pune|Chennai|Gurgaon|Gurugram|New Delhi|Delhi|Kolkata|Hyderabad|Noida)"
 PIN = (r"(?:(?<![\w.,])\d{3}\s?\d{3}"  # not inside a word such as the file name "d684206dex1021.htm"
@@ -189,7 +195,11 @@ def anonymise(text: str, people: list[str], addresses: list[str] | None = None, 
     sub(r"\bRupees\s+(?:[A-Z][a-z]+[\s-]+){1,12}(?:only|Only|ONLY)\b", "[AMOUNT]", flags=0)
     sub(r"\b\d{1,3}(?:,\d{2,3})+(?:\.\d+)?\s*/-", "[AMOUNT]")
     # An amount in words in brackets right after an [AMOUNT] tag, e.g. "[AMOUNT] (Forty-Four Lakh ... Only)".
-    sub(rf"(\[AMOUNT\]\s*)\(\s*-?{NUMBER_WORD}(?:[\s,-]+{NUMBER_WORD})*\s*\.?\s*\)", r"\1([AMOUNT])", key="[AMOUNT]")
+    sub(rf"(\[AMOUNT\]\s*)\(\s*(?:(?:Rs\.?|Rupees|INR)\s*)?-?{NUMBER_WORD}(?:[\s,-]+{NUMBER_WORD})*\s*\.?\s*\)", r"\1([AMOUNT])", key="[AMOUNT]")
+    # An amount in words right before a bracketed [AMOUNT], e.g. "one hundred dollars ([AMOUNT])".
+    sub(rf"\b{AMOUNT_WORDS}\s+(?:US\s+)?(?:dollars|rupees)(?=\s*\(\s*\[AMOUNT\]\s*\))", "[AMOUNT]")
+    # An amount only in words after "Rupees", e.g. "Rupees Thirty Three Crores".
+    sub(rf"\b(?:Indian\s+)?Rupees\s+{AMOUNT_WORDS}(?:\s+only)?\b", "[AMOUNT]")
     if salary_table:
         sub(r"(?m)^([ \t]*)\d{1,3}(?:,\d{2,3})+(?:\.\d+)?[ \t]*$", r"\1[AMOUNT]", key="[AMOUNT]")
     sub(r"\b(aged?)(\s*:?\s*(?:(?:about|around|approximately|approx\.)\s+)?)\d{1,3}"  # "Age about NN years"
@@ -208,7 +218,8 @@ def anonymise(text: str, people: list[str], addresses: list[str] | None = None, 
             return m.group(0)
         if value.strip().endswith(":"):  # only a label, e.g. "email address:" then a heading "LANDLORD:"
             return m.group(0)
-        if re.fullmatch(r"(?i)(?:registered|corporate|head|principal)?\s*office(?: at)?", rest):
+        if re.fullmatch(r"(?i)(?:(?:registered|corporate|head|principal)?\s*office)?\s*(?:of business)?\s*(?:at|in)?",
+                        rest.strip()) and rest.strip():
             return m.group(0)  # "registered office at registered office [ADDRESS_1]": the address is already tagged
         if not rest or re.fullmatch(COMPANY, rest):  # a company name (with an address already tagged) stays visible
             return m.group(0)

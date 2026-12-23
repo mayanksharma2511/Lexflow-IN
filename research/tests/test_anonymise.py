@@ -197,6 +197,26 @@ def test_address_phrase_stops_at_a_definition_and_keeps_a_repeated_office_phrase
                    "(the “Wexil”), Mubble Inc. (the “Mubble”) and Mr. [PERSON_1] (“Adviser”).")
 
 
+@pytest.mark.parametrize("text, expected", [
+    ("TEST FIXTURE. A Wuzzle has a face value of Rupees 7/- each.", "TEST FIXTURE. A Wuzzle has a face value of [AMOUNT] each."),
+    ("TEST FIXTURE. Capital is Rs. 7,00,000 (Rs. Seven lacs only).", "TEST FIXTURE. Capital is [AMOUNT] ([AMOUNT])."),
+    ("TEST FIXTURE. Sales of two hundred thousand dollars (US$ 200,000).", "TEST FIXTURE. Sales of [AMOUNT] ([AMOUNT])."),
+    ("TEST FIXTURE. Debt shall not exceed Rupees Thirty Three Crores.", "TEST FIXTURE. Debt shall not exceed [AMOUNT]."),
+    ("TEST FIXTURE. Rent of Rupees Four Hundred Forty-Two and Paise Seven only per month.",
+     "TEST FIXTURE. Rent of [AMOUNT] per month."),
+    ("TEST FIXTURE. Paid in Indian Rupees equivalent; Rupees Tenders are kept.",
+     "TEST FIXTURE. Paid in Indian Rupees equivalent; Rupees Tenders are kept."),
+])
+def test_amounts_in_words_and_rupees_before_a_figure(text, expected):
+    assert run(text)[0] == expected
+
+
+def test_office_of_business_phrase_is_kept_before_a_tagged_address():
+    text = "TEST FIXTURE. Wexil Inc., having its principal office of business at 12 Glimby Road, Snorbury (hereinafter “Wexil”)."
+    out, _ = run(text, addresses=["12 Glimby Road, Snorbury"])
+    assert out == "TEST FIXTURE. Wexil Inc., having its principal office of business at [ADDRESS_1] (hereinafter “Wexil”)."
+
+
 def test_place_of_business_is_an_address_phrase():
     out, _ = run("TEST FIXTURE. Wexil Plonk Limited, having a place of business at 12 Glimby Road, Snorbury (“Wexil”).")
     assert out == "TEST FIXTURE. Wexil Plonk Limited, having a place of business at [ADDRESS_1] (“Wexil”)."
