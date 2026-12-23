@@ -18,32 +18,43 @@ Rules:
 - Allowed sources, the anonymisation checklist and what may be committed: `collection_guide.md`.
 - Originals stay in `raw/`, which git ignores. Anonymised text is committed only for SEC EDGAR documents or where
   the site's terms allow redistribution. For the rest, commit only the URL, clause spans and labels.
-- Label Studio exports contain the contract text. Keep them in `raw/` and commit the label files made by
-  `research/scripts/strip_ls_export.py`, which have positions and labels but no text. Commit the passage boundaries from `passage_boundaries.py` with them.
+- The independent annotation datasets are committed without text: `annotations/annotator_1/` and `annotator_2/`
+  hold clause IDs, offsets, labels, confidence and the ambiguity flag (see Independent annotation below). The full
+  records, with the quoted text, stay in `raw/`.
+- Label Studio exports (adjudication) contain the contract text. Keep them in `raw/` and commit only the label files
+  made by `research/scripts/strip_ls_export.py`, which have positions and labels but no text.
 
 Labelling rules: `annotation_guide.md`.
 
 ## Near-duplicates
 
-Some contracts share much of their text (checked 22 Dec 2026). Such a pair is never both in the double-annotated kappa
-subset, and both contracts always go on the same side of any train/test split.
+Some contracts share much of their text (checked 22 Dec 2026). Both contracts of such a pair always go on the same
+side of any train/test split.
 
 | contract_id | near_duplicate_of | Why |
 |---|---|---|
 | IN-LOAN-006 | IN-LOAN-005 | Two versions of IDFC First Bank's term loan agreement format |
 | IN-JV-003 | IN-JV-002 | Two Minda IMPCO joint venture agreements of the same date between the same groups |
 
-## Double-annotated subset
+## Independent annotation
 
-Team decision, 22 Dec 2026. These 11 contracts are the kappa subset:
+Team decision, 24 Dec 2026 (project guide's instruction). It replaces the double-annotated subset and the per-person
+labelling plan of 22 Dec 2026.
 
-IN-LEASE-013, IN-LEASE-011, IN-LEASE-016, IN-LEASE-009, IN-LEASE-001, IN-SUP-002, IN-LIC-001, IN-SERV-004,
-IN-EMP-001, IN-DEB-001, IN-LOAN-007
-
-- Chosen before any labelling.
-- No near-duplicate pairs (see the table above).
-- Both annotators label all 11 independently, each in their own Label Studio project (see Label Studio below).
-- As for every import, a contract is imported only once it is `anonymised = yes` in `sources.csv`.
+- Every contract at `anonymised = yes` in `sources.csv` (23 on 24 Dec 2026) is annotated by both Annotator 1 and
+  Annotator 2, in two independent annotation runs under the same fixed instructions, built from
+  `annotation_guide.md` v1.1 (`research/annotation/`, with the SHA-256 of every fixed input in `inputs.json`).
+- Each annotator annotates one contract at a time, in isolation, and never sees the other annotator's labels. Every
+  clause gets a decision: one or more labelled spans, or no label. Ambiguous clauses are flagged with a reason.
+- Clauses are the passages of `passage_boundaries.py`, numbered `<contract_id>-P001`, ...; both annotators get the
+  same clause list.
+- The two independent annotation datasets are frozen once complete (`raw/annotations/frozen_<date>/`, read-only,
+  with a manifest) and committed without text in `annotations/annotator_1/` and `annotations/annotator_2/`.
+- Inter-annotator agreement (Cohen's kappa) is computed by `research/scripts/kappa.py annotations` on clause x clause
+  type (main unit) and contract x clause type (secondary), as a recorded run under `research/results/`.
+- Disagreements and ambiguous clauses are listed by `research/annotation/disagreements.py` for adjudication by
+  Mayank and Pranshu, a separate step. The original datasets are never changed.
+- Contracts cleared later are annotated the same way.
 
 ## Anonymisation check log
 
@@ -73,32 +84,6 @@ IN-EMP-001, IN-DEB-001, IN-LOAN-007
 | IN-LEASE-002 | Pranshu (tool-assisted) | 23 Dec 2026 | Mayank, 23 Dec 2026 |
 | IN-SERV-002 | Pranshu (tool-assisted) | 23 Dec 2026 | Mayank, 23 Dec 2026 |
 
-## Sprint 1 labelling plan
-
-Team decision, 22 Dec 2026:
-
-| Dates | Work |
-|---|---|
-| 24-27 Dec 2026 | Both annotators label the 11 contracts of the double-annotated subset, independently. |
-| 26-30 Dec 2026 | Each annotator labels 6 more contracts each (committed), plus 2 stretch each if time allows, alone (single-annotated), shortest first. The two lists do not overlap. |
-| Sprint 2 | The remaining contracts are labelled. |
-
-Reason: the 11-contract subset is about 57k words per annotator, so the committed load is about 100k words each over
-24-30 Dec.
-
-Split (team decision, 22 Dec 2026):
-
-| Annotator | Committed | Stretch |
-|---|---|---|
-| Mayank | IN-GOV-001, IN-SERV-001, IN-LEASE-012, IN-SERV-005, IN-LEASE-015, IN-SUP-001 | IN-DEB-002, IN-JV-001 |
-| Pranshu | IN-GOV-002, IN-LEASE-014, IN-GOV-003, IN-SHA-001, IN-LEASE-002, IN-SERV-002 | IN-JV-002, IN-DEB-003 |
-
-All other contracts, including IN-JV-003, are labelled in Sprint 2.
-
-- A contract is imported only once it is `anonymised = yes` in `sources.csv`, so each contract must be checked before
-  its labelling date.
-- Single-annotated contracts are imported only into the project of the annotator who labels them.
-
 ## Type mapping
 
 `type_mapping.csv` relates InContract's 20 types to CUAD's 41 categories: `shared`, `india_only` or `cuad_only`,
@@ -108,23 +93,19 @@ a shared type actually occurs in Indian contracts is not known until contracts a
 
 ## Label Studio
 
-Setup (decided 22 Dec 2026): one local Label Studio on Mayank's laptop (http://localhost:8080, reachable from that
-laptop only), used by Mayank and Pranshu in turns, each with their own account. For independent double annotation
-there are two projects with the same `label_studio_config.xml`:
+Used for adjudication by Mayank and Pranshu: one local Label Studio on Mayank's laptop (http://localhost:8080,
+reachable from that laptop only, set up 22 Dec 2026), each with their own account, with `label_studio_config.xml` in
+both projects:
 
-| Project | Used only by |
+| Project | Used by |
 |---|---|
-| InContract v0.1 - Mayank | Mayank |
-| InContract v0.1 - Pranshu | Pranshu |
-
-Each annotator opens only their own project, does not look at the other project, and exports from their own project
-separately. Label Studio itself does not stop either account from opening the other project, so this is a rule the
-team keeps. The two exports are stripped separately (`strip_ls_export.py --out` with a different folder for each) and
-compared with `kappa.py`. Import the same anonymised contracts into both projects for the double-annotated subset.
+| InContract v0.1 - Mayank | Mayank (adjudication) |
+| InContract v0.1 - Pranshu | Pranshu (adjudication) |
 
 Import only contracts with `anonymised = yes` in `sources.csv`. If a project's config is changed, change this file
 first and paste the same version into both projects. Import tasks as JSON, with the anonymised text only:
 
     [{"data": {"contract_id": "<ID from sources.csv>", "text": "<full text>"}}]
 
-Each annotator exports their own work as **JSON** (not JSON-MIN), with one annotation per contract.
+Exports are **JSON** (not JSON-MIN), kept in `raw/` and stripped with `strip_ls_export.py` before anything is
+committed.

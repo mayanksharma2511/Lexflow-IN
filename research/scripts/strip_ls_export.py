@@ -1,5 +1,8 @@
 """Turn a Label Studio JSON export into label files that contain no contract text, so they can be committed.
 
+Label Studio is used for adjudication by Mayank and Pranshu. In this script "annotator" means the Label Studio account
+that saved an annotation, not Annotator 1 or Annotator 2 of the independent annotation (research/annotation/).
+
 Run from backend/:
 
     venv/bin/python ../research/scripts/strip_ls_export.py EXPORT.json [--raw-dir DIR] [--out DIR]
