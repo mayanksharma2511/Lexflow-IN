@@ -1,8 +1,8 @@
-# InContract annotation guide (draft v0.3)
+# InContract annotation guide (v1.0)
 
-Started 20 Dec 2026. **Status: draft, not yet used for labelling.** The 7 questions in section 5 were decided by
-Mayank Sharma and Pranshu Kaushik together on 22 Dec 2026. The 6 India-specific definitions are still DRAFT. Not yet
-reviewed by the project guide, Dr. V. S. Saranya.
+Started 20 Dec 2026. **Status: v1.0, agreed by Mayank Sharma and Pranshu Kaushik on 24 Dec 2026.** The 7 questions
+in section 5 were decided together on 22 Dec 2026, and the 6 India-specific definitions were agreed on 24 Dec 2026.
+Not yet reviewed by the project guide, Dr. V. S. Saranya.
 There are 20 clause types: 14 from CUAD and 6 specific to India.
 
 ## 1. CUAD types (14)
@@ -35,21 +35,22 @@ Use these definitions when labelling, not the shorter descriptions in `backend/a
 Those are paraphrases and some are narrower: for example, CUAD's Cap On Liability also includes time limits
 for bringing claims.
 
-## 2. India-specific types (6): DRAFT definitions for team review
+## 2. India-specific types (6)
 
 **These are not from CUAD, a statute or any published source.** They were drafted with tool assistance from the
-type names in the project plan. Mayank and Pranshu must review each one before labelling starts.
+type names in the project plan. Agreed by Mayank Sharma and Pranshu Kaushik, 24 Dec 2026. Each definition keeps
+its draft wording; the clarification under it was added on 24 Dec 2026.
 
-| # | Clause type | Draft definition | Status |
+| # | Clause type | Definition (draft wording) and clarification | Status |
 |---|---|---|---|
-| 15 | Lock-in period | Is there a period during which one or both parties may not end the contract, or must pay if they do? | DRAFT; may be rare in public-only corpus; report counts |
-| 16 | Security deposit and refund | Is a party required to pay a security deposit, or does the contract say how it is held, deducted from or refunded? | DRAFT; may be rare in public-only corpus; report counts |
-| 17 | Notice period | Does the contract state how much notice a party must give to end it? | DRAFT |
-| 18 | Stamp duty and registration | Does the contract say who pays stamp duty or registration charges, or who must get it stamped or registered? | DRAFT; may be rare in public-only corpus; report counts |
-| 19 | Arbitration seat and jurisdiction | Does the contract send disputes to arbitration, name the seat or venue, or say which courts have jurisdiction? | DRAFT |
-| 20 | Indian governing law | Does the contract say that the law of India governs it? | DRAFT |
+| 15 | Lock-in period | Is there a period during which one or both parties may not end the contract, or must pay if they do?<br>**Clarification:** A fixed minimum period during which a party may not end the contract, plus any payment for ending inside it. Loan prepayment charges do NOT count. | Agreed 24 Dec 2026 |
+| 16 | Security deposit and refund | Is a party required to pay a security deposit, or does the contract say how it is held, deducted from or refunded?<br>**Clarification:** Any money or guarantee held as security for performance, whatever it is called (security deposit, performance security, bank guarantee, earnest money), and how it is held, deducted or refunded. | Agreed 24 Dec 2026 |
+| 17 | Notice period | Does the contract state how much notice a party must give to end it?<br>**Clarification:** Notice a party must give to end the contract (for convenience or after a lock-in). A cure period to remedy a breach does NOT count. | Agreed 24 Dec 2026 |
+| 18 | Stamp duty and registration | Does the contract say who pays stamp duty or registration charges, or who must get it stamped or registered?<br>**Clarification:** Only clauses that name stamp duty or registration; a general "costs and expenses" clause does not count. Stamp-paper headings are excluded, as decided on 22 Dec 2026 (section 5, question 5). | Agreed 24 Dec 2026 |
+| 19 | Arbitration seat and jurisdiction | Does the contract send disputes to arbitration, name the seat or venue, or say which courts have jurisdiction?<br>**Clarification:** Label the whole dispute-resolution clause, including amicable-negotiation or escalation steps before arbitration. | Agreed 24 Dec 2026 |
+| 20 | Indian governing law | Does the contract say that the law of India governs it?<br>**Clarification:** Only a clause choosing Indian law to govern the contract ("interpreted in accordance with the laws of India" counts); compliance mentions such as "comply with the laws of India" do not. | Agreed 24 Dec 2026 |
 
-## 3. Labelling rules: DRAFT proposals for team review
+## 3. Labelling rules
 
 1. Label only text that is in the contract. Do not label what you think a contract ought to say.
 2. Select the full sentence or sentences that contain the clause.
@@ -96,3 +97,4 @@ Decided by Mayank Sharma and Pranshu Kaushik together on 22 Dec 2026.
 | Draft v0.1 | 20 Dec 2026 | First draft |
 | Draft v0.2 | 20 Dec 2026 | Marked three India-specific types as possibly rare in a public-only corpus. No definitions changed |
 | Draft v0.3 | 22 Dec 2026 | Recorded the team's decisions on the 7 questions in section 5 (Mayank Sharma and Pranshu Kaushik, 22 Dec 2026). The 6 India-specific definitions are unchanged and still DRAFT |
+| v1.0 | 24 Dec 2026 | Agreed the 6 India-specific definitions with clarifications; removed the 'may be rare' notes (Mayank Sharma and Pranshu Kaushik) |
