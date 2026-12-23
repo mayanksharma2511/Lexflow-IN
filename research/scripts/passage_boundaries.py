@@ -26,7 +26,7 @@ import sys
 from pathlib import Path
 
 from common import CORPUS, REPO, require_in_corpus
-from strip_ls_export import RAW_DIR, SPANS_DIR, checked_text, serialise
+from strip_ls_export import RAW_DIR, SPANS_DIR, checked_text, serialise, text_hash
 
 from app.services.ai.clause_classifier import passages
 
@@ -37,6 +37,14 @@ def boundaries(contract_id: str, raw_dir: Path, spans_dir: Path) -> dict:
     text, record = checked_text(contract_id, raw_dir, spans_dir)
     return {"contract_id": contract_id, "text_sha256": record["text_sha256"],
             "passages": [{"start": s, "end": e} for s, e in passages(text)]}
+
+
+def clause_list(contract_id: str, text: str) -> dict:
+    """The clauses a contract is annotated in, for the annotation exercises: the same passages as boundaries(), numbered
+    <contract_id>-P001, P002, ..., with offsets only and no text."""
+    return {"contract_id": contract_id, "text_sha256": text_hash(text),
+            "clauses": [{"clause_id": f"{contract_id}-P{i:03d}", "start": s, "end": e}
+                        for i, (s, e) in enumerate(passages(text), start=1)]}
 
 
 def write_boundaries(contract_ids: list[str], raw_dir: Path, spans_dir: Path, out: Path) -> list[Path]:

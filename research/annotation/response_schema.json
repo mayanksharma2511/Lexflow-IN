@@ -1,0 +1,76 @@
+{
+ "title": "What one session returns for one contract",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "decisions"
+ ],
+ "properties": {
+  "decisions": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "clause_id",
+     "text",
+     "labels",
+     "justification",
+     "confidence",
+     "ambiguous",
+     "ambiguity_reason"
+    ],
+    "properties": {
+     "clause_id": {
+      "type": "string"
+     },
+     "text": {
+      "type": "string"
+     },
+     "labels": {
+      "type": "array",
+      "items": {
+       "enum": [
+        "Effective Date",
+        "Expiration Date",
+        "Renewal Term",
+        "Governing Law",
+        "Termination For Convenience",
+        "Anti-Assignment",
+        "Exclusivity",
+        "Non-Compete",
+        "Cap On Liability",
+        "Insurance",
+        "Audit Rights",
+        "License Grant",
+        "Change Of Control",
+        "Minimum Commitment",
+        "Lock-in period",
+        "Security deposit and refund",
+        "Notice period",
+        "Stamp duty and registration",
+        "Arbitration seat and jurisdiction",
+        "Indian governing law"
+       ]
+      },
+      "uniqueItems": true
+     },
+     "justification": {
+      "type": "string"
+     },
+     "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+     },
+     "ambiguous": {
+      "type": "boolean"
+     },
+     "ambiguity_reason": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}

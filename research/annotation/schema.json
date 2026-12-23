@@ -1,0 +1,85 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "One annotation record (one decision for one span of one clause)",
+ "description": "Every clause has exactly one decision set: either one record with labels [] (start, end and text are then the whole clause), or one or more records with non-empty labels. text is always anonymised_text[start:end].",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "contract_id",
+  "clause_id",
+  "start",
+  "end",
+  "text",
+  "labels",
+  "justification",
+  "confidence",
+  "ambiguous",
+  "ambiguity_reason"
+ ],
+ "properties": {
+  "contract_id": {
+   "type": "string",
+   "pattern": "^IN-[A-Z]+-\\d{3}$"
+  },
+  "clause_id": {
+   "type": "string",
+   "pattern": "^IN-[A-Z]+-\\d{3}-P\\d{3,}$"
+  },
+  "start": {
+   "type": "integer",
+   "minimum": 0
+  },
+  "end": {
+   "type": "integer",
+   "minimum": 1
+  },
+  "text": {
+   "type": "string",
+   "minLength": 1
+  },
+  "labels": {
+   "type": "array",
+   "items": {
+    "enum": [
+     "Effective Date",
+     "Expiration Date",
+     "Renewal Term",
+     "Governing Law",
+     "Termination For Convenience",
+     "Anti-Assignment",
+     "Exclusivity",
+     "Non-Compete",
+     "Cap On Liability",
+     "Insurance",
+     "Audit Rights",
+     "License Grant",
+     "Change Of Control",
+     "Minimum Commitment",
+     "Lock-in period",
+     "Security deposit and refund",
+     "Notice period",
+     "Stamp duty and registration",
+     "Arbitration seat and jurisdiction",
+     "Indian governing law"
+    ]
+   },
+   "uniqueItems": true
+  },
+  "justification": {
+   "type": "string",
+   "minLength": 1
+  },
+  "confidence": {
+   "type": "number",
+   "minimum": 0,
+   "maximum": 1
+  },
+  "ambiguous": {
+   "type": "boolean"
+  },
+  "ambiguity_reason": {
+   "type": "string",
+   "description": "Required (non-empty) when ambiguous is true."
+  }
+ }
+}

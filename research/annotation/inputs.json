@@ -1,0 +1,37 @@
+{
+ "recorded": "24 Dec 2026",
+ "annotators": [
+  "Annotator 1",
+  "Annotator 2"
+ ],
+ "method": "Two independent runs of the same named language model, one fresh tool-free session per contract, same prompt for both (CLAUDE.md rule 1 exception, 24 Dec 2026).",
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "max_retries": 2,
+ "files": {
+  "annotation_guide": {
+   "path": "research/corpus/annotation_guide.md",
+   "sha256": "6c5ee52b1923f81c8032a9ee59aa0465833c132c1d9dceae4fe0664c2571c714"
+  },
+  "label_config": {
+   "path": "research/corpus/label_studio_config.xml",
+   "sha256": "0fd99d6233f2e73775ee8e190cc5e225b37906627ecca429cde974c02f057478"
+  },
+  "prompt_template": {
+   "path": "research/annotation/prompt_template.md",
+   "sha256": "9fdbfc62dce945be06ff66d4d219c5fd61430fb13f196cc1f644ef066a26c0f8"
+  },
+  "system_prompt": {
+   "path": "research/annotation/system_prompt.txt",
+   "sha256": "79b07610bfeb46a8817a207dcddac5fd252ad65ed498c846cb70d1b6ed6f0abc"
+  },
+  "response_schema": {
+   "path": "research/annotation/response_schema.json",
+   "sha256": "b875cc463d71a0340f94436c2813d7d963a6d12420ca2aefef906a9819169652"
+  },
+  "record_schema": {
+   "path": "research/annotation/schema.json",
+   "sha256": "4e0cac8ca223f2f5743cb38a67536ac44b480e766078b1bc4838933e80aa5858"
+  }
+ }
+}
