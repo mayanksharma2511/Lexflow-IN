@@ -17,6 +17,7 @@ ANNOTATIONS = CORPUS / "raw" / "annotations"  # git-ignored, under research/corp
 GUIDE = CORPUS / "annotation_guide.md"
 CONFIG = CORPUS / "label_studio_config.xml"
 PROMPT_TEMPLATE = HERE / "prompt_template.md"
+BATCH_CONTEXT = HERE / "batch_context.md"
 SYSTEM_PROMPT = HERE / "system_prompt.txt"
 RESPONSE_SCHEMA = HERE / "response_schema.json"
 RECORD_SCHEMA = HERE / "schema.json"
@@ -81,7 +82,8 @@ def clauses_for(contract_id: str, text: str, root: Path = ANNOTATIONS) -> dict:
 
 def fixed_inputs() -> dict[str, Path]:
     return {"annotation_guide": GUIDE, "label_config": CONFIG, "prompt_template": PROMPT_TEMPLATE,
-            "system_prompt": SYSTEM_PROMPT, "response_schema": RESPONSE_SCHEMA, "record_schema": RECORD_SCHEMA}
+            "batch_context": BATCH_CONTEXT, "system_prompt": SYSTEM_PROMPT, "response_schema": RESPONSE_SCHEMA,
+            "record_schema": RECORD_SCHEMA}
 
 
 def check_fixed_inputs(inputs: Path = INPUTS) -> dict:

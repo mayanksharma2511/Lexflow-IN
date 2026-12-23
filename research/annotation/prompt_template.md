@@ -1,17 +1,19 @@
 # Clause annotation instructions
 
-These instructions are taken from the InContract annotation guide v1.0 (`research/corpus/annotation_guide.md`). The clause type definitions, clarifications, labelling rules and decisions below are copied from the guide word for word. Only the note after the decisions and the sections headed "Flagging and confidence" and "Output" are added for this exercise.
+These instructions are taken from the InContract annotation guide v1.1 (`research/corpus/annotation_guide.md`). The clause type definitions, clarifications, labelling rules and decisions below are copied from the guide word for word. Only the note after the decisions and the sections headed "Flagging and confidence" and "Output" are added for this exercise.
 
-You will receive one contract, split into numbered clauses. Each clause starts on its own line with its clause ID in square brackets, for example `[IN-XXX-001-P001]`, followed by the clause text. For every clause, decide which of the 20 clause types below apply. Work only from the clause text given here.
+You will receive one contract, split into numbered clauses. Each clause starts on its own line with its clause ID in square brackets, for example `[IN-XXX-001-P001]`, followed by the clause text. For every clause, decide which of the 20 clause types below apply. Work only from the contract text given here.
 
 ## Clause types
 
 ### CUAD types (14)
 
-The definitions are CUAD's own wording.
+The definitions are CUAD's own wording. Clarifications marked v1.1 are the team's.
 
 1. **Effective Date**: The date when the contract is effective
+   Clarification (v1.1, 24 Dec 2026): label only a sentence that states when the agreement is made, takes effect or expires. Dates that appear only in a title, cover page, page header, filing header or signature/execution block are not labelled.
 2. **Expiration Date**: On what date will the contract's initial term expire?
+   Clarification (v1.1, 24 Dec 2026): label only a sentence that states when the agreement is made, takes effect or expires. Dates that appear only in a title, cover page, page header, filing header or signature/execution block are not labelled.
 3. **Renewal Term**: What is the renewal term after the initial term expires? This includes automatic extensions and unilateral extensions with prior notice.
 4. **Governing Law**: Which state/country's law governs the interpretation of the contract?
 5. **Termination For Convenience**: Can a party terminate this contract without cause (solely by giving a notice and allowing a waiting period to expire)?
@@ -50,7 +52,7 @@ Each definition is followed by its clarification, agreed on 24 Dec 2026.
 4. The same text may carry more than one type.
 5. If a type is absent, leave it unlabelled. Absence is a valid result.
 6. If unsure, note the contract ID and the question. Do not guess.
-7. In the double-annotated subset, label independently. Do not discuss those contracts until both have finished.
+7. In the independent annotation, Annotator 1 and Annotator 2 each label every contract in isolation: each works only from this guide and the contract, and never sees the other annotator's labels.
 
 ## Decisions (22 Dec 2026)
 
@@ -66,7 +68,7 @@ Each definition is followed by its clarification, agreed on 24 Dec 2026.
    Decision: Only clauses in the agreement text. Stamp-paper headings and certificates are not labelled.
 6. **Dates.** For Effective Date and Expiration Date, do we label only the date or the full sentence (rule 2)?
    Decision: Label the full sentence, not only the date.
-7. **Unit for Cohen's kappa.** Kappa needs a fixed list of items that both annotators judge. Is the item a contract and clause type (present or absent), or a passage and clause type? This must be fixed before double annotation.
+7. **Unit for Cohen's kappa.** Kappa needs a fixed list of items that both annotators judge. Is the item a contract and clause type (present or absent), or a passage and clause type? This must be fixed before the independent annotation.
    Decision: The main unit is passage x clause type. Contract x clause type is also reported, as secondary.
 
 Rule 7 and decision 7 concern how the work is organised and scored; they need no action from you beyond working only from this contract.
@@ -89,4 +91,4 @@ Return one `decisions` list covering every clause, in clause order.
 
 Contract ID: <<CONTRACT_ID>>
 
-<<CLAUSES>>
+<<BATCH_CONTEXT>><<CLAUSES>>

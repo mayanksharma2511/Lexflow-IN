@@ -1,19 +1,21 @@
-# InContract annotation guide (v1.0)
+# InContract annotation guide (v1.1)
 
-Started 20 Dec 2026. **Status: v1.0, agreed by Mayank Sharma and Pranshu Kaushik on 24 Dec 2026.** The 7 questions
-in section 5 were decided together on 22 Dec 2026, and the 6 India-specific definitions were agreed on 24 Dec 2026.
+Started 20 Dec 2026. **Status: v1.1, 24 Dec 2026.** v1.0 was agreed by Mayank Sharma and Pranshu Kaushik on 24 Dec
+2026; the v1.1 clarifications were decided by Mayank Sharma on 24 Dec 2026. The 7 questions in section 5 were decided
+together on 22 Dec 2026, and the 6 India-specific definitions were agreed on 24 Dec 2026.
 Not yet reviewed by the project guide, Dr. V. S. Saranya.
 There are 20 clause types: 14 from CUAD and 6 specific to India.
 
 ## 1. CUAD types (14)
 
-The definitions are CUAD's own wording. Only repeated spaces were removed. The names are spelled as in
+The definitions are CUAD's own wording. Only repeated spaces were removed. The clarifications marked v1.1 are the
+team's, not CUAD's. The names are spelled as in
 LexFlow's code, which differs from this CUAD file only in capital letters.
 
 | # | Clause type | CUAD's definition |
 |---|---|---|
-| 1 | Effective Date | The date when the contract is effective |
-| 2 | Expiration Date | On what date will the contract's initial term expire? |
+| 1 | Effective Date | The date when the contract is effective<br>**Clarification (v1.1, 24 Dec 2026):** label only a sentence that states when the agreement is made, takes effect or expires. Dates that appear only in a title, cover page, page header, filing header or signature/execution block are not labelled. |
+| 2 | Expiration Date | On what date will the contract's initial term expire?<br>**Clarification (v1.1, 24 Dec 2026):** label only a sentence that states when the agreement is made, takes effect or expires. Dates that appear only in a title, cover page, page header, filing header or signature/execution block are not labelled. |
 | 3 | Renewal Term | What is the renewal term after the initial term expires? This includes automatic extensions and unilateral extensions with prior notice. |
 | 4 | Governing Law | Which state/country's law governs the interpretation of the contract? |
 | 5 | Termination For Convenience | Can a party terminate this contract without cause (solely by giving a notice and allowing a waiting period to expire)? |
@@ -58,7 +60,8 @@ its draft wording; the clarification under it was added on 24 Dec 2026.
 4. The same text may carry more than one type.
 5. If a type is absent, leave it unlabelled. Absence is a valid result.
 6. If unsure, note the contract ID and the question. Do not guess.
-7. In the double-annotated subset, label independently. Do not discuss those contracts until both have finished.
+7. In the independent annotation, Annotator 1 and Annotator 2 each label every contract in isolation: each works only
+   from this guide and the contract, and never sees the other annotator's labels.
 
 ## 4. Examples
 
@@ -86,7 +89,7 @@ Decided by Mayank Sharma and Pranshu Kaushik together on 22 Dec 2026.
 6. **Dates.** For Effective Date and Expiration Date, do we label only the date or the full sentence (rule 2)?
    **Decision (22 Dec 2026):** Label the full sentence, not only the date.
 7. **Unit for Cohen's kappa.** Kappa needs a fixed list of items that both annotators judge. Is the item a contract and
-   clause type (present or absent), or a passage and clause type? This must be fixed before double annotation.
+   clause type (present or absent), or a passage and clause type? This must be fixed before the independent annotation.
    **Decision (22 Dec 2026):** The main unit is passage x clause type. Contract x clause type is also
    reported, as secondary.
 
@@ -98,3 +101,4 @@ Decided by Mayank Sharma and Pranshu Kaushik together on 22 Dec 2026.
 | Draft v0.2 | 20 Dec 2026 | Marked three India-specific types as possibly rare in a public-only corpus. No definitions changed |
 | Draft v0.3 | 22 Dec 2026 | Recorded the team's decisions on the 7 questions in section 5 (Mayank Sharma and Pranshu Kaushik, 22 Dec 2026). The 6 India-specific definitions are unchanged and still DRAFT |
 | v1.0 | 24 Dec 2026 | Agreed the 6 India-specific definitions with clarifications; removed the 'may be rare' notes (Mayank Sharma and Pranshu Kaushik) |
+| v1.1 | 24 Dec 2026 | Clarified Effective Date and Expiration Date: dates only in a title, cover page, page header, filing header or signature/execution block are not labelled. Filing-header clauses (EDGAR exhibit lines) stay in the clause lists and get a decision like any other clause; passages are unchanged. Rule 7 and question 7 reworded for the independent annotation (Mayank Sharma) |
