@@ -64,7 +64,7 @@ IN-EMP-001, IN-DEB-001, IN-LOAN-007
 | IN-SERV-001 | Pranshu (tool-assisted) | 23 Dec 2026 | Mayank, 23 Dec 2026 |
 | IN-LEASE-012 | Pranshu (tool-assisted) | 23 Dec 2026 | Mayank, 23 Dec 2026 |
 | IN-SERV-005 | Pranshu (tool-assisted) | 23 Dec 2026 | Mayank, 23 Dec 2026 |
-| IN-LEASE-015 | Pranshu (tool-assisted) | 23 Dec 2026 | Mayank, 23 Dec 2026 Re-run 23 Dec 2026 (ad8ae55) after Mayank's pass: only more text hidden ('Rupees one crore' x2 -> [AMOUNT]) and 'at' restored; Mayank re-checked L33, L54, L615 on 23 Dec. |
+| IN-LEASE-015 | Pranshu (tool-assisted) | 23 Dec 2026 | Mayank, 23 Dec 2026. Re-run 23 Dec 2026 (ad8ae55) after Mayank's pass: only more text hidden ('Rupees one crore' x2 -> [AMOUNT]) and 'at' restored; Mayank re-checked L33, L54, L615 on 23 Dec. |
 | IN-SUP-001 | Pranshu (tool-assisted) | 23 Dec 2026 | Mayank, 23 Dec 2026 |
 | IN-GOV-002 | Pranshu (tool-assisted) | 23 Dec 2026 | Mayank, 23 Dec 2026 |
 | IN-LEASE-014 | Pranshu (tool-assisted) | 23 Dec 2026 | Mayank, 23 Dec 2026 |
