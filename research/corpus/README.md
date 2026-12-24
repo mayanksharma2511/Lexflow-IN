@@ -56,6 +56,29 @@ labelling plan of 22 Dec 2026.
   Mayank and Pranshu, a separate step. The original datasets are never changed.
 - Contracts cleared later are annotated the same way.
 
+### Adjudication (25 Dec 2026)
+
+- The disagreements between Annotator 1 and Annotator 2 on the 23 contracts of 24 Dec 2026 were adjudicated by
+  Mayank and Pranshu on 25 Dec 2026, using `annotation_guide.md` v1.1. A disagreement is a clause x clause type that
+  only one annotator gave: 46 of them, in 45 clauses (recorded run
+  `research/results/annotation-disagreements/2026-12-24T140006`). Each got one decision, yes or no, in
+  `raw/annotations/adjudication/decisions.csv` (SHA-256
+  `3efa9be5de894f8a250d257e5c564cb764ccf0c9d0b94633ebcb6a1aff5a2b50`): 21 yes and 25 no.
+- The 277 clauses that were only marked ambiguous, with no type difference between the annotators, were **not
+  adjudicated**. In the adjudicated dataset they keep the answer both annotators gave, and they remain flagged as
+  ambiguous.
+- `research/annotation/adjudicate.py build` writes the adjudicated dataset, `annotations/adjudicated/<contract_id>.json`,
+  in the same text-free format as `annotator_<n>`. Where the two annotators agree on a clause x type, that answer is
+  kept; for the 46 disagreements, the decision is used. It reads only the frozen datasets and the decisions (and the
+  anonymised text for its hash, the clause offsets and the leak scan), changes neither, and stops if any disagreement
+  has no decision. Each record covers a whole clause, because the decisions are per clause; `confidence` is null, and
+  `ambiguous` is true where either annotator marked the clause ambiguous.
+- `adjudicate.py score` scores each annotator against the adjudicated labels at clause x clause type: pooled and per
+  type, precision, recall, F1 and Cohen's kappa (recorded runs under `research/results/annotation-adjudicated/`).
+  Because the agreed answers are kept, an annotator can differ from the adjudicated labels only where the annotators
+  differed; errors that both annotators made are not measured by these scores.
+- The two independent annotation datasets and their frozen copies are unchanged.
+
 ## Anonymisation check log
 
 | contract | checked by | date | Mayank's pass |
