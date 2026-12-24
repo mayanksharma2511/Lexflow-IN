@@ -21,8 +21,9 @@ Rules:
 - The independent annotation datasets are committed without text: `annotations/annotator_1/` and `annotator_2/`
   hold clause IDs, offsets, labels, confidence and the ambiguity flag (see Independent annotation below). The full
   records, with the quoted text, stay in `raw/`.
-- Label Studio exports (adjudication) contain the contract text. Keep them in `raw/` and commit only the label files
-  made by `research/scripts/strip_ls_export.py`, which have positions and labels but no text.
+- Label Studio exports contain the contract text (Label Studio is kept for possible later review; see Label Studio
+  below). Keep them in `raw/` and commit only the label files made by `research/scripts/strip_ls_export.py`, which
+  have positions and labels but no text.
 
 Labelling rules: `annotation_guide.md`.
 

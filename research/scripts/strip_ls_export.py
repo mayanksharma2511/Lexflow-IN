@@ -1,7 +1,8 @@
 """Turn a Label Studio JSON export into label files that contain no contract text, so they can be committed.
 
-Label Studio is used for adjudication by Mayank and Pranshu. In this script "annotator" means the Label Studio account
-that saved an annotation, not Annotator 1 or Annotator 2 of the independent annotation (research/annotation/).
+Label Studio is kept for possible later review; the 25 Dec 2026 adjudication was recorded in decisions.csv. In this
+script "annotator" means the Label Studio account that saved an annotation, not Annotator 1 or Annotator 2 of the
+independent annotation (research/annotation/).
 
 Run from backend/:
 

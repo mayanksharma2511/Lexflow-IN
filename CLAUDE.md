@@ -32,7 +32,7 @@ Guide: Dr. V. S. Saranya. Course 21CSP401L. Assessed on **RRL** (Research Readin
 Deliverables: epics + researcher user stories in MS Planner; Sprint 1 plan; daily scrum reports (OneNote); architecture doc (HLD + LLD with legends); functional doc (module inputs/processing/outputs); demo of 1–2 implemented epics with preliminary results; functional test cases + result analysis; sprint retrospective; RRL declaration with evidence; initial research article (IEEE format); carbon tool installed with one logged run (planned: CodeCarbon); Project Handbook; signed Project Validation Form.
 
 Sprint 1 scope:
-- **E1 InContract v0.1** (owner: Pranshu): collect 40–60 real Indian lending, corporate and government agreements from public sources (20–25 Dec), annotation guide, independent annotation of every cleared contract by Annotator 1 and Annotator 2, compute Cohen's kappa, list disagreements for adjudication by Mayank and Pranshu (Label Studio).
+- **E1 InContract v0.1** (owner: Pranshu): collect 40–60 real Indian lending, corporate and government agreements from public sources (20–25 Dec), annotation guide, independent annotation of every cleared contract by Annotator 1 and Annotator 2, compute Cohen's kappa, list disagreements for adjudication by Mayank and Pranshu (recorded in decisions.csv, 25 Dec 2026; Label Studio kept for possible later review).
 - **E2 Transfer study** (owner: Mayank): train the CUAD classifier, evaluate on the labelled Indian contracts, recall per clause type with bootstrap intervals; CUAD types with no Indian equivalent and India-specific types with no CUAD equivalent are reported separately, not forced.
 
 ## Repo facts (verified 20 Dec 2026)
