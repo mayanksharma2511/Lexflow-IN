@@ -13,7 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "annotation"))
 import annotation_common as ac  # noqa: E402
 import run_annotator as ra  # noqa: E402
 from passage_boundaries import clause_list  # noqa: E402
-from validate import check_contract, summarise  # noqa: E402
+from validate import check_contract, exit_code, summarise  # noqa: E402
 
 CID = "IN-TST-001"
 TEXT = ("TEST FIXTURE. This Wexil Agreement shall be governed by the laws of India.\n\n"
@@ -133,6 +133,28 @@ def test_summary_counts(tmp_path):
     s = summarise(1, root=tmp_path, raw_dir=raw)
     assert (s["clauses"], s["labelled_clauses"], s["ambiguous"], s["violations"]) == (3, 2, 0, 0)
     assert s["labels_per_type"]["Notice period"] == 1 and s["labels_per_type"]["Insurance"] == 0
+
+
+def test_exit_status_is_1_only_for_hard_violations(tmp_path):
+    raw = tmp_path / "raw"
+    raw.mkdir()
+    (raw / f"{CID}.txt").write_text(TEXT, encoding="utf-8")
+    folder = ac.annotator_dir(1, tmp_path)
+    folder.mkdir()
+    path = folder / f"{CID}.jsonl"
+
+    def status(records: list[dict]) -> tuple[int, int, int]:
+        path.write_text("".join(json.dumps(r) + "\n" for r in records), encoding="utf-8")
+        s = summarise(1, root=tmp_path, raw_dir=raw)
+        return s["violations"], s["hard_violations"], exit_code(s)
+
+    assert status(good_records()) == (0, 0, 0)
+    notes_only = good_records()
+    notes_only[1]["labels"] = ["Notice period"]  # a multi-label rule note: reported, not a failure
+    assert status(notes_only) == (1, 0, 0)
+    hard = good_records()
+    hard[0]["confidence"] = 2.0
+    assert status(hard)[1:] == (1, 1)
 
 
 # Isolation

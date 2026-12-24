@@ -14,6 +14,10 @@ cover the same contracts, with the same text and the same clause IDs. The units 
   its records carries that label;
 - contract (secondary): does any clause of the contract have the type?
 
+For these datasets the pooled kappa of each unit also gets a 95% bootstrap interval: the contracts are resampled with
+replacement (2,000 resamples, seed 2027), the pooled kappa is recomputed on each resample, and the 2.5th and 97.5th
+percentiles are reported. Resamples where kappa is undefined are counted and left out.
+
 The older inputs, from Label Studio, are still read: on the stripped label files,
 
     ... -- python ../research/scripts/kappa.py stripped SPANS_DIR [SECOND_SPANS_DIR] [--passages-dir DIR]
@@ -56,6 +60,8 @@ from evaluation.cuad_eval import _overlaps
 UNITS = ("contract", "passage")
 ANNOTATION_UNITS = ("clause", "contract")  # main unit first
 NAMES = ("Annotator 1", "Annotator 2")
+BOOTSTRAP_RESAMPLES = 2000
+BOOTSTRAP_SEED = 2027
 
 
 # ----- Input: both paths give, per annotator, contract ID -> {text_sha256, passages, gold} -----
@@ -189,6 +195,28 @@ def agreement(one: dict, two: dict, unit: str) -> dict:
             "by_type": by_type}
 
 
+def bootstrap_pooled(one: dict, two: dict, unit: str, resamples: int = BOOTSTRAP_RESAMPLES,
+                     seed: int = BOOTSTRAP_SEED) -> dict:
+    """95% percentile bootstrap interval for the pooled kappa, resampling contracts with replacement."""
+    types = incontract_types()
+    ids = sorted(one)
+    pairs = [(decisions(one[i], types, unit).ravel(), decisions(two[i], types, unit).ravel()) for i in ids]
+    rng = np.random.default_rng(seed)
+    values: list[float] = []
+    undefined = 0
+    for _ in range(resamples):
+        pick = rng.integers(0, len(ids), len(ids))
+        k = cohen_kappa(np.concatenate([pairs[j][0] for j in pick]), np.concatenate([pairs[j][1] for j in pick]))
+        if k is None:
+            undefined += 1
+        else:
+            values.append(k)
+    low, high = (float(x) for x in np.percentile(values, [2.5, 97.5])) if values else (None, None)
+    return {"method": "percentile bootstrap, contracts resampled with replacement", "level": 0.95,
+            "resamples": resamples, "seed": seed, "contracts": len(ids), "low": low, "high": high,
+            "undefined_resamples": undefined}
+
+
 def report(units: dict[str, dict], left_out: list[str], main_unit: str | None = None) -> str:
     def line(name: str, r: dict) -> str:
         k = "undefined" if r["kappa"] is None else f"{r['kappa']:.2f}"
@@ -215,6 +243,12 @@ def report(units: dict[str, dict], left_out: list[str], main_unit: str | None = 
                   *(line(t, r) for t, r in result["by_type"].items()), "",
                   f"Mean kappa over the {result['types_with_defined_kappa']} types where it is defined: "
                   + ("undefined" if mean is None else f"{mean:.2f}")]
+        ci = result.get("overall_pooled_ci")
+        if ci:
+            interval = "undefined" if ci["low"] is None else f"{ci['low']:.2f} to {ci['high']:.2f}"
+            lines += ["", f"Pooled kappa, 95% bootstrap interval: {interval} ({ci['resamples']} resamples of the "
+                      f"{ci['contracts']} contracts with replacement, seed {ci['seed']}; "
+                      f"{ci['undefined_resamples']} resamples with undefined kappa left out)."]
     return "\n".join(lines) + "\n"
 
 
@@ -259,6 +293,9 @@ def main() -> None:
             files = [args.first, args.second]
         require_in_corpus([{"title": i} for i in one])
         units = {unit: agreement(one, two, unit) for unit in unit_names}
+        if args.source == "annotations":
+            for unit in unit_names:
+                units[unit]["overall_pooled_ci"] = bootstrap_pooled(one, two, unit)
     except ValueError as error:
         sys.exit(f"Error: {error}")
     record = {"source": args.source, "annotators": list(NAMES), "main_unit": main_unit, "input_sha256": {_name(f): sha256(f) for f in files}, "contract_ids": sorted(one),

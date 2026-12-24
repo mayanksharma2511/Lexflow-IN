@@ -4,7 +4,8 @@ Run from backend/ through record_run.py, on the two committed independent annota
 
     ... -- python ../research/annotation/disagreements.py ANNOTATOR_1_DIR ANNOTATOR_2_DIR [--frozen DIR]
 
-Writes RUN_DIR/disagreements.md (committed): per contract and clause, the clause types only one annotator gave, the
+Writes RUN_DIR/disagreements.md (committed): first the clauses where the annotators differ on a type, then those
+only marked ambiguous; in each part, per contract and clause, the clause types only one annotator gave, the
 types both gave, each annotator's spans (offsets and labels) and who marked the clause ambiguous. It holds only IDs,
 offsets and labels, and is scanned for contract text before it is written. With --frozen, also writes a private copy
 with the clause text, justifications and ambiguity reasons to research/corpus/raw/annotations/disagreements_private.md
@@ -56,6 +57,11 @@ def rows(one: dict, two: dict) -> list[dict]:
     return found
 
 
+def ordered(found: list[dict]) -> list[dict]:
+    """The clauses where the annotators differ on a type first, then those that are only ambiguous."""
+    return [r for r in found if r["only_1"] or r["only_2"]] + [r for r in found if not (r["only_1"] or r["only_2"])]
+
+
 def spans(items: list) -> str:
     return "; ".join(f"{s}-{e}: {', '.join(labels)}" for s, e, labels in items) or "none"
 
@@ -72,14 +78,20 @@ def report(found: list[dict], contracts: int) -> str:
              f"- Clauses marked ambiguous by either annotator: {sum(1 for r in found if r['ambiguous'])} "
              f"(Annotator 1: {sum(1 for r in found if NAMES[0] in r['ambiguous'])}, "
              f"Annotator 2: {sum(1 for r in found if NAMES[1] in r['ambiguous'])})"]
-    for cid in sorted({r["contract_id"] for r in found}):
-        lines += ["", f"## {cid}", "",
-                  "| Clause | Only Annotator 1 | Only Annotator 2 | Both | Ambiguous | Annotator 1 spans | Annotator 2 spans |",
-                  "|---|---|---|---|---|---|---|"]
-        for r in (x for x in found if x["contract_id"] == cid):
-            lines.append(f"| {r['clause_id']} | {', '.join(r['only_1']) or '-'} | {', '.join(r['only_2']) or '-'} "
-                         f"| {', '.join(r['both']) or '-'} | {', '.join(r['ambiguous']) or '-'} "
-                         f"| {spans(r['spans_1'])} | {spans(r['spans_2'])} |")
+    ambiguous_only = [r for r in found if not (r["only_1"] or r["only_2"])]
+    for title, part in ((f"Part 1: clauses where the annotators differ on a type ({len(differing)})", differing),
+                        (f"Part 2: clauses marked ambiguous, with no type difference ({len(ambiguous_only)})",
+                         ambiguous_only)):
+        lines += ["", f"## {title}"]
+        for cid in sorted({r["contract_id"] for r in part}):
+            lines += ["", f"### {cid}", "",
+                      "| Clause | Only Annotator 1 | Only Annotator 2 | Both | Ambiguous | Annotator 1 spans "
+                      "| Annotator 2 spans |",
+                      "|---|---|---|---|---|---|---|"]
+            for r in (x for x in part if x["contract_id"] == cid):
+                lines.append(f"| {r['clause_id']} | {', '.join(r['only_1']) or '-'} | {', '.join(r['only_2']) or '-'} "
+                             f"| {', '.join(r['both']) or '-'} | {', '.join(r['ambiguous']) or '-'} "
+                             f"| {spans(r['spans_1'])} | {spans(r['spans_2'])} |")
     return "\n".join(lines) + "\n"
 
 
@@ -115,7 +127,7 @@ def main() -> None:
     out = run_dir()
     one, two = load(args.first), load(args.second)
     try:
-        found = rows(one, two)
+        found = ordered(rows(one, two))
         text = report(found, len(one))
         check_no_text([{"contract_id": "disagreements", "text": text}], {cid: read_contract(cid) for cid in one})
     except ValueError as error:

@@ -15,6 +15,9 @@ never the same span twice); ambiguous records give a reason; and the multi-label
 - Governing Law on a span that names India or Indian needs Indian governing law (a text check, so it can be wrong);
 - Notice period needs Termination For Convenience on the same span;
 - Termination For Convenience on a span that mentions notice needs Notice period.
+
+The multi-label rules are reported only, as the guide says. Exit status: 1 if there is any other (hard) violation,
+otherwise 0, also when multi-label rule notes are reported.
 """
 
 import argparse
@@ -38,6 +41,9 @@ from annotation_common import (
 TYPES: dict[str, type | tuple[type, ...]] = {"contract_id": str, "clause_id": str, "start": int, "end": int, "text": str, "labels": list,
          "justification": str, "confidence": (int, float), "ambiguous": bool, "ambiguity_reason": str}
 
+
+
+RULE_NOTE = "multi-label rule"  # reported only, never a failure
 
 def violation(contract_id: str, clause_id: str, kind: str, detail: str = "") -> dict:
     return {"contract_id": contract_id, "clause_id": clause_id, "kind": kind, "detail": detail}
@@ -98,7 +104,7 @@ def check_contract(contract_id: str, records: list[dict], text: str, clauses: di
         if not r["labels"] and (start, end) != (cs, ce):
             out.append(violation(contract_id, cid, "empty decision does not cover the whole clause"))
         for rule in multi_label(r):
-            out.append(violation(contract_id, cid, "multi-label rule", rule))
+            out.append(violation(contract_id, cid, RULE_NOTE, rule))
     for cid in bounds:
         group = by_clause.get(cid, [])
         if not group:
@@ -136,7 +142,13 @@ def summarise(annotator: int, contract_ids: list[str] | None = None, root: Path 
     return {"annotator": f"Annotator {annotator}", "contracts": ids, **totals,
             "labels_per_type": {n: per_type.get(n, 0) for n in names},
             "violations": len(violations), "violations_by_kind": dict(Counter(v["kind"] for v in violations)),
+            "hard_violations": sum(1 for v in violations if v["kind"] != RULE_NOTE),
             "violation_list": violations}
+
+
+def exit_code(summary: dict) -> int:
+    """1 only for hard violations; multi-label rule notes are reported, not failures."""
+    return 1 if summary["hard_violations"] else 0
 
 
 def main() -> None:
@@ -148,7 +160,7 @@ def main() -> None:
     out = guard(annotator_dir(args.annotator) / "summary.json", args.annotator)
     out.write_text(json.dumps(summary, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(json.dumps(summary, indent=1, ensure_ascii=False))
-    sys.exit(1 if summary["violations"] else 0)
+    sys.exit(exit_code(summary))
 
 
 if __name__ == "__main__":

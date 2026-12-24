@@ -5,7 +5,7 @@ Guide: Dr. V. S. Saranya. Course 21CSP401L. Assessed on **RRL** (Research Readin
 
 ## Non-negotiable rules for any work in this repo
 1. **No fabricated data.** Every contract in the corpus is a real document with its source recorded in `research/corpus/sources.csv`. Never generate, synthesise or "fill in" contracts or labels.
-   **Exception (24 Dec 2026):** for the independent annotation exercises, labels are produced by two independent runs of a named language model (Annotator 1 and Annotator 2), under a fixed prompt derived from annotation_guide.md v1.0. These are the corpus annotations; disagreements are adjudicated by Mayank and Pranshu in a separate step, and the original datasets are preserved unchanged.
+   **Exception (24 Dec 2026):** for the independent annotation exercises, labels are produced by two independent runs of a named language model (Annotator 1 and Annotator 2), under a fixed prompt derived from annotation_guide.md v1.1 (v1.0 for the pilot). These are the corpus annotations; disagreements are adjudicated by Mayank and Pranshu in a separate step, and the original datasets are preserved unchanged.
 2. **No made-up or hardcoded numbers.** Every metric in docs, slides or the paper is produced by a script in this repo and saved under `research/results/` with the command, date, git commit and environment that produced it. If an experiment has not run, write "pending", never an estimate.
 3. **No assumptions stated as facts.** Mark anything unverified as unverified. Cite real sources only.
 4. **No backdated records.** Sprint 1 runs 20 Dec 2026 – 5 Jan 2027 (re-baselined after Review 1 moved to 9 Jan 2027); all Review 1 work must be finished by 5 Jan, 6–8 Jan is buffer only. Daily stand-ups are recorded on the day they happen.

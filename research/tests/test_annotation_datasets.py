@@ -122,3 +122,53 @@ def test_disagreements_list_types_and_ambiguity_without_text(frozen_inputs, tmp_
     text = disagreements.report(found, 1)
     assert "Clause-type disagreements (a type given by only one annotator): 2" in text
     disagreements.check_no_text([{"contract_id": "x", "text": text}], {CID: TEXT})  # no contract text
+
+
+def synthetic(changed: int, contracts: int = 6, clauses: int = 10) -> tuple[dict, dict]:
+    """Both annotators give Governing Law to clause 0 of each contract, except that Annotator 2 moves it to clause 1
+    in the first `changed` contracts."""
+    one: dict[str, dict] = {}
+    two: dict[str, dict] = {}
+    for c in range(contracts):
+        ids = [f"IN-X-{c}-P{k:03d}" for k in range(clauses)]
+        one[str(c)] = {"text_sha256": str(c), "clause_labels": {i: {"Governing Law"} if k == 0 else set()
+                                                               for k, i in enumerate(ids)}}
+        two[str(c)] = {"text_sha256": str(c), "clause_labels": {i: {"Governing Law"} if k == (1 if c < changed else 0)
+                                                               else set() for k, i in enumerate(ids)}}
+    return one, two
+
+
+def test_bootstrap_interval_is_reproducible_and_contains_the_pooled_kappa():
+    one, two = synthetic(changed=2)
+    point = kappa.agreement(one, two, "clause")["overall_pooled"]["kappa"]
+    ci = kappa.bootstrap_pooled(one, two, "clause", resamples=500, seed=2027)
+    assert ci == kappa.bootstrap_pooled(one, two, "clause", resamples=500, seed=2027)
+    assert ci["low"] <= point <= ci["high"] and ci["low"] < ci["high"]
+    assert (ci["resamples"], ci["seed"], ci["contracts"], ci["level"]) == (500, 2027, 6, 0.95)
+    assert (kappa.BOOTSTRAP_RESAMPLES, kappa.BOOTSTRAP_SEED) == (2000, 2027)
+
+
+def test_bootstrap_interval_collapses_when_the_annotators_agree_everywhere():
+    one, two = synthetic(changed=0)
+    ci = kappa.bootstrap_pooled(one, two, "clause", resamples=100)
+    assert ci["low"] == pytest.approx(1.0) and ci["high"] == pytest.approx(1.0) and ci["undefined_resamples"] == 0
+
+
+def test_report_shows_the_bootstrap_interval():
+    one, two = synthetic(changed=2)
+    units = {u: kappa.agreement(one, two, u) for u in kappa.ANNOTATION_UNITS}
+    for u in units:
+        units[u]["overall_pooled_ci"] = kappa.bootstrap_pooled(one, two, u, resamples=200)
+    assert kappa.report(units, [], "clause").count("Pooled kappa, 95% bootstrap interval:") == 2
+
+
+def test_disagreements_put_differing_clauses_before_ambiguous_only_ones():
+    rows = [{"contract_id": "A", "clause_id": "A-P001", "only_1": [], "only_2": [], "both": [], "ambiguous": ["Annotator 1"],
+             "spans_1": [], "spans_2": []},
+            {"contract_id": "B", "clause_id": "B-P001", "only_1": ["Insurance"], "only_2": [], "both": [], "ambiguous": [],
+             "spans_1": [(0, 5, ["Insurance"])], "spans_2": []}]
+    found = disagreements.ordered(rows)
+    assert [r["clause_id"] for r in found] == ["B-P001", "A-P001"]
+    text = disagreements.report(found, 2)
+    part1, part2 = text.index("## Part 1"), text.index("## Part 2")
+    assert part1 < text.index("B-P001") < part2 < text.index("A-P001")
