@@ -1,0 +1,454 @@
+{
+  "source": "annotations",
+  "annotators": [
+    "Annotator 1",
+    "Annotator 2"
+  ],
+  "main_unit": "clause",
+  "input_sha256": {
+    "research/corpus/annotations/annotator_1/IN-DEB-001.json": "2eeb555d57ccdb4a08cef0b723e484bd0aaed37695c6905eb1fcbbf88ce434df",
+    "research/corpus/annotations/annotator_2/IN-DEB-001.json": "2074270185804fbc0766002f9adf3c3a5461ad67d365f4de9af9b31544f13bd8",
+    "research/corpus/annotations/annotator_1/IN-EMP-001.json": "8239229c766d4c26265775dbe3a7afdeba124950883c0c4bbc899c2bd5f57285",
+    "research/corpus/annotations/annotator_2/IN-EMP-001.json": "1aec589d1532dbbca5cbddee6e701aa9a572b32f2c1bad30313c0007cf6aa078",
+    "research/corpus/annotations/annotator_1/IN-GOV-001.json": "269993d851bb4e2e9d9759db2e44660bcdfaf272fb1c59adee8c5fca9ec791cc",
+    "research/corpus/annotations/annotator_2/IN-GOV-001.json": "da362f737c045c90eddbe6d312649ddd7312a76ba8558ecf0b816f8ee93d2cd5",
+    "research/corpus/annotations/annotator_1/IN-GOV-002.json": "b58dfe8d823931d738fa96a59595cdb5512e6b5e2ffc616e8951cad953dc0979",
+    "research/corpus/annotations/annotator_2/IN-GOV-002.json": "6b26abd7268b12fd238fb641a7d3001a9c49b125697e40cc03383dfc91168059",
+    "research/corpus/annotations/annotator_1/IN-GOV-003.json": "925f0aa9474f5d8ca28d3a65dfe4a6f9f5847a6b13ca9055ba6b7268e7e54894",
+    "research/corpus/annotations/annotator_2/IN-GOV-003.json": "8e4f0adb625e5a87db6004c18c3e343a2071aae463981b0e5da194b726e9b374",
+    "research/corpus/annotations/annotator_1/IN-LEASE-001.json": "e53e4d844632040e8eae8c5dd9ea534fd41c5bfd3aca9b37d87c1567830064c4",
+    "research/corpus/annotations/annotator_2/IN-LEASE-001.json": "4c404d8e70f76c2fdaa35f738c9050b37fb740350638a1d8d71291ef1bd9c9ed",
+    "research/corpus/annotations/annotator_1/IN-LEASE-002.json": "bc4aab54d13b2696bbab626ea320b406142acbbfa8cb70bf519763c2deba08e1",
+    "research/corpus/annotations/annotator_2/IN-LEASE-002.json": "c3ab6457c28bfe6272796b2ec6570aa6805ad1d58c07f8824fa4b1a67882f51d",
+    "research/corpus/annotations/annotator_1/IN-LEASE-009.json": "cecfd54f2efeb3fe0b74cb32ddf11bce8748f137f54aa539a9d7b09d0ecfc6b7",
+    "research/corpus/annotations/annotator_2/IN-LEASE-009.json": "a33f2223055d1d36422ab7f5e675559630e71c54abb6c84ff8a0b795673a739b",
+    "research/corpus/annotations/annotator_1/IN-LEASE-011.json": "b922ea17e31789323f48c775f2955c5b382bafbeefc3d4e493cb21786b7f7f67",
+    "research/corpus/annotations/annotator_2/IN-LEASE-011.json": "27d0a9256a9b6278a560dd8f128282c95b1035933197704fa34b4ed8fc1bb522",
+    "research/corpus/annotations/annotator_1/IN-LEASE-012.json": "d1c0a23ec5c0ab895cb55d728edcd438c05ec17d17c829ba0ce15c0bc4e462da",
+    "research/corpus/annotations/annotator_2/IN-LEASE-012.json": "fadd692f5eb33c4c16968d63bf30ff739418a2e191d33419134ca9059897c941",
+    "research/corpus/annotations/annotator_1/IN-LEASE-013.json": "f5f5c6cb1dfc4d16ec39428d1f17b0f7fc8d1578cf948e92d0aec8454966b7f9",
+    "research/corpus/annotations/annotator_2/IN-LEASE-013.json": "40b067c95774629fb8f801f9c8da95dfc1eb48678c2ca4c312acbed3a5da4ce2",
+    "research/corpus/annotations/annotator_1/IN-LEASE-014.json": "e72a972e61404aeac6968e1bd2fa8c84279fb54449ecfa7bfb311d1a599bc333",
+    "research/corpus/annotations/annotator_2/IN-LEASE-014.json": "f7d1b17da4aa67e191d465003956e2aab728abeb5916cae6c6eac71319ea2528",
+    "research/corpus/annotations/annotator_1/IN-LEASE-015.json": "b1ea787068239d0aed9c1b5f260a43c00a1a3c1dbc4892b07db870d395e8d20c",
+    "research/corpus/annotations/annotator_2/IN-LEASE-015.json": "b2915b31cd0ec9dd3d7f4ca9cfaec76e37a14f2fe8249eb2e8fa5890996655ea",
+    "research/corpus/annotations/annotator_1/IN-LEASE-016.json": "43ca313a574a7969e9f62d59e5b96d409b71cb31f3c3d6e4f752241d0f182028",
+    "research/corpus/annotations/annotator_2/IN-LEASE-016.json": "719294617e2cec7022cad3accfe5422d4044646ab15fc307dba34ed1b65607ff",
+    "research/corpus/annotations/annotator_1/IN-LIC-001.json": "71fd905414dac339930cba0e83bf1c1cdab8ce01f13097ea892938ac5213ad82",
+    "research/corpus/annotations/annotator_2/IN-LIC-001.json": "c196672bca6967b3c49c46314adce10eb6728089510ec7bb7cfe1cf225115c1f",
+    "research/corpus/annotations/annotator_1/IN-LOAN-007.json": "c6330d3c6d28bc26d1b641a0e257f82fc44cd9c8fbc34f04fd76c4898f1d8826",
+    "research/corpus/annotations/annotator_2/IN-LOAN-007.json": "9e5186dd9bf13a90e9b29f4aaee2981a39b1580a9aae29d74e43e7fb8f936754",
+    "research/corpus/annotations/annotator_1/IN-SERV-001.json": "ce6bedb19d5167dcb687e4ae0cfe92d17c28f95aa2fe6402b5888394f2af23bf",
+    "research/corpus/annotations/annotator_2/IN-SERV-001.json": "d57590b4a29fa24de52146aa634ca07375f032ca4db7d809a428b388ca4e1c45",
+    "research/corpus/annotations/annotator_1/IN-SERV-002.json": "54d13118641c7b6e4f31f27439243bf74629eef9bf1aa666d3ced776d8367859",
+    "research/corpus/annotations/annotator_2/IN-SERV-002.json": "9a45ca4ccbc49ff6a41db95acd831907f23208795525caa2f27729ee3d6ad206",
+    "research/corpus/annotations/annotator_1/IN-SERV-004.json": "bb9a6ec4f5701abef30c13020a59cad496813d486e76ffa28e48286509d0d26d",
+    "research/corpus/annotations/annotator_2/IN-SERV-004.json": "01107e7e3b6c76231d66599893156c0c9d78b068754ee6ff4c83f5e0e8806410",
+    "research/corpus/annotations/annotator_1/IN-SERV-005.json": "1210d53af1c0859322dcd867954060167307371b80e99ce89e4d608d0cde171a",
+    "research/corpus/annotations/annotator_2/IN-SERV-005.json": "62ed60db533fd8cc1838b40474ec5a92ce2edf64f4f160ba1c803d815b4e4313",
+    "research/corpus/annotations/annotator_1/IN-SHA-001.json": "cb5c333b55a92591d544fea0524e0a052c7742112c79a348febf7f207520105d",
+    "research/corpus/annotations/annotator_2/IN-SHA-001.json": "c1739c8722f16e71f88e97ad051ade6f57a054e1a16add94e902868f17067917",
+    "research/corpus/annotations/annotator_1/IN-SUP-001.json": "1e92839a2b0eb6d35616dbf353de96caf85bbdc58cf85dce3dfde60fe309c58e",
+    "research/corpus/annotations/annotator_2/IN-SUP-001.json": "910ae26179d204769789a328a10626c811b190d95653ceea6bf58786aaab0f0c",
+    "research/corpus/annotations/annotator_1/IN-SUP-002.json": "358c62a980fe0380d29ad83133aefc5c425578264708c912a3041841155723f6",
+    "research/corpus/annotations/annotator_2/IN-SUP-002.json": "26b3383cbac160b66015cff791bdc58c27a38177a7c9c644d13d4dcc8b77529e"
+  },
+  "contract_ids": [
+    "IN-DEB-001",
+    "IN-EMP-001",
+    "IN-GOV-001",
+    "IN-GOV-002",
+    "IN-GOV-003",
+    "IN-LEASE-001",
+    "IN-LEASE-002",
+    "IN-LEASE-009",
+    "IN-LEASE-011",
+    "IN-LEASE-012",
+    "IN-LEASE-013",
+    "IN-LEASE-014",
+    "IN-LEASE-015",
+    "IN-LEASE-016",
+    "IN-LIC-001",
+    "IN-LOAN-007",
+    "IN-SERV-001",
+    "IN-SERV-002",
+    "IN-SERV-004",
+    "IN-SERV-005",
+    "IN-SHA-001",
+    "IN-SUP-001",
+    "IN-SUP-002"
+  ],
+  "left_out": [],
+  "units": {
+    "clause": {
+      "contracts": 23,
+      "overall_pooled": {
+        "items": 89400,
+        "first_yes": 703,
+        "second_yes": 687,
+        "both_yes": 672,
+        "agreement": 0.9994854586129754,
+        "kappa": 0.9666472230455554
+      },
+      "mean_over_types": 0.9549155255757158,
+      "types_with_defined_kappa": 20,
+      "by_type": {
+        "Effective Date": {
+          "items": 4470,
+          "first_yes": 38,
+          "second_yes": 36,
+          "both_yes": 36,
+          "agreement": 0.9995525727069351,
+          "kappa": 0.9727475582543786
+        },
+        "Expiration Date": {
+          "items": 4470,
+          "first_yes": 28,
+          "second_yes": 23,
+          "both_yes": 23,
+          "agreement": 0.9988814317673378,
+          "kappa": 0.9014037285713004
+        },
+        "Renewal Term": {
+          "items": 4470,
+          "first_yes": 22,
+          "second_yes": 21,
+          "both_yes": 19,
+          "agreement": 0.9988814317673378,
+          "kappa": 0.8831592484551904
+        },
+        "Governing Law": {
+          "items": 4470,
+          "first_yes": 27,
+          "second_yes": 27,
+          "both_yes": 27,
+          "agreement": 1.0,
+          "kappa": 1.0
+        },
+        "Termination For Convenience": {
+          "items": 4470,
+          "first_yes": 18,
+          "second_yes": 19,
+          "both_yes": 18,
+          "agreement": 0.9997762863534676,
+          "kappa": 0.9728607336709094
+        },
+        "Anti-Assignment": {
+          "items": 4470,
+          "first_yes": 47,
+          "second_yes": 44,
+          "both_yes": 43,
+          "agreement": 0.9988814317673378,
+          "kappa": 0.9444905298608653
+        },
+        "Exclusivity": {
+          "items": 4470,
+          "first_yes": 11,
+          "second_yes": 9,
+          "both_yes": 9,
+          "agreement": 0.9995525727069351,
+          "kappa": 0.8997780318826845
+        },
+        "Non-Compete": {
+          "items": 4470,
+          "first_yes": 23,
+          "second_yes": 19,
+          "both_yes": 19,
+          "agreement": 0.9991051454138703,
+          "kappa": 0.9043164620637296
+        },
+        "Cap On Liability": {
+          "items": 4470,
+          "first_yes": 19,
+          "second_yes": 20,
+          "both_yes": 17,
+          "agreement": 0.9988814317673378,
+          "kappa": 0.8712335080947134
+        },
+        "Insurance": {
+          "items": 4470,
+          "first_yes": 25,
+          "second_yes": 25,
+          "both_yes": 25,
+          "agreement": 1.0,
+          "kappa": 1.0
+        },
+        "Audit Rights": {
+          "items": 4470,
+          "first_yes": 34,
+          "second_yes": 33,
+          "both_yes": 32,
+          "agreement": 0.9993288590604027,
+          "kappa": 0.9548858521224852
+        },
+        "License Grant": {
+          "items": 4470,
+          "first_yes": 23,
+          "second_yes": 25,
+          "both_yes": 23,
+          "agreement": 0.9995525727069351,
+          "kappa": 0.9581088046483268
+        },
+        "Change Of Control": {
+          "items": 4470,
+          "first_yes": 8,
+          "second_yes": 7,
+          "both_yes": 7,
+          "agreement": 0.9997762863534676,
+          "kappa": 0.9332217873256002
+        },
+        "Minimum Commitment": {
+          "items": 4470,
+          "first_yes": 2,
+          "second_yes": 2,
+          "both_yes": 2,
+          "agreement": 1.0,
+          "kappa": 1.0
+        },
+        "Lock-in period": {
+          "items": 4470,
+          "first_yes": 33,
+          "second_yes": 31,
+          "both_yes": 31,
+          "agreement": 0.9995525727069351,
+          "kappa": 0.9685248949069457
+        },
+        "Security deposit and refund": {
+          "items": 4470,
+          "first_yes": 133,
+          "second_yes": 134,
+          "both_yes": 130,
+          "agreement": 0.9984340044742729,
+          "kappa": 0.9729756807036506
+        },
+        "Notice period": {
+          "items": 4470,
+          "first_yes": 29,
+          "second_yes": 30,
+          "both_yes": 29,
+          "agreement": 0.9997762863534676,
+          "kappa": 0.9829382800870294
+        },
+        "Stamp duty and registration": {
+          "items": 4470,
+          "first_yes": 23,
+          "second_yes": 22,
+          "both_yes": 22,
+          "agreement": 0.9997762863534676,
+          "kappa": 0.9776654108665058
+        },
+        "Arbitration seat and jurisdiction": {
+          "items": 4470,
+          "first_yes": 135,
+          "second_yes": 135,
+          "both_yes": 135,
+          "agreement": 1.0,
+          "kappa": 1.0
+        },
+        "Indian governing law": {
+          "items": 4470,
+          "first_yes": 25,
+          "second_yes": 25,
+          "both_yes": 25,
+          "agreement": 1.0,
+          "kappa": 1.0
+        }
+      },
+      "overall_pooled_ci": {
+        "method": "percentile bootstrap, contracts resampled with replacement",
+        "level": 0.95,
+        "resamples": 2000,
+        "seed": 2027,
+        "contracts": 23,
+        "low": 0.9550020516924234,
+        "high": 0.9776663594105214,
+        "undefined_resamples": 0
+      }
+    },
+    "contract": {
+      "contracts": 23,
+      "overall_pooled": {
+        "items": 460,
+        "first_yes": 258,
+        "second_yes": 254,
+        "both_yes": 254,
+        "agreement": 0.991304347826087,
+        "kappa": 0.9823849276250288
+      },
+      "mean_over_types": 0.9771804543587691,
+      "types_with_defined_kappa": 18,
+      "by_type": {
+        "Effective Date": {
+          "items": 23,
+          "first_yes": 21,
+          "second_yes": 21,
+          "both_yes": 21,
+          "agreement": 1.0,
+          "kappa": 1.0
+        },
+        "Expiration Date": {
+          "items": 23,
+          "first_yes": 16,
+          "second_yes": 16,
+          "both_yes": 16,
+          "agreement": 1.0,
+          "kappa": 1.0
+        },
+        "Renewal Term": {
+          "items": 23,
+          "first_yes": 9,
+          "second_yes": 8,
+          "both_yes": 8,
+          "agreement": 0.9565217391304348,
+          "kappa": 0.9068825910931175
+        },
+        "Governing Law": {
+          "items": 23,
+          "first_yes": 23,
+          "second_yes": 23,
+          "both_yes": 23,
+          "agreement": 1.0,
+          "kappa": null
+        },
+        "Termination For Convenience": {
+          "items": 23,
+          "first_yes": 14,
+          "second_yes": 14,
+          "both_yes": 14,
+          "agreement": 1.0,
+          "kappa": 1.0
+        },
+        "Anti-Assignment": {
+          "items": 23,
+          "first_yes": 19,
+          "second_yes": 18,
+          "both_yes": 18,
+          "agreement": 0.9565217391304348,
+          "kappa": 0.8622754491017964
+        },
+        "Exclusivity": {
+          "items": 23,
+          "first_yes": 5,
+          "second_yes": 5,
+          "both_yes": 5,
+          "agreement": 1.0,
+          "kappa": 1.0
+        },
+        "Non-Compete": {
+          "items": 23,
+          "first_yes": 4,
+          "second_yes": 4,
+          "both_yes": 4,
+          "agreement": 1.0,
+          "kappa": 1.0
+        },
+        "Cap On Liability": {
+          "items": 23,
+          "first_yes": 12,
+          "second_yes": 11,
+          "both_yes": 11,
+          "agreement": 0.9565217391304348,
+          "kappa": 0.9132075471698113
+        },
+        "Insurance": {
+          "items": 23,
+          "first_yes": 11,
+          "second_yes": 11,
+          "both_yes": 11,
+          "agreement": 1.0,
+          "kappa": 1.0
+        },
+        "Audit Rights": {
+          "items": 23,
+          "first_yes": 15,
+          "second_yes": 15,
+          "both_yes": 15,
+          "agreement": 1.0,
+          "kappa": 1.0
+        },
+        "License Grant": {
+          "items": 23,
+          "first_yes": 8,
+          "second_yes": 8,
+          "both_yes": 8,
+          "agreement": 1.0,
+          "kappa": 1.0
+        },
+        "Change Of Control": {
+          "items": 23,
+          "first_yes": 5,
+          "second_yes": 5,
+          "both_yes": 5,
+          "agreement": 1.0,
+          "kappa": 1.0
+        },
+        "Minimum Commitment": {
+          "items": 23,
+          "first_yes": 2,
+          "second_yes": 2,
+          "both_yes": 2,
+          "agreement": 1.0,
+          "kappa": 1.0
+        },
+        "Lock-in period": {
+          "items": 23,
+          "first_yes": 9,
+          "second_yes": 8,
+          "both_yes": 8,
+          "agreement": 0.9565217391304348,
+          "kappa": 0.9068825910931175
+        },
+        "Security deposit and refund": {
+          "items": 23,
+          "first_yes": 13,
+          "second_yes": 13,
+          "both_yes": 13,
+          "agreement": 1.0,
+          "kappa": 1.0
+        },
+        "Notice period": {
+          "items": 23,
+          "first_yes": 15,
+          "second_yes": 15,
+          "both_yes": 15,
+          "agreement": 1.0,
+          "kappa": 1.0
+        },
+        "Stamp duty and registration": {
+          "items": 23,
+          "first_yes": 12,
+          "second_yes": 12,
+          "both_yes": 12,
+          "agreement": 1.0,
+          "kappa": 1.0
+        },
+        "Arbitration seat and jurisdiction": {
+          "items": 23,
+          "first_yes": 22,
+          "second_yes": 22,
+          "both_yes": 22,
+          "agreement": 1.0,
+          "kappa": 1.0
+        },
+        "Indian governing law": {
+          "items": 23,
+          "first_yes": 23,
+          "second_yes": 23,
+          "both_yes": 23,
+          "agreement": 1.0,
+          "kappa": null
+        }
+      },
+      "overall_pooled_ci": {
+        "method": "percentile bootstrap, contracts resampled with replacement",
+        "level": 0.95,
+        "resamples": 2000,
+        "seed": 2027,
+        "contracts": 23,
+        "low": 0.9608613891589299,
+        "high": 1.0,
+        "undefined_resamples": 0
+      }
+    }
+  }
+}
