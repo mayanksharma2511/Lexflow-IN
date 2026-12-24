@@ -1,0 +1,2254 @@
+{
+ "contract_id": "IN-SHA-001",
+ "text_sha256": "0d102bf18b8714451a05a35a97eaceac72871663c777c10c6dc0108012d355e0",
+ "text_length": 51888,
+ "records": [
+  {
+   "clause_id": "IN-SHA-001-P001",
+   "start": 0,
+   "end": 81,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P002",
+   "start": 83,
+   "end": 136,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P003",
+   "start": 138,
+   "end": 184,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P004",
+   "start": 186,
+   "end": 233,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P005",
+   "start": 235,
+   "end": 279,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P006",
+   "start": 312,
+   "end": 400,
+   "labels": [
+    "Effective Date"
+   ],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P007",
+   "start": 401,
+   "end": 667,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P008",
+   "start": 668,
+   "end": 1102,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P009",
+   "start": 1104,
+   "end": 1153,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P010",
+   "start": 1155,
+   "end": 1197,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P011",
+   "start": 1199,
+   "end": 1258,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P012",
+   "start": 1260,
+   "end": 1320,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P013",
+   "start": 1322,
+   "end": 1365,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P014",
+   "start": 1367,
+   "end": 1414,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P015",
+   "start": 1416,
+   "end": 1465,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P016",
+   "start": 1467,
+   "end": 1521,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P017",
+   "start": 1523,
+   "end": 1566,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P018",
+   "start": 1568,
+   "end": 1612,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P019",
+   "start": 1614,
+   "end": 1679,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P020",
+   "start": 1681,
+   "end": 1727,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P021",
+   "start": 1729,
+   "end": 1993,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P022",
+   "start": 1995,
+   "end": 2702,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P023",
+   "start": 2704,
+   "end": 3354,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P024",
+   "start": 3356,
+   "end": 3822,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P025",
+   "start": 3824,
+   "end": 4013,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P026",
+   "start": 4015,
+   "end": 4189,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P027",
+   "start": 4190,
+   "end": 4425,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P028",
+   "start": 4427,
+   "end": 4510,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P029",
+   "start": 4512,
+   "end": 4654,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P030",
+   "start": 4656,
+   "end": 4773,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P031",
+   "start": 4775,
+   "end": 4893,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P032",
+   "start": 4895,
+   "end": 4963,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P033",
+   "start": 4965,
+   "end": 5052,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P034",
+   "start": 5054,
+   "end": 5212,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P035",
+   "start": 5214,
+   "end": 5345,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P036",
+   "start": 5347,
+   "end": 5417,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P037",
+   "start": 5419,
+   "end": 5485,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P038",
+   "start": 5487,
+   "end": 5595,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P039",
+   "start": 5597,
+   "end": 5716,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P040",
+   "start": 5718,
+   "end": 5875,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P041",
+   "start": 5877,
+   "end": 6029,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P042",
+   "start": 6031,
+   "end": 6079,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P043",
+   "start": 6081,
+   "end": 6374,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P044",
+   "start": 6375,
+   "end": 6540,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P045",
+   "start": 6541,
+   "end": 6696,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P046",
+   "start": 6698,
+   "end": 7136,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P047",
+   "start": 7138,
+   "end": 7352,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P048",
+   "start": 7354,
+   "end": 7671,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P049",
+   "start": 7673,
+   "end": 8102,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P050",
+   "start": 8104,
+   "end": 8330,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P051",
+   "start": 8332,
+   "end": 8557,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P052",
+   "start": 8559,
+   "end": 8782,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P053",
+   "start": 8784,
+   "end": 8970,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P054",
+   "start": 8972,
+   "end": 9127,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P055",
+   "start": 9129,
+   "end": 9216,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P056",
+   "start": 9218,
+   "end": 9542,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P057",
+   "start": 9544,
+   "end": 9610,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P058",
+   "start": 9612,
+   "end": 9663,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P059",
+   "start": 9665,
+   "end": 9846,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P060",
+   "start": 9848,
+   "end": 9936,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P061",
+   "start": 9937,
+   "end": 10131,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P062",
+   "start": 10132,
+   "end": 10301,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P063",
+   "start": 10303,
+   "end": 10460,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P064",
+   "start": 10462,
+   "end": 10523,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P065",
+   "start": 10525,
+   "end": 10588,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P066",
+   "start": 10590,
+   "end": 10755,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P067",
+   "start": 10757,
+   "end": 10800,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P068",
+   "start": 10801,
+   "end": 10860,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P069",
+   "start": 10862,
+   "end": 11105,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P070",
+   "start": 11106,
+   "end": 11189,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P071",
+   "start": 11191,
+   "end": 11754,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P072",
+   "start": 11756,
+   "end": 11990,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P073",
+   "start": 11992,
+   "end": 12047,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P074",
+   "start": 12049,
+   "end": 12353,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P075",
+   "start": 12355,
+   "end": 12476,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P076",
+   "start": 12478,
+   "end": 12746,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P077",
+   "start": 12748,
+   "end": 12793,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P078",
+   "start": 12795,
+   "end": 13040,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P079",
+   "start": 13042,
+   "end": 13090,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P080",
+   "start": 13092,
+   "end": 13393,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P081",
+   "start": 13395,
+   "end": 13474,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P082",
+   "start": 13476,
+   "end": 13534,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P083",
+   "start": 13536,
+   "end": 13620,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P084",
+   "start": 13622,
+   "end": 13757,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P085",
+   "start": 13759,
+   "end": 13875,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P086",
+   "start": 13877,
+   "end": 14038,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P087",
+   "start": 14040,
+   "end": 14191,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P088",
+   "start": 14193,
+   "end": 14257,
+   "labels": [],
+   "confidence": 0.75,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-SHA-001-P089",
+   "start": 14259,
+   "end": 14505,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P090",
+   "start": 14507,
+   "end": 14753,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P091",
+   "start": 14755,
+   "end": 15048,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P092",
+   "start": 15049,
+   "end": 15534,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P093",
+   "start": 15536,
+   "end": 15748,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P094",
+   "start": 15750,
+   "end": 15905,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P095",
+   "start": 15907,
+   "end": 15993,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P096",
+   "start": 15995,
+   "end": 16205,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P097",
+   "start": 16207,
+   "end": 16251,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P098",
+   "start": 16253,
+   "end": 16305,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P099",
+   "start": 16307,
+   "end": 16489,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P100",
+   "start": 16491,
+   "end": 16627,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P101",
+   "start": 16628,
+   "end": 16671,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P102",
+   "start": 16673,
+   "end": 16768,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P103",
+   "start": 16769,
+   "end": 17127,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P104",
+   "start": 17129,
+   "end": 17173,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P105",
+   "start": 17175,
+   "end": 17404,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P106",
+   "start": 17406,
+   "end": 17449,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P107",
+   "start": 17451,
+   "end": 17493,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P108",
+   "start": 17495,
+   "end": 17570,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P109",
+   "start": 17572,
+   "end": 17739,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P110",
+   "start": 17741,
+   "end": 17914,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P111",
+   "start": 17916,
+   "end": 18078,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P112",
+   "start": 18080,
+   "end": 18507,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P113",
+   "start": 18509,
+   "end": 18671,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P114",
+   "start": 18673,
+   "end": 19048,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P115",
+   "start": 19050,
+   "end": 19215,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P116",
+   "start": 19217,
+   "end": 19517,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P117",
+   "start": 19519,
+   "end": 20151,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P118",
+   "start": 20153,
+   "end": 20665,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P119",
+   "start": 20667,
+   "end": 20736,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P120",
+   "start": 20738,
+   "end": 20814,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P121",
+   "start": 20822,
+   "end": 21231,
+   "labels": [
+    "Exclusivity"
+   ],
+   "confidence": 0.8,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P122",
+   "start": 21233,
+   "end": 21506,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P123",
+   "start": 21516,
+   "end": 22145,
+   "labels": [
+    "Exclusivity"
+   ],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P124",
+   "start": 22147,
+   "end": 22779,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P125",
+   "start": 22781,
+   "end": 23111,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P126",
+   "start": 23113,
+   "end": 23583,
+   "labels": [],
+   "confidence": 0.75,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P127",
+   "start": 23585,
+   "end": 23642,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P128",
+   "start": 23644,
+   "end": 23927,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P129",
+   "start": 23928,
+   "end": 24080,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P130",
+   "start": 24082,
+   "end": 24139,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P131",
+   "start": 24141,
+   "end": 24248,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P132",
+   "start": 24250,
+   "end": 24374,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P133",
+   "start": 24376,
+   "end": 24672,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P134",
+   "start": 24673,
+   "end": 24952,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P135",
+   "start": 24954,
+   "end": 25117,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P136",
+   "start": 25119,
+   "end": 25283,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P137",
+   "start": 25285,
+   "end": 25537,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P138",
+   "start": 25538,
+   "end": 25626,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P139",
+   "start": 25628,
+   "end": 25819,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P140",
+   "start": 25821,
+   "end": 26038,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P141",
+   "start": 26040,
+   "end": 26202,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P142",
+   "start": 26204,
+   "end": 26459,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P143",
+   "start": 26460,
+   "end": 26549,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P144",
+   "start": 26551,
+   "end": 26749,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P145",
+   "start": 26751,
+   "end": 26973,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P146",
+   "start": 26975,
+   "end": 27177,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P147",
+   "start": 27179,
+   "end": 27268,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P148",
+   "start": 27269,
+   "end": 27834,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P149",
+   "start": 27836,
+   "end": 27893,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P150",
+   "start": 27895,
+   "end": 28095,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P151",
+   "start": 28097,
+   "end": 28465,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P152",
+   "start": 28466,
+   "end": 28579,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P153",
+   "start": 28581,
+   "end": 28968,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P154",
+   "start": 28970,
+   "end": 29171,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P155",
+   "start": 29173,
+   "end": 29381,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P156",
+   "start": 29383,
+   "end": 29455,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P157",
+   "start": 29457,
+   "end": 29530,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P158",
+   "start": 29532,
+   "end": 29902,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P159",
+   "start": 29904,
+   "end": 30326,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P160",
+   "start": 30328,
+   "end": 30407,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P161",
+   "start": 30409,
+   "end": 30557,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P162",
+   "start": 30559,
+   "end": 31015,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P163",
+   "start": 31034,
+   "end": 31073,
+   "labels": [
+    "Non-Compete"
+   ],
+   "confidence": 0.6,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-SHA-001-P164",
+   "start": 31078,
+   "end": 31306,
+   "labels": [
+    "Non-Compete"
+   ],
+   "confidence": 0.55,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-SHA-001-P165",
+   "start": 31311,
+   "end": 31368,
+   "labels": [
+    "Non-Compete"
+   ],
+   "confidence": 0.5,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-SHA-001-P166",
+   "start": 31373,
+   "end": 31444,
+   "labels": [
+    "Non-Compete"
+   ],
+   "confidence": 0.5,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-SHA-001-P167",
+   "start": 31453,
+   "end": 31517,
+   "labels": [
+    "Non-Compete"
+   ],
+   "confidence": 0.5,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-SHA-001-P168",
+   "start": 31522,
+   "end": 32012,
+   "labels": [
+    "Non-Compete"
+   ],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P169",
+   "start": 32014,
+   "end": 32056,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P170",
+   "start": 32057,
+   "end": 32296,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P171",
+   "start": 32298,
+   "end": 32340,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P172",
+   "start": 32342,
+   "end": 32434,
+   "labels": [
+    "Effective Date",
+    "Expiration Date"
+   ],
+   "confidence": 0.7,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-SHA-001-P173",
+   "start": 32436,
+   "end": 32515,
+   "labels": [],
+   "confidence": 0.55,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-SHA-001-P174",
+   "start": 32517,
+   "end": 32593,
+   "labels": [],
+   "confidence": 0.55,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-SHA-001-P175",
+   "start": 32595,
+   "end": 32649,
+   "labels": [],
+   "confidence": 0.55,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-SHA-001-P176",
+   "start": 32651,
+   "end": 32701,
+   "labels": [],
+   "confidence": 0.55,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-SHA-001-P177",
+   "start": 32703,
+   "end": 32745,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P178",
+   "start": 32747,
+   "end": 32900,
+   "labels": [
+    "Notice period"
+   ],
+   "confidence": 0.55,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-SHA-001-P179",
+   "start": 32902,
+   "end": 33106,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P180",
+   "start": 33108,
+   "end": 33212,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P181",
+   "start": 33214,
+   "end": 33290,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P182",
+   "start": 33323,
+   "end": 33882,
+   "labels": [
+    "Notice period"
+   ],
+   "confidence": 0.5,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-SHA-001-P183",
+   "start": 33884,
+   "end": 34157,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P184",
+   "start": 34158,
+   "end": 34333,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P185",
+   "start": 34335,
+   "end": 34443,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P186",
+   "start": 34445,
+   "end": 34547,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P187",
+   "start": 34549,
+   "end": 34843,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P188",
+   "start": 34844,
+   "end": 35078,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P189",
+   "start": 35080,
+   "end": 35125,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P190",
+   "start": 35127,
+   "end": 35382,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P191",
+   "start": 35384,
+   "end": 35425,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P192",
+   "start": 35427,
+   "end": 35491,
+   "labels": [],
+   "confidence": 0.8,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P193",
+   "start": 35493,
+   "end": 35635,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P194",
+   "start": 35637,
+   "end": 35678,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P195",
+   "start": 35680,
+   "end": 35930,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P196",
+   "start": 35932,
+   "end": 35974,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P197",
+   "start": 35976,
+   "end": 36030,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P198",
+   "start": 36032,
+   "end": 36075,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P199",
+   "start": 36077,
+   "end": 36126,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P200",
+   "start": 36128,
+   "end": 36172,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P201",
+   "start": 36174,
+   "end": 36725,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P202",
+   "start": 36727,
+   "end": 37005,
+   "labels": [],
+   "confidence": 0.8,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P203",
+   "start": 37007,
+   "end": 37228,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P204",
+   "start": 37230,
+   "end": 37513,
+   "labels": [],
+   "confidence": 0.8,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P205",
+   "start": 37515,
+   "end": 37819,
+   "labels": [],
+   "confidence": 0.75,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P206",
+   "start": 37821,
+   "end": 38180,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P207",
+   "start": 38182,
+   "end": 38299,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P208",
+   "start": 38301,
+   "end": 38432,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P209",
+   "start": 38434,
+   "end": 38639,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P210",
+   "start": 38641,
+   "end": 38740,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P211",
+   "start": 38742,
+   "end": 38894,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P212",
+   "start": 38896,
+   "end": 39003,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P213",
+   "start": 39004,
+   "end": 39607,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P214",
+   "start": 39644,
+   "end": 39790,
+   "labels": [
+    "Audit Rights"
+   ],
+   "confidence": 0.65,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P215",
+   "start": 39792,
+   "end": 40046,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P216",
+   "start": 40048,
+   "end": 40215,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P217",
+   "start": 40216,
+   "end": 40456,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P218",
+   "start": 40458,
+   "end": 41084,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P219",
+   "start": 41102,
+   "end": 41307,
+   "labels": [
+    "Anti-Assignment"
+   ],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P220",
+   "start": 41308,
+   "end": 41471,
+   "labels": [],
+   "confidence": 0.6,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P221",
+   "start": 41473,
+   "end": 41715,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P222",
+   "start": 41717,
+   "end": 41854,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P223",
+   "start": 41877,
+   "end": 42477,
+   "labels": [
+    "Arbitration seat and jurisdiction"
+   ],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P224",
+   "start": 42498,
+   "end": 42641,
+   "labels": [
+    "Governing Law",
+    "Indian governing law",
+    "Arbitration seat and jurisdiction"
+   ],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P225",
+   "start": 42643,
+   "end": 42913,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P226",
+   "start": 42915,
+   "end": 43148,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P227",
+   "start": 43150,
+   "end": 43333,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P228",
+   "start": 43335,
+   "end": 43961,
+   "labels": [],
+   "confidence": 0.8,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P229",
+   "start": 43963,
+   "end": 44097,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P230",
+   "start": 44099,
+   "end": 44148,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P231",
+   "start": 44150,
+   "end": 44207,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P232",
+   "start": 44209,
+   "end": 44284,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P233",
+   "start": 44286,
+   "end": 44340,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P234",
+   "start": 44342,
+   "end": 44396,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P235",
+   "start": 44398,
+   "end": 44471,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P236",
+   "start": 44473,
+   "end": 44552,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P237",
+   "start": 44554,
+   "end": 44603,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P238",
+   "start": 44605,
+   "end": 44647,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P239",
+   "start": 44649,
+   "end": 44712,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P240",
+   "start": 44714,
+   "end": 44801,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P241",
+   "start": 44803,
+   "end": 44926,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P242",
+   "start": 44928,
+   "end": 45427,
+   "labels": [],
+   "confidence": 0.6,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-SHA-001-P243",
+   "start": 45429,
+   "end": 45921,
+   "labels": [
+    "Arbitration seat and jurisdiction"
+   ],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P244",
+   "start": 45922,
+   "end": 46043,
+   "labels": [
+    "Arbitration seat and jurisdiction"
+   ],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P245",
+   "start": 46045,
+   "end": 46280,
+   "labels": [
+    "Governing Law",
+    "Indian governing law",
+    "Arbitration seat and jurisdiction"
+   ],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P246",
+   "start": 46282,
+   "end": 46380,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P247",
+   "start": 46381,
+   "end": 46535,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P248",
+   "start": 46537,
+   "end": 46581,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P249",
+   "start": 46582,
+   "end": 46630,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P250",
+   "start": 46632,
+   "end": 46686,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P251",
+   "start": 46688,
+   "end": 46742,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P252",
+   "start": 46744,
+   "end": 46817,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P253",
+   "start": 46819,
+   "end": 46870,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P254",
+   "start": 46872,
+   "end": 47177,
+   "labels": [
+    "Exclusivity"
+   ],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P255",
+   "start": 47179,
+   "end": 47624,
+   "labels": [],
+   "confidence": 0.6,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-SHA-001-P256",
+   "start": 47626,
+   "end": 48330,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P257",
+   "start": 48332,
+   "end": 48562,
+   "labels": [
+    "Exclusivity"
+   ],
+   "confidence": 0.75,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-SHA-001-P258",
+   "start": 48564,
+   "end": 48797,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P259",
+   "start": 48798,
+   "end": 48961,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P260",
+   "start": 48963,
+   "end": 49240,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P261",
+   "start": 49242,
+   "end": 49397,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P262",
+   "start": 49398,
+   "end": 49505,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P263",
+   "start": 49507,
+   "end": 49613,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P264",
+   "start": 49615,
+   "end": 49827,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P265",
+   "start": 49829,
+   "end": 50137,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P266",
+   "start": 50139,
+   "end": 50348,
+   "labels": [],
+   "confidence": 0.82,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P267",
+   "start": 50349,
+   "end": 50523,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P268",
+   "start": 50525,
+   "end": 50757,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P269",
+   "start": 50758,
+   "end": 50942,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P270",
+   "start": 50944,
+   "end": 50991,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P271",
+   "start": 50993,
+   "end": 51042,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P272",
+   "start": 51044,
+   "end": 51223,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P273",
+   "start": 51225,
+   "end": 51514,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P274",
+   "start": 51516,
+   "end": 51883,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SHA-001-P275",
+   "start": 51885,
+   "end": 51888,
+   "labels": [],
+   "confidence": 0.99,
+   "ambiguous": false
+  }
+ ]
+}

@@ -1,0 +1,2929 @@
+{
+ "contract_id": "IN-LOAN-007",
+ "text_sha256": "c101ccb49eec60a48fce589ef5e877cc3e60aecc38d4c12d8a36aa6df0008af8",
+ "text_length": 86043,
+ "records": [
+  {
+   "clause_id": "IN-LOAN-007-P001",
+   "start": 0,
+   "end": 78,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P002",
+   "start": 79,
+   "end": 269,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P003",
+   "start": 270,
+   "end": 424,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P004",
+   "start": 425,
+   "end": 565,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P005",
+   "start": 566,
+   "end": 697,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P006",
+   "start": 698,
+   "end": 838,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P007",
+   "start": 839,
+   "end": 991,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P008",
+   "start": 992,
+   "end": 1137,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P009",
+   "start": 1138,
+   "end": 1293,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P010",
+   "start": 1294,
+   "end": 1433,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P011",
+   "start": 1434,
+   "end": 1592,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P012",
+   "start": 1593,
+   "end": 1748,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P013",
+   "start": 1749,
+   "end": 1893,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P014",
+   "start": 1948,
+   "end": 2057,
+   "labels": [
+    "Effective Date"
+   ],
+   "confidence": 0.65,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-LOAN-007-P015",
+   "start": 3026,
+   "end": 3083,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P016",
+   "start": 3084,
+   "end": 3312,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P017",
+   "start": 3313,
+   "end": 3855,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P018",
+   "start": 3856,
+   "end": 4162,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P019",
+   "start": 4163,
+   "end": 4235,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P020",
+   "start": 4237,
+   "end": 5071,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P021",
+   "start": 5073,
+   "end": 5329,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P022",
+   "start": 5330,
+   "end": 5609,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P023",
+   "start": 5610,
+   "end": 5983,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P024",
+   "start": 5984,
+   "end": 6057,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P025",
+   "start": 6058,
+   "end": 6296,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P026",
+   "start": 6297,
+   "end": 7272,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P027",
+   "start": 7273,
+   "end": 7462,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P028",
+   "start": 7463,
+   "end": 8354,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P029",
+   "start": 8355,
+   "end": 8483,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P030",
+   "start": 8484,
+   "end": 8534,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P031",
+   "start": 8535,
+   "end": 8713,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P032",
+   "start": 8714,
+   "end": 8792,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P033",
+   "start": 8793,
+   "end": 8931,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P034",
+   "start": 8932,
+   "end": 9317,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P035",
+   "start": 9319,
+   "end": 9463,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P036",
+   "start": 9464,
+   "end": 9686,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P037",
+   "start": 9687,
+   "end": 9812,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P038",
+   "start": 9813,
+   "end": 9986,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P039",
+   "start": 9987,
+   "end": 10131,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P040",
+   "start": 10133,
+   "end": 10402,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P041",
+   "start": 10403,
+   "end": 10571,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P042",
+   "start": 10572,
+   "end": 10708,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P043",
+   "start": 10709,
+   "end": 10817,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P044",
+   "start": 10818,
+   "end": 10930,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P045",
+   "start": 10931,
+   "end": 10986,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P046",
+   "start": 10987,
+   "end": 11101,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P047",
+   "start": 11102,
+   "end": 11365,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P048",
+   "start": 11366,
+   "end": 11665,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P049",
+   "start": 11666,
+   "end": 11954,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P050",
+   "start": 11955,
+   "end": 12522,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P051",
+   "start": 12523,
+   "end": 12886,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P052",
+   "start": 12887,
+   "end": 12940,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P053",
+   "start": 12941,
+   "end": 13195,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P054",
+   "start": 13196,
+   "end": 13640,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P055",
+   "start": 13641,
+   "end": 13758,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P056",
+   "start": 13759,
+   "end": 14038,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P057",
+   "start": 14039,
+   "end": 14306,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P058",
+   "start": 14307,
+   "end": 14386,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P059",
+   "start": 14387,
+   "end": 14695,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P060",
+   "start": 14696,
+   "end": 14923,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P061",
+   "start": 14924,
+   "end": 15043,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P062",
+   "start": 15044,
+   "end": 15952,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P063",
+   "start": 15953,
+   "end": 16227,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P064",
+   "start": 16228,
+   "end": 16335,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P065",
+   "start": 16336,
+   "end": 16443,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P066",
+   "start": 16444,
+   "end": 16682,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P067",
+   "start": 16683,
+   "end": 16801,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P068",
+   "start": 16802,
+   "end": 17009,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P069",
+   "start": 17010,
+   "end": 17101,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P070",
+   "start": 17102,
+   "end": 17304,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P071",
+   "start": 17305,
+   "end": 17366,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P072",
+   "start": 17368,
+   "end": 17643,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P073",
+   "start": 17644,
+   "end": 18818,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P074",
+   "start": 18820,
+   "end": 19063,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P075",
+   "start": 19064,
+   "end": 19168,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P076",
+   "start": 19169,
+   "end": 19522,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P077",
+   "start": 19524,
+   "end": 19812,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P078",
+   "start": 19813,
+   "end": 20077,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P079",
+   "start": 20079,
+   "end": 20146,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P080",
+   "start": 20147,
+   "end": 20441,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P081",
+   "start": 20443,
+   "end": 20648,
+   "labels": [],
+   "confidence": 0.5,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-LOAN-007-P082",
+   "start": 20650,
+   "end": 20698,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P083",
+   "start": 20699,
+   "end": 21057,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P084",
+   "start": 21059,
+   "end": 21140,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P085",
+   "start": 21141,
+   "end": 21303,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P086",
+   "start": 21305,
+   "end": 21512,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P087",
+   "start": 21513,
+   "end": 21628,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P088",
+   "start": 21629,
+   "end": 21780,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P089",
+   "start": 21781,
+   "end": 21887,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P090",
+   "start": 21888,
+   "end": 22069,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P091",
+   "start": 22070,
+   "end": 22369,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P092",
+   "start": 22370,
+   "end": 22555,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P093",
+   "start": 22557,
+   "end": 22842,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P094",
+   "start": 22843,
+   "end": 23147,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P095",
+   "start": 23149,
+   "end": 23361,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P096",
+   "start": 23363,
+   "end": 23498,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P097",
+   "start": 23499,
+   "end": 23588,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P098",
+   "start": 23589,
+   "end": 23791,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P099",
+   "start": 23793,
+   "end": 23897,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P100",
+   "start": 23899,
+   "end": 24242,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P101",
+   "start": 24244,
+   "end": 24687,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P102",
+   "start": 24689,
+   "end": 24731,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P103",
+   "start": 24733,
+   "end": 24984,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P104",
+   "start": 24986,
+   "end": 25083,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P105",
+   "start": 25085,
+   "end": 25371,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P106",
+   "start": 25372,
+   "end": 25447,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P107",
+   "start": 25449,
+   "end": 25603,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P108",
+   "start": 25605,
+   "end": 25820,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P109",
+   "start": 25821,
+   "end": 25978,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P110",
+   "start": 25979,
+   "end": 26120,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P111",
+   "start": 26121,
+   "end": 26195,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P112",
+   "start": 26196,
+   "end": 26760,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P113",
+   "start": 26762,
+   "end": 26946,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P114",
+   "start": 26948,
+   "end": 27372,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P115",
+   "start": 27373,
+   "end": 27762,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P116",
+   "start": 27763,
+   "end": 28027,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P117",
+   "start": 28028,
+   "end": 28232,
+   "labels": [
+    "Audit Rights"
+   ],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P118",
+   "start": 28233,
+   "end": 28434,
+   "labels": [],
+   "confidence": 0.75,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P119",
+   "start": 28435,
+   "end": 28615,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P120",
+   "start": 28616,
+   "end": 28858,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P121",
+   "start": 28859,
+   "end": 29206,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P122",
+   "start": 29207,
+   "end": 29356,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P123",
+   "start": 29357,
+   "end": 29665,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P124",
+   "start": 29666,
+   "end": 30124,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P125",
+   "start": 30125,
+   "end": 30392,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P126",
+   "start": 30394,
+   "end": 30682,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P127",
+   "start": 30683,
+   "end": 30763,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P128",
+   "start": 30764,
+   "end": 31250,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P129",
+   "start": 31252,
+   "end": 31451,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P130",
+   "start": 31453,
+   "end": 31743,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P131",
+   "start": 31744,
+   "end": 32084,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P132",
+   "start": 32085,
+   "end": 32506,
+   "labels": [],
+   "confidence": 0.82,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P133",
+   "start": 32507,
+   "end": 32782,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P134",
+   "start": 32783,
+   "end": 32962,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P135",
+   "start": 32963,
+   "end": 33118,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P136",
+   "start": 33119,
+   "end": 33377,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P137",
+   "start": 33379,
+   "end": 33576,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P138",
+   "start": 33577,
+   "end": 33779,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P139",
+   "start": 33781,
+   "end": 33859,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P140",
+   "start": 33860,
+   "end": 34019,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P141",
+   "start": 34020,
+   "end": 34088,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P142",
+   "start": 34089,
+   "end": 34205,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P143",
+   "start": 34206,
+   "end": 34661,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P144",
+   "start": 34662,
+   "end": 34877,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P145",
+   "start": 34878,
+   "end": 35122,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P146",
+   "start": 35123,
+   "end": 35208,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P147",
+   "start": 35209,
+   "end": 35325,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P148",
+   "start": 35326,
+   "end": 35411,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P149",
+   "start": 35412,
+   "end": 35618,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P150",
+   "start": 35619,
+   "end": 35878,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P151",
+   "start": 35879,
+   "end": 35972,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P152",
+   "start": 35973,
+   "end": 36214,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P153",
+   "start": 36215,
+   "end": 36390,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P154",
+   "start": 36391,
+   "end": 36526,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P155",
+   "start": 36527,
+   "end": 36893,
+   "labels": [],
+   "confidence": 0.82,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P156",
+   "start": 36894,
+   "end": 37177,
+   "labels": [],
+   "confidence": 0.6,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P157",
+   "start": 37178,
+   "end": 37307,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P158",
+   "start": 37322,
+   "end": 37465,
+   "labels": [
+    "Insurance"
+   ],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P159",
+   "start": 37466,
+   "end": 37655,
+   "labels": [
+    "Insurance"
+   ],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P160",
+   "start": 37656,
+   "end": 37866,
+   "labels": [
+    "Insurance"
+   ],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P161",
+   "start": 37867,
+   "end": 38156,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P162",
+   "start": 38200,
+   "end": 38468,
+   "labels": [
+    "Stamp duty and registration"
+   ],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P163",
+   "start": 38497,
+   "end": 38754,
+   "labels": [
+    "Audit Rights"
+   ],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P164",
+   "start": 38755,
+   "end": 38820,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P165",
+   "start": 38821,
+   "end": 39077,
+   "labels": [
+    "Audit Rights"
+   ],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P166",
+   "start": 39078,
+   "end": 39124,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P167",
+   "start": 39125,
+   "end": 39337,
+   "labels": [
+    "Termination For Convenience"
+   ],
+   "confidence": 0.5,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-LOAN-007-P168",
+   "start": 39338,
+   "end": 39606,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P169",
+   "start": 39607,
+   "end": 40007,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P170",
+   "start": 40008,
+   "end": 40259,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P171",
+   "start": 40261,
+   "end": 40548,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P172",
+   "start": 40549,
+   "end": 41280,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P173",
+   "start": 41281,
+   "end": 41621,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P174",
+   "start": 41622,
+   "end": 41731,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P175",
+   "start": 41733,
+   "end": 42085,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P176",
+   "start": 42086,
+   "end": 42707,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P177",
+   "start": 42708,
+   "end": 42862,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P178",
+   "start": 42863,
+   "end": 43174,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P179",
+   "start": 43176,
+   "end": 43736,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P180",
+   "start": 43737,
+   "end": 43960,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P181",
+   "start": 43962,
+   "end": 44110,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P182",
+   "start": 44112,
+   "end": 44251,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P183",
+   "start": 44253,
+   "end": 44392,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P184",
+   "start": 44393,
+   "end": 44527,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P185",
+   "start": 44528,
+   "end": 44674,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P186",
+   "start": 44676,
+   "end": 44723,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P187",
+   "start": 44724,
+   "end": 44859,
+   "labels": [],
+   "confidence": 0.7,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-LOAN-007-P188",
+   "start": 44860,
+   "end": 44938,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P189",
+   "start": 44939,
+   "end": 45174,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P190",
+   "start": 45175,
+   "end": 45358,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P191",
+   "start": 45360,
+   "end": 45440,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P192",
+   "start": 45442,
+   "end": 45869,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P193",
+   "start": 45871,
+   "end": 46151,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P194",
+   "start": 46153,
+   "end": 46433,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P195",
+   "start": 46435,
+   "end": 46924,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P196",
+   "start": 46930,
+   "end": 47154,
+   "labels": [
+    "Stamp duty and registration"
+   ],
+   "confidence": 0.55,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-LOAN-007-P197",
+   "start": 47156,
+   "end": 47352,
+   "labels": [],
+   "confidence": 0.75,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-LOAN-007-P198",
+   "start": 47353,
+   "end": 47699,
+   "labels": [],
+   "confidence": 0.75,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-LOAN-007-P199",
+   "start": 47701,
+   "end": 47855,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P200",
+   "start": 47856,
+   "end": 48140,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P201",
+   "start": 48141,
+   "end": 48300,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P202",
+   "start": 48301,
+   "end": 48347,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P203",
+   "start": 48348,
+   "end": 48642,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P204",
+   "start": 48644,
+   "end": 48872,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P205",
+   "start": 48873,
+   "end": 49173,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P206",
+   "start": 49174,
+   "end": 49415,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P207",
+   "start": 49416,
+   "end": 49693,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P208",
+   "start": 49695,
+   "end": 49851,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P209",
+   "start": 49852,
+   "end": 50005,
+   "labels": [],
+   "confidence": 0.75,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P210",
+   "start": 50006,
+   "end": 50165,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P211",
+   "start": 50166,
+   "end": 50514,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P212",
+   "start": 50515,
+   "end": 50735,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P213",
+   "start": 50736,
+   "end": 50991,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P214",
+   "start": 50992,
+   "end": 51121,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P215",
+   "start": 51122,
+   "end": 51500,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P216",
+   "start": 51501,
+   "end": 52054,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P217",
+   "start": 52055,
+   "end": 52207,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P218",
+   "start": 52208,
+   "end": 52374,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P219",
+   "start": 52375,
+   "end": 52543,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P220",
+   "start": 52544,
+   "end": 52722,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P221",
+   "start": 52723,
+   "end": 52873,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P222",
+   "start": 52874,
+   "end": 53008,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P223",
+   "start": 53009,
+   "end": 53142,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P224",
+   "start": 53143,
+   "end": 53258,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P225",
+   "start": 53259,
+   "end": 53630,
+   "labels": [],
+   "confidence": 0.8,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P226",
+   "start": 53639,
+   "end": 53914,
+   "labels": [
+    "Change Of Control"
+   ],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P227",
+   "start": 54019,
+   "end": 54157,
+   "labels": [
+    "Change Of Control"
+   ],
+   "confidence": 0.6,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-LOAN-007-P228",
+   "start": 54158,
+   "end": 54278,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P229",
+   "start": 54279,
+   "end": 54554,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P230",
+   "start": 54555,
+   "end": 54642,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P231",
+   "start": 54643,
+   "end": 54996,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P232",
+   "start": 54997,
+   "end": 55093,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P233",
+   "start": 55094,
+   "end": 55262,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P234",
+   "start": 55263,
+   "end": 55452,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P235",
+   "start": 55453,
+   "end": 55526,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P236",
+   "start": 55527,
+   "end": 55748,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P237",
+   "start": 55749,
+   "end": 56235,
+   "labels": [],
+   "confidence": 0.7,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-LOAN-007-P238",
+   "start": 56236,
+   "end": 56286,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P239",
+   "start": 56288,
+   "end": 56329,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P240",
+   "start": 56331,
+   "end": 56601,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P241",
+   "start": 56602,
+   "end": 56934,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P242",
+   "start": 56935,
+   "end": 57111,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P243",
+   "start": 57112,
+   "end": 57423,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P244",
+   "start": 57460,
+   "end": 57778,
+   "labels": [
+    "Governing Law",
+    "Indian governing law",
+    "Arbitration seat and jurisdiction"
+   ],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P245",
+   "start": 57779,
+   "end": 57857,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P246",
+   "start": 57858,
+   "end": 57943,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P247",
+   "start": 57944,
+   "end": 58382,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P248",
+   "start": 58383,
+   "end": 58681,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P249",
+   "start": 58682,
+   "end": 58901,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P250",
+   "start": 58902,
+   "end": 59166,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P251",
+   "start": 59167,
+   "end": 59336,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P252",
+   "start": 59337,
+   "end": 59440,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P253",
+   "start": 59441,
+   "end": 59511,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P254",
+   "start": 59512,
+   "end": 59681,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P255",
+   "start": 59682,
+   "end": 59768,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P256",
+   "start": 59770,
+   "end": 59975,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P257",
+   "start": 59976,
+   "end": 60119,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P258",
+   "start": 60120,
+   "end": 60267,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P259",
+   "start": 60268,
+   "end": 60370,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P260",
+   "start": 60371,
+   "end": 60412,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P261",
+   "start": 60413,
+   "end": 60461,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P262",
+   "start": 60462,
+   "end": 60718,
+   "labels": [],
+   "confidence": 0.75,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-LOAN-007-P263",
+   "start": 60719,
+   "end": 60812,
+   "labels": [],
+   "confidence": 0.8,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P264",
+   "start": 60813,
+   "end": 60859,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P265",
+   "start": 60860,
+   "end": 60961,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P266",
+   "start": 60962,
+   "end": 61039,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P267",
+   "start": 61040,
+   "end": 61103,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P268",
+   "start": 61104,
+   "end": 61253,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P269",
+   "start": 61254,
+   "end": 61401,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P270",
+   "start": 61402,
+   "end": 61656,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P271",
+   "start": 61657,
+   "end": 61852,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P272",
+   "start": 61853,
+   "end": 61960,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P273",
+   "start": 61961,
+   "end": 62115,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P274",
+   "start": 62116,
+   "end": 62352,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P275",
+   "start": 62353,
+   "end": 62515,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P276",
+   "start": 62516,
+   "end": 62696,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P277",
+   "start": 62697,
+   "end": 62751,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P278",
+   "start": 62752,
+   "end": 62951,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P279",
+   "start": 62952,
+   "end": 63165,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P280",
+   "start": 63166,
+   "end": 63288,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P281",
+   "start": 63289,
+   "end": 63441,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P282",
+   "start": 63442,
+   "end": 63578,
+   "labels": [],
+   "confidence": 0.8,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P283",
+   "start": 63579,
+   "end": 63734,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P284",
+   "start": 63735,
+   "end": 64035,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P285",
+   "start": 64036,
+   "end": 64116,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P286",
+   "start": 64117,
+   "end": 64211,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P287",
+   "start": 64212,
+   "end": 64677,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P288",
+   "start": 64678,
+   "end": 64790,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P289",
+   "start": 64791,
+   "end": 64965,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P290",
+   "start": 64966,
+   "end": 65167,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P291",
+   "start": 65168,
+   "end": 65302,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P292",
+   "start": 65303,
+   "end": 65416,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P293",
+   "start": 65417,
+   "end": 65573,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P294",
+   "start": 65574,
+   "end": 65680,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P295",
+   "start": 65681,
+   "end": 65769,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P296",
+   "start": 65770,
+   "end": 66063,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P297",
+   "start": 66064,
+   "end": 66208,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P298",
+   "start": 66209,
+   "end": 66425,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P299",
+   "start": 66426,
+   "end": 66594,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P300",
+   "start": 66595,
+   "end": 66737,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P301",
+   "start": 66738,
+   "end": 66906,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P302",
+   "start": 66907,
+   "end": 67212,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P303",
+   "start": 67213,
+   "end": 68044,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P304",
+   "start": 68045,
+   "end": 68086,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P305",
+   "start": 68087,
+   "end": 68207,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P306",
+   "start": 68208,
+   "end": 68287,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P307",
+   "start": 68288,
+   "end": 68874,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P308",
+   "start": 68875,
+   "end": 68924,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P309",
+   "start": 68925,
+   "end": 69398,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P310",
+   "start": 69399,
+   "end": 69569,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P311",
+   "start": 69570,
+   "end": 69925,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P312",
+   "start": 69927,
+   "end": 70043,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P313",
+   "start": 70045,
+   "end": 71541,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P314",
+   "start": 71542,
+   "end": 71725,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P315",
+   "start": 71726,
+   "end": 71766,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P316",
+   "start": 71768,
+   "end": 71963,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P317",
+   "start": 71964,
+   "end": 72097,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P318",
+   "start": 72098,
+   "end": 72282,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P319",
+   "start": 72283,
+   "end": 72470,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P320",
+   "start": 72471,
+   "end": 72557,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P321",
+   "start": 72558,
+   "end": 72805,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P322",
+   "start": 72806,
+   "end": 73038,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P323",
+   "start": 73039,
+   "end": 73428,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P324",
+   "start": 73429,
+   "end": 73714,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P325",
+   "start": 73715,
+   "end": 73842,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P326",
+   "start": 73844,
+   "end": 74562,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P327",
+   "start": 74563,
+   "end": 75062,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P328",
+   "start": 75063,
+   "end": 75361,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P329",
+   "start": 75362,
+   "end": 75597,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P330",
+   "start": 75598,
+   "end": 75976,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P331",
+   "start": 75977,
+   "end": 76069,
+   "labels": [],
+   "confidence": 0.82,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P332",
+   "start": 76070,
+   "end": 76592,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P333",
+   "start": 76593,
+   "end": 76950,
+   "labels": [
+    "Cap On Liability"
+   ],
+   "confidence": 0.65,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-LOAN-007-P334",
+   "start": 76954,
+   "end": 77196,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P335",
+   "start": 77197,
+   "end": 77556,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P336",
+   "start": 77557,
+   "end": 78236,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P337",
+   "start": 78237,
+   "end": 78926,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P338",
+   "start": 78927,
+   "end": 79606,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P339",
+   "start": 79607,
+   "end": 80469,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P340",
+   "start": 80470,
+   "end": 80708,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P341",
+   "start": 80709,
+   "end": 81680,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P342",
+   "start": 81681,
+   "end": 81930,
+   "labels": [],
+   "confidence": 0.82,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P343",
+   "start": 81931,
+   "end": 82067,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P344",
+   "start": 82068,
+   "end": 82527,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P345",
+   "start": 82528,
+   "end": 82757,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P346",
+   "start": 82758,
+   "end": 83315,
+   "labels": [
+    "Security deposit and refund"
+   ],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P347",
+   "start": 83316,
+   "end": 83536,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P348",
+   "start": 83537,
+   "end": 83758,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P349",
+   "start": 83759,
+   "end": 83979,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P350",
+   "start": 83980,
+   "end": 84050,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P351",
+   "start": 84051,
+   "end": 84372,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P352",
+   "start": 84373,
+   "end": 84712,
+   "labels": [],
+   "confidence": 0.82,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P353",
+   "start": 84713,
+   "end": 84879,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P354",
+   "start": 84880,
+   "end": 85130,
+   "labels": [
+    "Security deposit and refund"
+   ],
+   "confidence": 0.5,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-LOAN-007-P355",
+   "start": 85134,
+   "end": 85486,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P356",
+   "start": 85487,
+   "end": 85607,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P357",
+   "start": 85608,
+   "end": 85712,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P358",
+   "start": 85713,
+   "end": 85783,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P359",
+   "start": 85784,
+   "end": 85929,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P360",
+   "start": 85930,
+   "end": 85995,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LOAN-007-P361",
+   "start": 85997,
+   "end": 86043,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  }
+ ]
+}

@@ -1,0 +1,948 @@
+{
+ "contract_id": "IN-GOV-002",
+ "text_sha256": "2e3beec01a40b57f7cd9e8c40f4f117ce57622fc7417d25555f98fb049930045",
+ "text_length": 28157,
+ "records": [
+  {
+   "clause_id": "IN-GOV-002-P001",
+   "start": 0,
+   "end": 56,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P002",
+   "start": 58,
+   "end": 112,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P003",
+   "start": 114,
+   "end": 183,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P004",
+   "start": 185,
+   "end": 297,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P005",
+   "start": 299,
+   "end": 372,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P006",
+   "start": 374,
+   "end": 430,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P007",
+   "start": 432,
+   "end": 568,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P008",
+   "start": 570,
+   "end": 652,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P009",
+   "start": 654,
+   "end": 705,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P010",
+   "start": 706,
+   "end": 790,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P011",
+   "start": 791,
+   "end": 1364,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P012",
+   "start": 1365,
+   "end": 1567,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P013",
+   "start": 1568,
+   "end": 1621,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P014",
+   "start": 1622,
+   "end": 1664,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P015",
+   "start": 1665,
+   "end": 1740,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P016",
+   "start": 1741,
+   "end": 1801,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P017",
+   "start": 1802,
+   "end": 1909,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P018",
+   "start": 1910,
+   "end": 2207,
+   "labels": [],
+   "confidence": 0.8,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P019",
+   "start": 2208,
+   "end": 2330,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P020",
+   "start": 2331,
+   "end": 2706,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P021",
+   "start": 2707,
+   "end": 2758,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P022",
+   "start": 2759,
+   "end": 3072,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P023",
+   "start": 3074,
+   "end": 3801,
+   "labels": [
+    "Termination For Convenience"
+   ],
+   "confidence": 0.6,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-GOV-002-P024",
+   "start": 3802,
+   "end": 4004,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P025",
+   "start": 4005,
+   "end": 4078,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P026",
+   "start": 4079,
+   "end": 4540,
+   "labels": [
+    "Anti-Assignment"
+   ],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P027",
+   "start": 4566,
+   "end": 4906,
+   "labels": [
+    "Security deposit and refund"
+   ],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P028",
+   "start": 4907,
+   "end": 5374,
+   "labels": [
+    "Security deposit and refund"
+   ],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P029",
+   "start": 5375,
+   "end": 5503,
+   "labels": [
+    "Security deposit and refund"
+   ],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P030",
+   "start": 5504,
+   "end": 5562,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P031",
+   "start": 5563,
+   "end": 5753,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P032",
+   "start": 5754,
+   "end": 6262,
+   "labels": [],
+   "confidence": 0.82,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P033",
+   "start": 6264,
+   "end": 6319,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P034",
+   "start": 6320,
+   "end": 7314,
+   "labels": [],
+   "confidence": 0.6,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-GOV-002-P035",
+   "start": 7315,
+   "end": 7653,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P036",
+   "start": 7654,
+   "end": 7713,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P037",
+   "start": 7714,
+   "end": 7940,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P038",
+   "start": 7941,
+   "end": 8195,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P039",
+   "start": 8196,
+   "end": 8369,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P040",
+   "start": 8370,
+   "end": 8557,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P041",
+   "start": 8558,
+   "end": 8662,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P042",
+   "start": 8663,
+   "end": 8881,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P043",
+   "start": 8882,
+   "end": 9061,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P044",
+   "start": 9062,
+   "end": 9303,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P045",
+   "start": 9304,
+   "end": 9395,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P046",
+   "start": 9396,
+   "end": 9512,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P047",
+   "start": 9513,
+   "end": 9562,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P048",
+   "start": 9564,
+   "end": 9950,
+   "labels": [],
+   "confidence": 0.78,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P049",
+   "start": 9951,
+   "end": 10013,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P050",
+   "start": 10014,
+   "end": 10339,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P051",
+   "start": 10340,
+   "end": 10661,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P052",
+   "start": 10662,
+   "end": 10739,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P053",
+   "start": 10740,
+   "end": 10945,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P054",
+   "start": 10946,
+   "end": 11153,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P055",
+   "start": 11154,
+   "end": 12198,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P056",
+   "start": 12199,
+   "end": 12511,
+   "labels": [],
+   "confidence": 0.6,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-GOV-002-P057",
+   "start": 12512,
+   "end": 12605,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P058",
+   "start": 12606,
+   "end": 12729,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P059",
+   "start": 12730,
+   "end": 12840,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P060",
+   "start": 12841,
+   "end": 12971,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P061",
+   "start": 12972,
+   "end": 13129,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P062",
+   "start": 13130,
+   "end": 13546,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P063",
+   "start": 13547,
+   "end": 13998,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P064",
+   "start": 13999,
+   "end": 14057,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P065",
+   "start": 14058,
+   "end": 14489,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P066",
+   "start": 14490,
+   "end": 14619,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P067",
+   "start": 14620,
+   "end": 15444,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P068",
+   "start": 15445,
+   "end": 15936,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P069",
+   "start": 15937,
+   "end": 16254,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P070",
+   "start": 16256,
+   "end": 16504,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P071",
+   "start": 16505,
+   "end": 16640,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P072",
+   "start": 16641,
+   "end": 16801,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P073",
+   "start": 16831,
+   "end": 17129,
+   "labels": [
+    "Security deposit and refund"
+   ],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P074",
+   "start": 17130,
+   "end": 17529,
+   "labels": [
+    "Security deposit and refund"
+   ],
+   "confidence": 0.75,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P075",
+   "start": 17530,
+   "end": 17886,
+   "labels": [
+    "Security deposit and refund"
+   ],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P076",
+   "start": 17887,
+   "end": 18086,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P077",
+   "start": 18087,
+   "end": 18257,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P078",
+   "start": 18258,
+   "end": 18334,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P079",
+   "start": 18370,
+   "end": 18451,
+   "labels": [
+    "Governing Law",
+    "Indian governing law"
+   ],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P080",
+   "start": 18452,
+   "end": 18604,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-GOV-002-P081",
+   "start": 18626,
+   "end": 18868,
+   "labels": [
+    "Arbitration seat and jurisdiction"
+   ],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P082",
+   "start": 18869,
+   "end": 19316,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P083",
+   "start": 19337,
+   "end": 19491,
+   "labels": [
+    "Arbitration seat and jurisdiction"
+   ],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P084",
+   "start": 19493,
+   "end": 19785,
+   "labels": [
+    "Arbitration seat and jurisdiction"
+   ],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P085",
+   "start": 19786,
+   "end": 20051,
+   "labels": [
+    "Arbitration seat and jurisdiction"
+   ],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P086",
+   "start": 20052,
+   "end": 20139,
+   "labels": [
+    "Arbitration seat and jurisdiction"
+   ],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P087",
+   "start": 20140,
+   "end": 21012,
+   "labels": [
+    "Arbitration seat and jurisdiction"
+   ],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P088",
+   "start": 21013,
+   "end": 21232,
+   "labels": [
+    "Arbitration seat and jurisdiction"
+   ],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P089",
+   "start": 21233,
+   "end": 21373,
+   "labels": [
+    "Arbitration seat and jurisdiction"
+   ],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P090",
+   "start": 21374,
+   "end": 21476,
+   "labels": [
+    "Arbitration seat and jurisdiction"
+   ],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P091",
+   "start": 21477,
+   "end": 22196,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P092",
+   "start": 22197,
+   "end": 22469,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P093",
+   "start": 22470,
+   "end": 22567,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P094",
+   "start": 22568,
+   "end": 22760,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P095",
+   "start": 22762,
+   "end": 22870,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P096",
+   "start": 22871,
+   "end": 23151,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P097",
+   "start": 23152,
+   "end": 24574,
+   "labels": [],
+   "confidence": 0.7,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-GOV-002-P098",
+   "start": 24575,
+   "end": 24806,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P099",
+   "start": 24807,
+   "end": 25127,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P100",
+   "start": 25128,
+   "end": 25345,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P101",
+   "start": 25346,
+   "end": 25563,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P102",
+   "start": 25564,
+   "end": 25769,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P103",
+   "start": 25770,
+   "end": 25829,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P104",
+   "start": 25830,
+   "end": 26126,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P105",
+   "start": 26127,
+   "end": 26443,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P106",
+   "start": 26444,
+   "end": 26644,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P107",
+   "start": 26645,
+   "end": 26759,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P108",
+   "start": 26760,
+   "end": 26879,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P109",
+   "start": 26880,
+   "end": 27249,
+   "labels": [],
+   "confidence": 0.78,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-GOV-002-P110",
+   "start": 27250,
+   "end": 27619,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P111",
+   "start": 27620,
+   "end": 27750,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P112",
+   "start": 27751,
+   "end": 27849,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-GOV-002-P113",
+   "start": 27850,
+   "end": 28157,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  }
+ ]
+}

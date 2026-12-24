@@ -1,0 +1,606 @@
+{
+ "contract_id": "IN-LIC-001",
+ "text_sha256": "533c905c842b69de38f9ed34b6d18df6bef26b7188c0c866fe2e9d832ca91433",
+ "text_length": 14572,
+ "records": [
+  {
+   "clause_id": "IN-LIC-001-P001",
+   "start": 0,
+   "end": 49,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P002",
+   "start": 51,
+   "end": 92,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P003",
+   "start": 94,
+   "end": 139,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P004",
+   "start": 141,
+   "end": 688,
+   "labels": [
+    "Effective Date"
+   ],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P005",
+   "start": 690,
+   "end": 842,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P006",
+   "start": 844,
+   "end": 946,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P007",
+   "start": 948,
+   "end": 1102,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P008",
+   "start": 1104,
+   "end": 1367,
+   "labels": [
+    "License Grant"
+   ],
+   "confidence": 0.6,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-LIC-001-P009",
+   "start": 1369,
+   "end": 1609,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P010",
+   "start": 1611,
+   "end": 2060,
+   "labels": [
+    "License Grant"
+   ],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P011",
+   "start": 2179,
+   "end": 2366,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P012",
+   "start": 2367,
+   "end": 2497,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P013",
+   "start": 2498,
+   "end": 2709,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P014",
+   "start": 2710,
+   "end": 2855,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P015",
+   "start": 2856,
+   "end": 2923,
+   "labels": [],
+   "confidence": 0.65,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-LIC-001-P016",
+   "start": 2925,
+   "end": 3225,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P017",
+   "start": 3227,
+   "end": 3268,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P018",
+   "start": 3270,
+   "end": 4119,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P019",
+   "start": 4120,
+   "end": 4452,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P020",
+   "start": 4453,
+   "end": 4819,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P021",
+   "start": 4821,
+   "end": 5005,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P022",
+   "start": 5006,
+   "end": 5165,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P023",
+   "start": 5166,
+   "end": 5373,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P024",
+   "start": 5375,
+   "end": 5574,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P025",
+   "start": 5575,
+   "end": 5970,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P026",
+   "start": 5971,
+   "end": 6046,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P027",
+   "start": 6047,
+   "end": 6415,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P028",
+   "start": 6416,
+   "end": 6855,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P029",
+   "start": 6856,
+   "end": 7012,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P030",
+   "start": 7014,
+   "end": 7402,
+   "labels": [
+    "Audit Rights"
+   ],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P031",
+   "start": 7404,
+   "end": 7456,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P032",
+   "start": 7457,
+   "end": 7651,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P033",
+   "start": 7652,
+   "end": 7850,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P034",
+   "start": 7852,
+   "end": 7977,
+   "labels": [
+    "Effective Date",
+    "Expiration Date"
+   ],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P035",
+   "start": 7978,
+   "end": 8165,
+   "labels": [
+    "Renewal Term"
+   ],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P036",
+   "start": 8167,
+   "end": 8424,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P037",
+   "start": 8425,
+   "end": 8619,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P038",
+   "start": 8621,
+   "end": 8854,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P039",
+   "start": 8855,
+   "end": 9116,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P040",
+   "start": 9117,
+   "end": 9453,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P041",
+   "start": 9454,
+   "end": 9725,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P042",
+   "start": 9727,
+   "end": 9973,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P043",
+   "start": 9974,
+   "end": 10241,
+   "labels": [],
+   "confidence": 0.6,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-LIC-001-P044",
+   "start": 10243,
+   "end": 10283,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P045",
+   "start": 10284,
+   "end": 10426,
+   "labels": [
+    "Anti-Assignment"
+   ],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P046",
+   "start": 10427,
+   "end": 10513,
+   "labels": [
+    "Change Of Control",
+    "Anti-Assignment"
+   ],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P047",
+   "start": 10514,
+   "end": 10597,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P048",
+   "start": 10599,
+   "end": 10754,
+   "labels": [],
+   "confidence": 0.6,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-LIC-001-P049",
+   "start": 10755,
+   "end": 10910,
+   "labels": [
+    "Cap On Liability"
+   ],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P050",
+   "start": 10912,
+   "end": 10954,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P051",
+   "start": 10955,
+   "end": 11190,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P052",
+   "start": 11191,
+   "end": 11297,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P053",
+   "start": 11299,
+   "end": 11422,
+   "labels": [
+    "Governing Law",
+    "Indian governing law"
+   ],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P054",
+   "start": 11424,
+   "end": 11690,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P055",
+   "start": 11691,
+   "end": 11898,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P056",
+   "start": 11899,
+   "end": 12429,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P057",
+   "start": 12430,
+   "end": 12746,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P058",
+   "start": 12748,
+   "end": 13028,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P059",
+   "start": 13030,
+   "end": 13196,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P060",
+   "start": 13198,
+   "end": 13571,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P061",
+   "start": 13573,
+   "end": 13868,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P062",
+   "start": 13870,
+   "end": 13918,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P063",
+   "start": 13920,
+   "end": 14055,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P064",
+   "start": 14057,
+   "end": 14098,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P065",
+   "start": 14100,
+   "end": 14142,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P066",
+   "start": 14144,
+   "end": 14212,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P067",
+   "start": 14214,
+   "end": 14264,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P068",
+   "start": 14266,
+   "end": 14306,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P069",
+   "start": 14308,
+   "end": 14366,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P070",
+   "start": 14368,
+   "end": 14467,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P071",
+   "start": 14468,
+   "end": 14568,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LIC-001-P072",
+   "start": 14570,
+   "end": 14572,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  }
+ ]
+}

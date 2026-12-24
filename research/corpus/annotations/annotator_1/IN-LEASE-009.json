@@ -1,0 +1,1657 @@
+{
+ "contract_id": "IN-LEASE-009",
+ "text_sha256": "4cd184defaa1d677a18c66bf75dfc46d3b3ce12c4619fee64599ac55cb241f80",
+ "text_length": 41073,
+ "records": [
+  {
+   "clause_id": "IN-LEASE-009-P001",
+   "start": 0,
+   "end": 49,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P002",
+   "start": 51,
+   "end": 109,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P003",
+   "start": 111,
+   "end": 169,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P004",
+   "start": 171,
+   "end": 213,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P005",
+   "start": 215,
+   "end": 262,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P006",
+   "start": 264,
+   "end": 308,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P007",
+   "start": 310,
+   "end": 361,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P008",
+   "start": 363,
+   "end": 404,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P009",
+   "start": 406,
+   "end": 464,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P010",
+   "start": 466,
+   "end": 519,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P011",
+   "start": 521,
+   "end": 567,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P012",
+   "start": 569,
+   "end": 615,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P013",
+   "start": 617,
+   "end": 667,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P014",
+   "start": 681,
+   "end": 777,
+   "labels": [
+    "Effective Date"
+   ],
+   "confidence": 0.8,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P015",
+   "start": 779,
+   "end": 1158,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P016",
+   "start": 1160,
+   "end": 1547,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P017",
+   "start": 1549,
+   "end": 1666,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P018",
+   "start": 1668,
+   "end": 2370,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P019",
+   "start": 2372,
+   "end": 2557,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P020",
+   "start": 2558,
+   "end": 2662,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P021",
+   "start": 2664,
+   "end": 2715,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P022",
+   "start": 2717,
+   "end": 2766,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P023",
+   "start": 2768,
+   "end": 2875,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P024",
+   "start": 2877,
+   "end": 2999,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P025",
+   "start": 3001,
+   "end": 3154,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P026",
+   "start": 3156,
+   "end": 3265,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P027",
+   "start": 3267,
+   "end": 3318,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P028",
+   "start": 3320,
+   "end": 3521,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P029",
+   "start": 3523,
+   "end": 3694,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P030",
+   "start": 3701,
+   "end": 3838,
+   "labels": [
+    "Effective Date"
+   ],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P031",
+   "start": 3840,
+   "end": 4087,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P032",
+   "start": 4093,
+   "end": 4332,
+   "labels": [
+    "Security deposit and refund"
+   ],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P033",
+   "start": 4334,
+   "end": 4409,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P034",
+   "start": 4411,
+   "end": 4590,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P035",
+   "start": 4592,
+   "end": 4849,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P036",
+   "start": 4851,
+   "end": 4948,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P037",
+   "start": 4950,
+   "end": 5065,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P038",
+   "start": 5067,
+   "end": 5137,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P039",
+   "start": 5139,
+   "end": 5228,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P040",
+   "start": 5230,
+   "end": 5538,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P041",
+   "start": 5540,
+   "end": 5717,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P042",
+   "start": 5719,
+   "end": 6103,
+   "labels": [],
+   "confidence": 0.72,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-LEASE-009-P043",
+   "start": 6127,
+   "end": 6339,
+   "labels": [
+    "Expiration Date"
+   ],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P044",
+   "start": 6368,
+   "end": 6633,
+   "labels": [
+    "Renewal Term"
+   ],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P045",
+   "start": 6634,
+   "end": 6829,
+   "labels": [
+    "Renewal Term"
+   ],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P046",
+   "start": 6834,
+   "end": 7174,
+   "labels": [
+    "Stamp duty and registration",
+    "Renewal Term"
+   ],
+   "confidence": 0.75,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-LEASE-009-P047",
+   "start": 7175,
+   "end": 7414,
+   "labels": [
+    "Renewal Term"
+   ],
+   "confidence": 0.6,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-LEASE-009-P048",
+   "start": 7416,
+   "end": 7470,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P049",
+   "start": 7472,
+   "end": 7736,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P050",
+   "start": 7737,
+   "end": 7847,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P051",
+   "start": 7848,
+   "end": 8053,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P052",
+   "start": 8055,
+   "end": 8382,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P053",
+   "start": 8384,
+   "end": 8641,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P054",
+   "start": 8642,
+   "end": 8767,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P055",
+   "start": 8769,
+   "end": 8950,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P056",
+   "start": 8951,
+   "end": 9072,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P057",
+   "start": 9073,
+   "end": 9408,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P058",
+   "start": 9410,
+   "end": 9706,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P059",
+   "start": 9707,
+   "end": 10035,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P060",
+   "start": 10061,
+   "end": 10309,
+   "labels": [
+    "Security deposit and refund"
+   ],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P061",
+   "start": 10310,
+   "end": 10396,
+   "labels": [
+    "Security deposit and refund"
+   ],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P062",
+   "start": 10401,
+   "end": 10597,
+   "labels": [
+    "Security deposit and refund"
+   ],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P063",
+   "start": 10598,
+   "end": 10879,
+   "labels": [
+    "Security deposit and refund"
+   ],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P064",
+   "start": 10887,
+   "end": 11217,
+   "labels": [
+    "Security deposit and refund"
+   ],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P065",
+   "start": 11222,
+   "end": 11494,
+   "labels": [
+    "Security deposit and refund"
+   ],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P066",
+   "start": 11495,
+   "end": 11825,
+   "labels": [
+    "Security deposit and refund"
+   ],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P067",
+   "start": 11827,
+   "end": 12154,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P068",
+   "start": 12156,
+   "end": 12395,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P069",
+   "start": 12397,
+   "end": 12578,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P070",
+   "start": 12579,
+   "end": 12788,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P071",
+   "start": 12790,
+   "end": 12893,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P072",
+   "start": 12894,
+   "end": 13055,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P073",
+   "start": 13056,
+   "end": 13351,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P074",
+   "start": 13368,
+   "end": 13556,
+   "labels": [
+    "Audit Rights"
+   ],
+   "confidence": 0.55,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-LEASE-009-P075",
+   "start": 13558,
+   "end": 13602,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P076",
+   "start": 13604,
+   "end": 13678,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P077",
+   "start": 13680,
+   "end": 13828,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P078",
+   "start": 13830,
+   "end": 14067,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P079",
+   "start": 14069,
+   "end": 14318,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P080",
+   "start": 14320,
+   "end": 14586,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P081",
+   "start": 14588,
+   "end": 15105,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P082",
+   "start": 15107,
+   "end": 15583,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P083",
+   "start": 15585,
+   "end": 15723,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P084",
+   "start": 15725,
+   "end": 16675,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P085",
+   "start": 16676,
+   "end": 16904,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P086",
+   "start": 16906,
+   "end": 17309,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P087",
+   "start": 17311,
+   "end": 17749,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P088",
+   "start": 17751,
+   "end": 17916,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P089",
+   "start": 17917,
+   "end": 18069,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P090",
+   "start": 18070,
+   "end": 18315,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P091",
+   "start": 18317,
+   "end": 18685,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P092",
+   "start": 18687,
+   "end": 18864,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P093",
+   "start": 18866,
+   "end": 19235,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P094",
+   "start": 19236,
+   "end": 19764,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P095",
+   "start": 19766,
+   "end": 19988,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P096",
+   "start": 19995,
+   "end": 20311,
+   "labels": [
+    "Insurance"
+   ],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P097",
+   "start": 20313,
+   "end": 20526,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P098",
+   "start": 20527,
+   "end": 20640,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P099",
+   "start": 20642,
+   "end": 20705,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P100",
+   "start": 20707,
+   "end": 20813,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P101",
+   "start": 20814,
+   "end": 21155,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P102",
+   "start": 21157,
+   "end": 21400,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P103",
+   "start": 21402,
+   "end": 21701,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P104",
+   "start": 21703,
+   "end": 22002,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P105",
+   "start": 22003,
+   "end": 22120,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P106",
+   "start": 22126,
+   "end": 22459,
+   "labels": [
+    "Security deposit and refund"
+   ],
+   "confidence": 0.7,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-LEASE-009-P107",
+   "start": 22461,
+   "end": 22649,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P108",
+   "start": 22650,
+   "end": 22983,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P109",
+   "start": 22984,
+   "end": 23454,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P110",
+   "start": 23466,
+   "end": 23790,
+   "labels": [
+    "Security deposit and refund"
+   ],
+   "confidence": 0.75,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P111",
+   "start": 23792,
+   "end": 23884,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P112",
+   "start": 23886,
+   "end": 23984,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P113",
+   "start": 23986,
+   "end": 24104,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P114",
+   "start": 24106,
+   "end": 24352,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P115",
+   "start": 24354,
+   "end": 24575,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P116",
+   "start": 24577,
+   "end": 24710,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P117",
+   "start": 24712,
+   "end": 24898,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P118",
+   "start": 24900,
+   "end": 25075,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P119",
+   "start": 25077,
+   "end": 25443,
+   "labels": [],
+   "confidence": 0.75,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P120",
+   "start": 25445,
+   "end": 25712,
+   "labels": [],
+   "confidence": 0.6,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-LEASE-009-P121",
+   "start": 25714,
+   "end": 26258,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P122",
+   "start": 26260,
+   "end": 26641,
+   "labels": [],
+   "confidence": 0.65,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-LEASE-009-P123",
+   "start": 26642,
+   "end": 26972,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P124",
+   "start": 26973,
+   "end": 27089,
+   "labels": [
+    "Stamp duty and registration"
+   ],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P125",
+   "start": 27091,
+   "end": 27282,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P126",
+   "start": 27283,
+   "end": 27532,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P127",
+   "start": 27533,
+   "end": 27811,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P128",
+   "start": 27812,
+   "end": 27924,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P129",
+   "start": 27926,
+   "end": 27997,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P130",
+   "start": 27999,
+   "end": 28150,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P131",
+   "start": 28152,
+   "end": 28253,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P132",
+   "start": 28254,
+   "end": 28361,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P133",
+   "start": 28363,
+   "end": 28492,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P134",
+   "start": 28493,
+   "end": 28760,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P135",
+   "start": 28761,
+   "end": 28842,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P136",
+   "start": 28844,
+   "end": 28908,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P137",
+   "start": 28910,
+   "end": 29252,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P138",
+   "start": 29254,
+   "end": 29516,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P139",
+   "start": 29518,
+   "end": 29656,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P140",
+   "start": 29658,
+   "end": 29792,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P141",
+   "start": 29793,
+   "end": 29895,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P142",
+   "start": 29926,
+   "end": 30428,
+   "labels": [
+    "Cap On Liability"
+   ],
+   "confidence": 0.6,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-LEASE-009-P143",
+   "start": 30461,
+   "end": 30594,
+   "labels": [
+    "Anti-Assignment"
+   ],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P144",
+   "start": 30603,
+   "end": 30852,
+   "labels": [
+    "Anti-Assignment"
+   ],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P145",
+   "start": 30854,
+   "end": 31239,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P146",
+   "start": 31241,
+   "end": 31308,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P147",
+   "start": 31309,
+   "end": 31476,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P148",
+   "start": 31477,
+   "end": 31549,
+   "labels": [
+    "Anti-Assignment"
+   ],
+   "confidence": 0.6,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-LEASE-009-P149",
+   "start": 31550,
+   "end": 31710,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P150",
+   "start": 31712,
+   "end": 32094,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P151",
+   "start": 32115,
+   "end": 32413,
+   "labels": [
+    "Security deposit and refund"
+   ],
+   "confidence": 0.65,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-LEASE-009-P152",
+   "start": 32414,
+   "end": 32575,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P153",
+   "start": 32577,
+   "end": 32619,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P154",
+   "start": 32639,
+   "end": 32840,
+   "labels": [
+    "Lock-in period"
+   ],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P155",
+   "start": 32841,
+   "end": 32933,
+   "labels": [
+    "Lock-in period"
+   ],
+   "confidence": 0.65,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-LEASE-009-P156",
+   "start": 32939,
+   "end": 33639,
+   "labels": [
+    "Lock-in period",
+    "Security deposit and refund"
+   ],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P157",
+   "start": 33640,
+   "end": 33797,
+   "labels": [
+    "Lock-in period"
+   ],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P158",
+   "start": 33818,
+   "end": 34081,
+   "labels": [
+    "Termination For Convenience",
+    "Notice period"
+   ],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P159",
+   "start": 34083,
+   "end": 34309,
+   "labels": [],
+   "confidence": 0.8,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P160",
+   "start": 34311,
+   "end": 34461,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P161",
+   "start": 34463,
+   "end": 34635,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P162",
+   "start": 34637,
+   "end": 34945,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P163",
+   "start": 34947,
+   "end": 35524,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P164",
+   "start": 35526,
+   "end": 35574,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P165",
+   "start": 35576,
+   "end": 35617,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P166",
+   "start": 35619,
+   "end": 35666,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P167",
+   "start": 35668,
+   "end": 35718,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P168",
+   "start": 35720,
+   "end": 35765,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P169",
+   "start": 35767,
+   "end": 35970,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P170",
+   "start": 35971,
+   "end": 36112,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P171",
+   "start": 36114,
+   "end": 37186,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P172",
+   "start": 37187,
+   "end": 37358,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P173",
+   "start": 37359,
+   "end": 37739,
+   "labels": [
+    "Security deposit and refund"
+   ],
+   "confidence": 0.8,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P174",
+   "start": 37740,
+   "end": 38079,
+   "labels": [
+    "Security deposit and refund"
+   ],
+   "confidence": 0.65,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-LEASE-009-P175",
+   "start": 38085,
+   "end": 38382,
+   "labels": [
+    "Security deposit and refund"
+   ],
+   "confidence": 0.65,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-LEASE-009-P176",
+   "start": 38383,
+   "end": 38745,
+   "labels": [
+    "Security deposit and refund"
+   ],
+   "confidence": 0.55,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-LEASE-009-P177",
+   "start": 38750,
+   "end": 38845,
+   "labels": [
+    "Stamp duty and registration"
+   ],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P178",
+   "start": 38846,
+   "end": 39030,
+   "labels": [
+    "Stamp duty and registration"
+   ],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P179",
+   "start": 39031,
+   "end": 39106,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P180",
+   "start": 39111,
+   "end": 39378,
+   "labels": [
+    "Arbitration seat and jurisdiction"
+   ],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P181",
+   "start": 39379,
+   "end": 39513,
+   "labels": [
+    "Arbitration seat and jurisdiction"
+   ],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P182",
+   "start": 39514,
+   "end": 39637,
+   "labels": [
+    "Arbitration seat and jurisdiction"
+   ],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P183",
+   "start": 39638,
+   "end": 39708,
+   "labels": [
+    "Arbitration seat and jurisdiction"
+   ],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P184",
+   "start": 39709,
+   "end": 39819,
+   "labels": [
+    "Arbitration seat and jurisdiction"
+   ],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P185",
+   "start": 39824,
+   "end": 39924,
+   "labels": [
+    "Governing Law",
+    "Indian governing law"
+   ],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P186",
+   "start": 39925,
+   "end": 40104,
+   "labels": [
+    "Arbitration seat and jurisdiction"
+   ],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P187",
+   "start": 40106,
+   "end": 40471,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P188",
+   "start": 40473,
+   "end": 40578,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P189",
+   "start": 40580,
+   "end": 40695,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P190",
+   "start": 40697,
+   "end": 40746,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P191",
+   "start": 40748,
+   "end": 40843,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P192",
+   "start": 40845,
+   "end": 40900,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P193",
+   "start": 40902,
+   "end": 41003,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P194",
+   "start": 41005,
+   "end": 41048,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-LEASE-009-P195",
+   "start": 41050,
+   "end": 41073,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  }
+ ]
+}
