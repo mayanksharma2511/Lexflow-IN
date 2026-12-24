@@ -62,8 +62,13 @@ labelling plan of 22 Dec 2026.
   Mayank and Pranshu on 25 Dec 2026, using `annotation_guide.md` v1.1. A disagreement is a clause x clause type that
   only one annotator gave: 46 of them, in 45 clauses (recorded run
   `research/results/annotation-disagreements/2026-12-24T140006`). Each got one decision, yes or no, in
-  `raw/annotations/adjudication/decisions.csv` (SHA-256
+  `raw/annotations/adjudication/decisions.csv` (git-ignored; SHA-256
   `3efa9be5de894f8a250d257e5c564cb764ccf0c9d0b94633ebcb6a1aff5a2b50`): 21 yes and 25 no.
+- The committed copy is `annotations/adjudication/decisions_2026-12-25.csv` (SHA-256
+  `4fb06eaf05a2e21f190fb5616aacc8a446aa81b772fb1fdd91a19a497d31590b`), with the columns n, contract_id, clause_id,
+  type, annotator_1, annotator_2, decision, decided_by and note. The `recommended` and `reason` columns of the raw file
+  are left out, because a reason quoted contract text; the decisions are the same, and the adjudicated dataset built
+  from the copy is identical.
 - The 277 clauses that were only marked ambiguous, with no type difference between the annotators, were **not
   adjudicated**. In the adjudicated dataset they keep the answer both annotators gave, and they remain flagged as
   ambiguous.
@@ -116,14 +121,14 @@ a shared type actually occurs in Indian contracts is not known until contracts a
 
 ## Label Studio
 
-Used for adjudication by Mayank and Pranshu: one local Label Studio on Mayank's laptop (http://localhost:8080,
-reachable from that laptop only, set up 22 Dec 2026), each with their own account, with `label_studio_config.xml` in
-both projects:
+Kept for possible later review; the 25 Dec 2026 adjudication was recorded in decisions.csv. One local Label Studio
+on Mayank's laptop (http://localhost:8080, reachable from that laptop only, set up 22 Dec 2026), with one account each
+for Mayank and Pranshu and `label_studio_config.xml` in both projects:
 
 | Project | Used by |
 |---|---|
-| InContract v0.1 - Mayank | Mayank (adjudication) |
-| InContract v0.1 - Pranshu | Pranshu (adjudication) |
+| InContract v0.1 - Mayank | Mayank |
+| InContract v0.1 - Pranshu | Pranshu |
 
 Import only contracts with `anonymised = yes` in `sources.csv`. If a project's config is changed, change this file
 first and paste the same version into both projects. Import tasks as JSON, with the anonymised text only:
