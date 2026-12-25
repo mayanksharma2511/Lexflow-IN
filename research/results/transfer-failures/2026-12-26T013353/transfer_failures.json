@@ -1,0 +1,793 @@
+{
+ "model_sha256": "8efdf01d4ed732fa0013b7624f7ab7ad43c0786e84bdb2259487180f82afa9b2",
+ "labels": "adjudicated",
+ "close": 0.1,
+ "input_sha256": {
+  "IN-DEB-001.json": "92b182349e58d3b0a298d607d0977220d7f6106c341af6f3f1837e24ccb1f982",
+  "IN-EMP-001.json": "7c56c41f33890a66d5929c9efd2ae36abf52826a8e80f2a11a8ec39dab258886",
+  "IN-GOV-001.json": "2c8f42ef743d6b3f6a3b8f56623584afd4dd5d76d4a87b333c54369080200ccc",
+  "IN-GOV-002.json": "337bc497e14e3cfc6366c2180f2a3c895dc59d48cb783e917e417ad0207b0fb8",
+  "IN-GOV-003.json": "36cf0c5fc94564b468f595e0f0d8b54c9530505dc9fa0342559e2e6e1956e0ac",
+  "IN-LEASE-001.json": "0fd16e313876e71664f0d9cb3407dc1367a93e11f6424d729b2fe8a89a2eefec",
+  "IN-LEASE-002.json": "83820783d436907930131f37e0f7dc2569cded6efeb3f0e3dd19305bd934b8a4",
+  "IN-LEASE-009.json": "e08f4e933f820f1d206cb2b01bafc70d0769c759a8385a4db244a08bec62b3eb",
+  "IN-LEASE-011.json": "3463f8d4ef618ea42b25c9e2f3856b88cc6f05663993e9c750084533c99498f1",
+  "IN-LEASE-012.json": "0379e21cf4830b3887d3f786ddc3ecfeb90a812089f0d3dcdd287ea048189466",
+  "IN-LEASE-013.json": "dfd5fcdd847516529c7608b70b1deaef00603197ed10062a04a2e556860d04e2",
+  "IN-LEASE-014.json": "4a1579220883ab84e08556244b8cafcde9adc7dd36f836ab09a2f3f33c5be443",
+  "IN-LEASE-015.json": "e309e609d8e1fad856835c314d31f6c6dcfb5ec193483b135a731ac1185872d0",
+  "IN-LEASE-016.json": "eb753ab7b64fe030ccf5c11bb3b3a1c805b93ffdebe11953d5d13ad7eff20ec3",
+  "IN-LIC-001.json": "988ee39ba3c287406b204effb4104707d455f294689120c26acba6d7a0ec7b0c",
+  "IN-LOAN-007.json": "05b181a9cc2fd3cd107b92307202cc13648d8ed48e365bf87f7b4d8f99c23ddc",
+  "IN-SERV-001.json": "c135d7010d19b4467a99d31d5ef63fcb1a3f9226a574cfd92459c0a23a783767",
+  "IN-SERV-002.json": "165d0da58a7b01e7ec9fd44b1c109cc7346732e740c17684677d143c3e2964ea",
+  "IN-SERV-004.json": "459ddf801b661e6e1384f0ed3d8cfadff3923786c94fc6c62bfe26494a6bdfce",
+  "IN-SERV-005.json": "08c2c12d9d3b955f3d68da61316037af9d9fe719443a8279bb051b6df075fbd2",
+  "IN-SHA-001.json": "b45decf7aa085c638d44a692375768529b27faf9eecfd0bfe0f289e11d5efcd1",
+  "IN-SUP-001.json": "b65e8c998145214b374bdfb0d00b00deeda438208d676ad69d1ee66a67710fdb",
+  "IN-SUP-002.json": "a214d8f6570ffd5cbd10ccfb9ace0f16dd89790e464ec0323cfbe5cb80384777"
+ },
+ "types": {
+  "Exclusivity": {
+   "threshold": 0.8,
+   "top_k": 2,
+   "contracts": [
+    {
+     "contract_id": "IN-EMP-001",
+     "labelled_clauses": [
+      {
+       "clause_id": "IN-EMP-001-P104",
+       "start": 16504,
+       "end": 16759
+      }
+     ],
+     "found": false,
+     "best": {
+      "score": 0.2612352100114714,
+      "start": 19086,
+      "end": 19225
+     },
+     "best_on_labelled_clause": {
+      "score": 0.02537112113028094,
+      "start": 16504,
+      "end": 16759
+     },
+     "passages_over_threshold": 0
+    },
+    {
+     "contract_id": "IN-SERV-004",
+     "labelled_clauses": [
+      {
+       "clause_id": "IN-SERV-004-P011",
+       "start": 1926,
+       "end": 2172
+      }
+     ],
+     "found": false,
+     "best": {
+      "score": 0.23279938818401563,
+      "start": 2376,
+      "end": 2767
+     },
+     "best_on_labelled_clause": {
+      "score": 0.05191884766830242,
+      "start": 1926,
+      "end": 2172
+     },
+     "passages_over_threshold": 0
+    },
+    {
+     "contract_id": "IN-SERV-005",
+     "labelled_clauses": [
+      {
+       "clause_id": "IN-SERV-005-P125",
+       "start": 30358,
+       "end": 30575
+      }
+     ],
+     "found": false,
+     "best": {
+      "score": 0.7384267580848833,
+      "start": 30358,
+      "end": 30575
+     },
+     "best_on_labelled_clause": {
+      "score": 0.7384267580848833,
+      "start": 30358,
+      "end": 30575
+     },
+     "passages_over_threshold": 0
+    },
+    {
+     "contract_id": "IN-SHA-001",
+     "labelled_clauses": [
+      {
+       "clause_id": "IN-SHA-001-P121",
+       "start": 20816,
+       "end": 21231
+      },
+      {
+       "clause_id": "IN-SHA-001-P123",
+       "start": 21508,
+       "end": 22145
+      },
+      {
+       "clause_id": "IN-SHA-001-P254",
+       "start": 46872,
+       "end": 47177
+      },
+      {
+       "clause_id": "IN-SHA-001-P257",
+       "start": 48332,
+       "end": 48562
+      }
+     ],
+     "found": false,
+     "best": {
+      "score": 0.5313255179820405,
+      "start": 16491,
+      "end": 16627
+     },
+     "best_on_labelled_clause": {
+      "score": 0.22801843352746806,
+      "start": 48332,
+      "end": 48562
+     },
+     "passages_over_threshold": 0
+    },
+    {
+     "contract_id": "IN-SUP-001",
+     "labelled_clauses": [
+      {
+       "clause_id": "IN-SUP-001-P185",
+       "start": 36243,
+       "end": 36406
+      },
+      {
+       "clause_id": "IN-SUP-001-P186",
+       "start": 36408,
+       "end": 36542
+      }
+     ],
+     "found": false,
+     "best": {
+      "score": 0.4642419459219709,
+      "start": 10327,
+      "end": 10595
+     },
+     "best_on_labelled_clause": {
+      "score": 0.4244067941460282,
+      "start": 36243,
+      "end": 36406
+     },
+     "passages_over_threshold": 0
+    }
+   ],
+   "summary": {
+    "contracts_with_label": 5,
+    "found": 0,
+    "missed": 5,
+    "missed_close": 1,
+    "missed_close_on_labelled_clause": 1,
+    "missed_with_a_passage_over_threshold": 0
+   }
+  },
+  "Cap On Liability": {
+   "threshold": 0.9,
+   "top_k": 2,
+   "contracts": [
+    {
+     "contract_id": "IN-GOV-001",
+     "labelled_clauses": [
+      {
+       "clause_id": "IN-GOV-001-P039",
+       "start": 9477,
+       "end": 9813
+      },
+      {
+       "clause_id": "IN-GOV-001-P056",
+       "start": 13117,
+       "end": 13455
+      }
+     ],
+     "found": false,
+     "best": {
+      "score": 0.4661079527583825,
+      "start": 16156,
+      "end": 16426
+     },
+     "best_on_labelled_clause": {
+      "score": 0.14032210173907259,
+      "start": 13117,
+      "end": 13455
+     },
+     "passages_over_threshold": 0
+    },
+    {
+     "contract_id": "IN-LEASE-001",
+     "labelled_clauses": [
+      {
+       "clause_id": "IN-LEASE-001-P154",
+       "start": 30119,
+       "end": 30473
+      }
+     ],
+     "found": true,
+     "best": {
+      "score": 0.9999163349138577,
+      "start": 30119,
+      "end": 30473
+     },
+     "best_on_labelled_clause": {
+      "score": 0.9999163349138577,
+      "start": 30119,
+      "end": 30473
+     },
+     "passages_over_threshold": 1
+    },
+    {
+     "contract_id": "IN-LEASE-002",
+     "labelled_clauses": [
+      {
+       "clause_id": "IN-LEASE-002-P244",
+       "start": 42408,
+       "end": 42761
+      }
+     ],
+     "found": true,
+     "best": {
+      "score": 0.9999163349138577,
+      "start": 42408,
+      "end": 42761
+     },
+     "best_on_labelled_clause": {
+      "score": 0.9999163349138577,
+      "start": 42408,
+      "end": 42761
+     },
+     "passages_over_threshold": 1
+    },
+    {
+     "contract_id": "IN-LEASE-009",
+     "labelled_clauses": [
+      {
+       "clause_id": "IN-LEASE-009-P142",
+       "start": 29897,
+       "end": 30428
+      }
+     ],
+     "found": true,
+     "best": {
+      "score": 0.9990389561865117,
+      "start": 29897,
+      "end": 30428
+     },
+     "best_on_labelled_clause": {
+      "score": 0.9990389561865117,
+      "start": 29897,
+      "end": 30428
+     },
+     "passages_over_threshold": 1
+    },
+    {
+     "contract_id": "IN-LEASE-011",
+     "labelled_clauses": [
+      {
+       "clause_id": "IN-LEASE-011-P090",
+       "start": 17553,
+       "end": 17664
+      }
+     ],
+     "found": false,
+     "best": {
+      "score": 0.8012863383139399,
+      "start": 17553,
+      "end": 17664
+     },
+     "best_on_labelled_clause": {
+      "score": 0.8012863383139399,
+      "start": 17553,
+      "end": 17664
+     },
+     "passages_over_threshold": 0
+    },
+    {
+     "contract_id": "IN-LEASE-014",
+     "labelled_clauses": [
+      {
+       "clause_id": "IN-LEASE-014-P070",
+       "start": 16747,
+       "end": 17440
+      },
+      {
+       "clause_id": "IN-LEASE-014-P071",
+       "start": 17442,
+       "end": 17778
+      }
+     ],
+     "found": false,
+     "best": {
+      "score": 0.5894061465421097,
+      "start": 13397,
+      "end": 13577
+     },
+     "best_on_labelled_clause": {
+      "score": 0.171402865141219,
+      "start": 17442,
+      "end": 17778
+     },
+     "passages_over_threshold": 0
+    },
+    {
+     "contract_id": "IN-LIC-001",
+     "labelled_clauses": [
+      {
+       "clause_id": "IN-LIC-001-P049",
+       "start": 10755,
+       "end": 10910
+      }
+     ],
+     "found": false,
+     "best": {
+      "score": 0.9999758778522914,
+      "start": 9974,
+      "end": 10241
+     },
+     "best_on_labelled_clause": {
+      "score": 0.9096160081719108,
+      "start": 10755,
+      "end": 10910
+     },
+     "passages_over_threshold": 3
+    },
+    {
+     "contract_id": "IN-LOAN-007",
+     "labelled_clauses": [
+      {
+       "clause_id": "IN-LOAN-007-P333",
+       "start": 76593,
+       "end": 76953
+      }
+     ],
+     "found": false,
+     "best": {
+      "score": 0.25362223225284286,
+      "start": 44860,
+      "end": 44938
+     },
+     "best_on_labelled_clause": {
+      "score": 0.24837497334936146,
+      "start": 76593,
+      "end": 76953
+     },
+     "passages_over_threshold": 0
+    },
+    {
+     "contract_id": "IN-SERV-001",
+     "labelled_clauses": [
+      {
+       "clause_id": "IN-SERV-001-P165",
+       "start": 28450,
+       "end": 28758
+      }
+     ],
+     "found": true,
+     "best": {
+      "score": 0.9495869895679725,
+      "start": 28450,
+      "end": 28758
+     },
+     "best_on_labelled_clause": {
+      "score": 0.9495869895679725,
+      "start": 28450,
+      "end": 28758
+     },
+     "passages_over_threshold": 1
+    },
+    {
+     "contract_id": "IN-SERV-002",
+     "labelled_clauses": [
+      {
+       "clause_id": "IN-SERV-002-P247",
+       "start": 37541,
+       "end": 38018
+      },
+      {
+       "clause_id": "IN-SERV-002-P248",
+       "start": 38020,
+       "end": 38181
+      },
+      {
+       "clause_id": "IN-SERV-002-P249",
+       "start": 38183,
+       "end": 38890
+      },
+      {
+       "clause_id": "IN-SERV-002-P256",
+       "start": 39756,
+       "end": 40372
+      }
+     ],
+     "found": true,
+     "best": {
+      "score": 0.9999987493116306,
+      "start": 38183,
+      "end": 38890
+     },
+     "best_on_labelled_clause": {
+      "score": 0.9999987493116306,
+      "start": 38183,
+      "end": 38890
+     },
+     "passages_over_threshold": 5
+    },
+    {
+     "contract_id": "IN-SUP-002",
+     "labelled_clauses": [
+      {
+       "clause_id": "IN-SUP-002-P039",
+       "start": 5439,
+       "end": 5736
+      },
+      {
+       "clause_id": "IN-SUP-002-P040",
+       "start": 5737,
+       "end": 5859
+      },
+      {
+       "clause_id": "IN-SUP-002-P051",
+       "start": 9128,
+       "end": 9479
+      }
+     ],
+     "found": true,
+     "best": {
+      "score": 0.9992572660448198,
+      "start": 9128,
+      "end": 9479
+     },
+     "best_on_labelled_clause": {
+      "score": 0.9992572660448198,
+      "start": 9128,
+      "end": 9479
+     },
+     "passages_over_threshold": 1
+    }
+   ],
+   "summary": {
+    "contracts_with_label": 11,
+    "found": 6,
+    "missed": 5,
+    "missed_close": 1,
+    "missed_close_on_labelled_clause": 1,
+    "missed_with_a_passage_over_threshold": 1
+   }
+  },
+  "Insurance": {
+   "threshold": 0.9,
+   "top_k": 1,
+   "contracts": [
+    {
+     "contract_id": "IN-DEB-001",
+     "labelled_clauses": [
+      {
+       "clause_id": "IN-DEB-001-P052",
+       "start": 7333,
+       "end": 7471
+      }
+     ],
+     "found": false,
+     "best": {
+      "score": 0.4810425199562702,
+      "start": 7333,
+      "end": 7471
+     },
+     "best_on_labelled_clause": {
+      "score": 0.4810425199562702,
+      "start": 7333,
+      "end": 7471
+     },
+     "passages_over_threshold": 0
+    },
+    {
+     "contract_id": "IN-EMP-001",
+     "labelled_clauses": [
+      {
+       "clause_id": "IN-EMP-001-P033",
+       "start": 3751,
+       "end": 4049
+      },
+      {
+       "clause_id": "IN-EMP-001-P034",
+       "start": 4051,
+       "end": 4310
+      }
+     ],
+     "found": false,
+     "best": {
+      "score": 0.9794223126589106,
+      "start": 3666,
+      "end": 3750
+     },
+     "best_on_labelled_clause": {
+      "score": 0.8028385159165676,
+      "start": 4051,
+      "end": 4310
+     },
+     "passages_over_threshold": 1
+    },
+    {
+     "contract_id": "IN-GOV-003",
+     "labelled_clauses": [
+      {
+       "clause_id": "IN-GOV-003-P051",
+       "start": 13102,
+       "end": 13356
+      },
+      {
+       "clause_id": "IN-GOV-003-P052",
+       "start": 13357,
+       "end": 13563
+      },
+      {
+       "clause_id": "IN-GOV-003-P054",
+       "start": 13660,
+       "end": 13937
+      }
+     ],
+     "found": false,
+     "best": {
+      "score": 0.9953798254045805,
+      "start": 25806,
+      "end": 25882
+     },
+     "best_on_labelled_clause": {
+      "score": 0.6785046279283989,
+      "start": 13102,
+      "end": 13356
+     },
+     "passages_over_threshold": 3
+    },
+    {
+     "contract_id": "IN-LEASE-001",
+     "labelled_clauses": [
+      {
+       "clause_id": "IN-LEASE-001-P119",
+       "start": 22185,
+       "end": 22702
+      },
+      {
+       "clause_id": "IN-LEASE-001-P120",
+       "start": 22703,
+       "end": 22914
+      },
+      {
+       "clause_id": "IN-LEASE-001-P121",
+       "start": 22915,
+       "end": 23175
+      },
+      {
+       "clause_id": "IN-LEASE-001-P122",
+       "start": 23177,
+       "end": 23335
+      }
+     ],
+     "found": true,
+     "best": {
+      "score": 0.9980763464368454,
+      "start": 22915,
+      "end": 23175
+     },
+     "best_on_labelled_clause": {
+      "score": 0.9980763464368454,
+      "start": 22915,
+      "end": 23175
+     },
+     "passages_over_threshold": 2
+    },
+    {
+     "contract_id": "IN-LEASE-002",
+     "labelled_clauses": [
+      {
+       "clause_id": "IN-LEASE-002-P209",
+       "start": 34469,
+       "end": 34986
+      },
+      {
+       "clause_id": "IN-LEASE-002-P210",
+       "start": 34987,
+       "end": 35198
+      },
+      {
+       "clause_id": "IN-LEASE-002-P211",
+       "start": 35199,
+       "end": 35473
+      },
+      {
+       "clause_id": "IN-LEASE-002-P212",
+       "start": 35474,
+       "end": 35614
+      }
+     ],
+     "found": true,
+     "best": {
+      "score": 0.9988137280852447,
+      "start": 35199,
+      "end": 35473
+     },
+     "best_on_labelled_clause": {
+      "score": 0.9988137280852447,
+      "start": 35199,
+      "end": 35473
+     },
+     "passages_over_threshold": 2
+    },
+    {
+     "contract_id": "IN-LEASE-009",
+     "labelled_clauses": [
+      {
+       "clause_id": "IN-LEASE-009-P096",
+       "start": 19990,
+       "end": 20311
+      }
+     ],
+     "found": false,
+     "best": {
+      "score": 0.8889123147556809,
+      "start": 19990,
+      "end": 20311
+     },
+     "best_on_labelled_clause": {
+      "score": 0.8889123147556809,
+      "start": 19990,
+      "end": 20311
+     },
+     "passages_over_threshold": 0
+    },
+    {
+     "contract_id": "IN-LEASE-011",
+     "labelled_clauses": [
+      {
+       "clause_id": "IN-LEASE-011-P097",
+       "start": 19591,
+       "end": 19811
+      },
+      {
+       "clause_id": "IN-LEASE-011-P098",
+       "start": 19813,
+       "end": 20035
+      }
+     ],
+     "found": false,
+     "best": {
+      "score": 0.8599763707757507,
+      "start": 19591,
+      "end": 19811
+     },
+     "best_on_labelled_clause": {
+      "score": 0.8599763707757507,
+      "start": 19591,
+      "end": 19811
+     },
+     "passages_over_threshold": 0
+    },
+    {
+     "contract_id": "IN-LEASE-013",
+     "labelled_clauses": [
+      {
+       "clause_id": "IN-LEASE-013-P047",
+       "start": 11315,
+       "end": 11536
+      },
+      {
+       "clause_id": "IN-LEASE-013-P048",
+       "start": 11537,
+       "end": 11715
+      }
+     ],
+     "found": true,
+     "best": {
+      "score": 0.9993568771452812,
+      "start": 11315,
+      "end": 11536
+     },
+     "best_on_labelled_clause": {
+      "score": 0.9993568771452812,
+      "start": 11315,
+      "end": 11536
+     },
+     "passages_over_threshold": 1
+    },
+    {
+     "contract_id": "IN-LEASE-015",
+     "labelled_clauses": [
+      {
+       "clause_id": "IN-LEASE-015-P090",
+       "start": 18500,
+       "end": 18703
+      }
+     ],
+     "found": false,
+     "best": {
+      "score": 0.8708557097995088,
+      "start": 18500,
+      "end": 18703
+     },
+     "best_on_labelled_clause": {
+      "score": 0.8708557097995088,
+      "start": 18500,
+      "end": 18703
+     },
+     "passages_over_threshold": 0
+    },
+    {
+     "contract_id": "IN-LEASE-016",
+     "labelled_clauses": [
+      {
+       "clause_id": "IN-LEASE-016-P074",
+       "start": 18407,
+       "end": 18861
+      },
+      {
+       "clause_id": "IN-LEASE-016-P105",
+       "start": 26928,
+       "end": 27182
+      }
+     ],
+     "found": true,
+     "best": {
+      "score": 0.9540835056711884,
+      "start": 26928,
+      "end": 27182
+     },
+     "best_on_labelled_clause": {
+      "score": 0.9540835056711884,
+      "start": 26928,
+      "end": 27182
+     },
+     "passages_over_threshold": 1
+    },
+    {
+     "contract_id": "IN-LOAN-007",
+     "labelled_clauses": [
+      {
+       "clause_id": "IN-LOAN-007-P158",
+       "start": 37308,
+       "end": 37465
+      },
+      {
+       "clause_id": "IN-LOAN-007-P159",
+       "start": 37466,
+       "end": 37655
+      },
+      {
+       "clause_id": "IN-LOAN-007-P160",
+       "start": 37656,
+       "end": 37866
+      }
+     ],
+     "found": true,
+     "best": {
+      "score": 0.978341585867623,
+      "start": 37308,
+      "end": 37465
+     },
+     "best_on_labelled_clause": {
+      "score": 0.978341585867623,
+      "start": 37308,
+      "end": 37465
+     },
+     "passages_over_threshold": 2
+    }
+   ],
+   "summary": {
+    "contracts_with_label": 11,
+    "found": 5,
+    "missed": 6,
+    "missed_close": 3,
+    "missed_close_on_labelled_clause": 4,
+    "missed_with_a_passage_over_threshold": 2
+   }
+  }
+ }
+}
