@@ -1,6 +1,6 @@
 # MS Planner backlog: epics, user stories, Sprint 1 plan
 
-Status: planned on 20 Dec 2026. Paste into MS Planner (one bucket per epic, one task per user story,
+Status: planned on 20 Dec 2026; the E1 and E2 user-story texts were updated on 26 Dec 2026 to match what was done. Paste into MS Planner (one bucket per epic, one task per user story,
 acceptance criteria in the task's checklist). Nothing here is a result.
 
 Sprint 1: 20 Dec 2026 – 5 Jan 2027. All Review 1 work is finished by 5 Jan; 6–8 Jan is buffer only. Review 1 is on 9 Jan 2027. Sprint 1 epics: E1 and E2.
@@ -11,10 +11,10 @@ Sprint 1: 20 Dec 2026 – 5 Jan 2027. All Review 1 work is finished by 5 Jan; 6�
 |---|---|---|---|---|
 | US1.1 | As a researcher, I want a log of every collected contract with its source, so that the corpus is traceable and contains only real documents. | Every contract has a row in `research/corpus/sources.csv`; source is the URL of a public document from an allowed source (`collection_guide.md`), with its access date; signed vs standard-format recorded. | Must | 1 |
 | US1.2 | As a researcher, I want every contract, public filings included, anonymised before use, so that no personal data is published. | People's names, signatures, addresses, phone numbers, emails, ID numbers, account numbers and individual pay or amounts replaced; company and lender names kept; originals only in `research/corpus/raw/` (git-ignored); `anonymised = yes` after a check by the other member; text committed only for EDGAR or where the site's terms allow redistribution, otherwise only URL, clause spans and labels. | Must | 1 |
-| US1.3 | As a researcher, I want a written annotation guide with definitions for all 20 clause types, so that Annotator 1 and Annotator 2 label the same way. | 14 CUAD definitions quoted with source; 6 India-specific definitions reviewed by both members; open questions in section 5 decided and recorded; v1.1 clarifications recorded in the guide's Changes table. | Must | 1 |
-| US1.4 | As a researcher, I want a Label Studio project configured for the 20 types, so that Mayank and Pranshu can adjudicate disagreements at span level and export the result. | Label Studio runs locally; config has the 20 labels; one test export works. | Must | 1 |
-| US1.5 | As a researcher, I want Annotator 1 and Annotator 2 to annotate every cleared contract independently, so that inter-annotator agreement can be measured. | Every contract at `anonymised = yes` annotated by both in independent annotation runs, in isolation, under fixed instructions from the annotation guide; every clause has a decision; both independent annotation datasets frozen and committed without contract text. | Must | 1 |
-| US1.6 | As a researcher, I want Cohen's kappa computed by a script on the two independent annotation datasets, so that annotation reliability is reported with evidence. | Script reads the two committed datasets; reports kappa per clause type and overall for clause x type (main unit) and contract x type; run recorded with `record_run.py`; disagreements listed for adjudication by Mayank and Pranshu. | Must | 1 |
+| US1.3 | As a researcher, I want a written annotation guide with definitions for all 20 clause types, so that Annotator 1 and Annotator 2 label the same way. | 14 CUAD definitions quoted with source; 6 India-specific definitions reviewed by both members; open questions in section 5 decided and recorded; v1.1 and v1.2 clarifications recorded in the guide's Changes table; the independent annotation used v1.1 (kept as `research/annotation/annotation_guide_v1.1.md`). | Must | 1 |
+| US1.4 | As a researcher, I want a Label Studio project configured for the 20 types, so that clause spans can be reviewed in it later if needed. | Label Studio runs locally; config has the 20 labels; one test export works and is stripped of text by `strip_ls_export.py`. Kept for possible later review; the adjudication of 25–26 Dec 2026 was recorded in decision files, not in Label Studio. | Must | 1 |
+| US1.5 | **Independent annotation of all cleared contracts by Annotator 1 and Annotator 2.** As a researcher, I want Annotator 1 and Annotator 2 to annotate every cleared contract independently, so that inter-annotator agreement can be measured. | Every contract at `anonymised = yes` (27 on 26 Dec 2026) annotated by both in independent annotation runs, in isolation, under fixed instructions from guide v1.1 (SHA-256 of every input in `research/annotation/inputs.json`); every clause has exactly one decision; both datasets validated, frozen read-only with a manifest (`frozen_2026-12-24`, `frozen_2026-12-26`) and committed without contract text. | Must | 1 |
+| US1.6 | **Cohen's kappa computed by script on the independent annotation datasets.** As a researcher, I want Cohen's kappa computed by a script on the two independent annotation datasets, so that annotation reliability is reported with evidence. | Script reads the two committed datasets; reports kappa per clause type and overall for clause x type (main unit) and contract x type, with 95% bootstrap intervals for the pooled kappa; run recorded with `record_run.py`; disagreements listed and adjudicated by Mayank and Pranshu, with the decision files committed without contract text and the adjudicated dataset built by `adjudicate.py`. | Must | 1 |
 | US1.7 | As a researcher, I want the corpus to reach 150+ contracts across Indian lending, corporate and government agreements from public sources, so that the full experiments have enough data. | 150+ rows in `sources.csv`, all anonymised and labelled. | Must | 2 |
 
 ## E2 — US → India transfer study (owner: Mayank)
@@ -22,10 +22,10 @@ Sprint 1: 20 Dec 2026 – 5 Jan 2027. All Review 1 work is finished by 5 Jan; 6�
 | ID | User story | Acceptance criteria | Priority | Sprint |
 |---|---|---|---|---|
 | US2.1 | As a researcher, I want the CUAD clause classifier trained in a recorded run, so that the baseline used in this project is reproducible. | Training run via `record_run.py`; model file and CUAD test metrics saved in `research/results/`. | Must | 1 |
-| US2.2 | As a researcher, I want the energy and carbon of the training run measured, so that the sustainability requirement is met. | CodeCarbon installed; one training run logged with its emissions file. | Must | 1 |
+| US2.2 | As a researcher, I want the energy and carbon of the training run measured, so that the sustainability requirement is met. | CodeCarbon installed; the training run and the transfer runs logged with their emissions files. | Must | 1 |
 | US2.3 | As a researcher, I want a mapping between CUAD types and InContract types, so that only comparable types are evaluated. | Mapping file lists which types are shared, CUAD-only and India-only, with a reason for each. | Must | 1 |
-| US2.4 | As a researcher, I want the CUAD-trained classifier evaluated on labelled Indian contracts, so that the drop in recall per clause type is measured. | Script uses the same matching rule as the CUAD evaluation; reports recall per shared type; recorded run. | Must | 1 |
-| US2.5 | As a researcher, I want bootstrap confidence intervals over contracts, so that small-sample results are not overstated. | 95% intervals reported for each recall figure; number of contracts stated. | Must | 1 |
+| US2.4 | As a researcher, I want the CUAD-trained classifier evaluated on labelled Indian contracts, so that the drop in recall per clause type is measured. | Script uses the same matching rule, model and thresholds as the CUAD evaluation, nothing tuned; evaluated on the adjudicated labels; reports recall per shared type and pooled, and precision and F1 at contract x type, for InContract and CUAD; India-only types counted only; recorded run. | Must | 1 |
+| US2.5 | As a researcher, I want bootstrap confidence intervals over contracts, so that small-sample results are not overstated. | 95% intervals reported for each recall, precision and F1 figure and for the difference from CUAD; number of contracts and labelled clauses stated; types with fewer than 5 labelled clauses flagged. | Must | 1 |
 | US2.6 | As a researcher, I want the general LLM evaluated on the same Indian contracts, so that the transfer gap of a model not trained on CUAD can be compared. | Same contracts and matching rule; every model reply saved; quote-verification failures counted. | Should | 2 |
 
 ## E3 — Grounded hybrid extraction for Indian contracts (owner: Mayank)
@@ -65,10 +65,10 @@ Sprint 1: 20 Dec 2026 – 5 Jan 2027. All Review 1 work is finished by 5 Jan; 6�
 | Write CUAD ↔ InContract type mapping | US2.3 | Mayank | 22–23 Dec |
 | Write transfer evaluation + bootstrap script (tested on CUAD first) | US2.4, US2.5 | Mayank | 22–24 Dec |
 | Write kappa script (tested before real labels exist) | US1.6 | Mayank | 23–24 Dec |
-| Independent annotation of the 23 cleared contracts | US1.5 | Annotator 1, Annotator 2 | 24 Dec |
+| Independent annotation of the cleared contracts | US1.5 | Annotator 1, Annotator 2 | 24 Dec (23 contracts; done); 4 more done 26 Dec |
 | Freeze and commit the two independent annotation datasets; run kappa; list disagreements | US1.5, US1.6 | Mayank | 24 Dec |
-| Adjudicate disagreements | US1.6 | Mayank and Pranshu (adjudicators) | not scheduled yet |
-| Run transfer study on the annotations | US2.4 | Mayank | 30–31 Dec (done 26 Dec on the adjudicated labels: `research/results/transfer-incontract/2026-12-26T011552`) |
+| Adjudicate disagreements | US1.6 | Mayank and Pranshu (adjudicators) | not scheduled at first; done 25 Dec (23 contracts), revised and 4 more contracts 26 Dec |
+| Run transfer study on the annotations | US2.4 | Mayank | 30–31 Dec (done 26 Dec on the adjudicated labels: `research/results/transfer-incontract/2026-12-26T011552`; latest, on 27 contracts with precision and F1: `2026-12-26T031318`) |
 | Architecture, functional, test-case documents | — | Mayank (arch), Pranshu (functional) | 29 Dec – 2 Jan |
 | IEEE draft with real results | US5.1 | Both | 31 Dec – 3 Jan |
 | Retrospective, RRL declaration, deck, script | — | Both | 2–4 Jan |

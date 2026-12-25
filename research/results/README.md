@@ -20,8 +20,9 @@ Each folder is `<experiment>/<start time>/`, made by `research/scripts/record_ru
   `2026-12-25T030651` is on the 23 contracts of the 25 Dec build. Because the adjudicated labels keep every answer the
   annotators shared, these scores are upper bounds (see `research/corpus/README.md`, Adjudication).
 - `transfer-incontract`: recall of the CUAD-trained classifier on InContract, adjudicated labels, with 95% bootstrap
-  intervals over contracts and the difference from CUAD's test contracts. Latest run: `2026-12-26T025058`, on all 27
-  contracts (26 Dec build). On the 23 contracts of 24 Dec: `2026-12-26T011552` with the 25 Dec decisions and
+  intervals over contracts and the difference from CUAD's test contracts. Latest run: `2026-12-26T031318`, on all 27
+  contracts (26 Dec build), which adds precision and F1 at contract x type for InContract and CUAD, with intervals;
+  its recall figures are identical to `2026-12-26T025058`. On the 23 contracts of 24 Dec: `2026-12-26T011552` with the 25 Dec decisions and
   `2026-12-26T025108` with the 26 Dec revised decisions, to show the effect of the revision (only Cap On Liability
   changes). Energy and emissions are CodeCarbon estimates, as for `cuad-classifier`.
 - `transfer-failures`: for Exclusivity, Cap On Liability and Insurance, per contract with the type: the labelled
