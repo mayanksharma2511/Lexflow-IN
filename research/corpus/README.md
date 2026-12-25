@@ -58,7 +58,11 @@ labelling plan of 22 Dec 2026.
   Mayank and Pranshu, a separate step. The original datasets are never changed.
 - Contracts cleared later are annotated the same way.
 
-### Adjudication (25 Dec 2026, revised 26 Dec 2026)
+### Adjudication (25 Dec 2026, revised 26 Dec 2026; 4 more contracts 26 Dec 2026)
+
+**58 decisions in all**, one per clause x clause type disagreement on the 27 cleared contracts: 46 for the 23
+contracts of 24 Dec 2026 (as revised on 26 Dec) and 12 for the 4 contracts cleared on 26 Dec 2026.
+
 
 - The disagreements between Annotator 1 and Annotator 2 on the 23 contracts of 24 Dec 2026 were adjudicated by
   Mayank and Pranshu on 25 Dec 2026, using `annotation_guide.md` v1.1. A disagreement is a clause x clause type that
@@ -80,17 +84,33 @@ labelling plan of 22 Dec 2026.
   `daf508015e4cef2fbbd40105e511f8be288de2f2fde3200d5aca717c4cfc1d1c`). `decisions_2026-12-25.csv` is kept unchanged.
   The revision was made after the transfer study and its failure analysis of 26 Dec 2026
   (`research/results/transfer-incontract/2026-12-26T011552`, `research/results/transfer-failures/2026-12-26T013353`),
-  which used the 25 Dec decisions. The adjudicated dataset in `annotations/adjudicated/` is still the one built from
-  the 25 Dec decisions; it has not been rebuilt.
-- The 4 contracts cleared on 26 Dec 2026 (IN-JV-002, IN-DEB-002, IN-JV-001, IN-DEB-003) have 12 clause x type
-  disagreements, in 12 clauses (`research/results/annotation-disagreements/2026-12-26T022015`). They are not decided
-  yet, so these contracts are not in the adjudicated dataset.
-- The 277 clauses that were only marked ambiguous, with no type difference between the annotators, were **not
-  adjudicated**. In the adjudicated dataset they keep the answer both annotators gave, and they remain flagged as
+  which used the 25 Dec decisions. On the same 23 contracts, the revision changes only Cap On Liability in the
+  transfer study: 6 of 11 contracts found with the 25 Dec decisions (`transfer-incontract/2026-12-26T011552`), 8 of
+  12 with the revised ones (`transfer-incontract/2026-12-26T025108`); both runs are kept.
+- **4 more contracts, 26 Dec 2026.** The 4 contracts cleared on 26 Dec 2026 (IN-JV-002, IN-DEB-002, IN-JV-001,
+  IN-DEB-003) have 12 clause x type disagreements, in 12 clauses (recorded run
+  `research/results/annotation-disagreements/2026-12-26T022015`). Mayank and Pranshu decided them on 26 Dec 2026:
+  4 yes and 8 no, in `raw/annotations/adjudication/decisions_new_2026-12-26.csv` (git-ignored;
+  SHA-256 `17523656eab0543c90e459b7886b9ef4555c87e8ba1ff3e5e2ae2a0336a75711`), committed without the `recommended`
+  and `reason` columns as `annotations/adjudication/decisions_new_2026-12-26.csv` (SHA-256
+  `c97ca00e7ff203c041d3d9e8c392a4cd7cb50fbb59198823c853598011d8b325`).
+- **Builds.**
+  - `annotations/adjudicated/` (27 contracts, current): built on 26 Dec 2026 from `raw/annotations/frozen_2026-12-26`
+    with `decisions.csv` (revised, 33c8eee0...) and `decisions_new_2026-12-26.csv` (17523656...). The committed copies
+    `decisions_2026-12-26.csv` and `decisions_new_2026-12-26.csv` give a byte-identical build.
+  - `annotations/adjudicated_2026-12-25/` (23 contracts): the 25 Dec build, from `raw/annotations/frozen_2026-12-24`
+    with `decisions_2026-12-25.csv`, moved here unchanged on 26 Dec; rebuilding it with
+    `adjudicate.py build --frozen .../frozen_2026-12-24 --decisions .../decisions_2026-12-25.csv --out DIR` gives
+    byte-identical files. The runs of 25 Dec and of 26 Dec before 02:50 IST (`annotation-adjudicated/2026-12-25T030651`,
+    `transfer-incontract/2026-12-26T011552`, `transfer-failures/2026-12-26T013353`) used this build, then at
+    `annotations/adjudicated/`.
+- The 339 clauses that were only marked ambiguous, with no type difference between the annotators (277 in the 23
+  earlier contracts, 62 in the 4 new ones), were **not adjudicated**. In the adjudicated dataset they keep the answer both annotators gave, and they remain flagged as
   ambiguous.
 - `research/annotation/adjudicate.py build` writes the adjudicated dataset, `annotations/adjudicated/<contract_id>.json`,
   in the same text-free format as `annotator_<n>`. Where the two annotators agree on a clause x type, that answer is
-  kept; for the 46 disagreements, the decision is used. It reads only the frozen datasets and the decisions (and the
+  kept; for each disagreement, the decision is used (from one or more decision files, which together must decide each
+  disagreement exactly once). It reads only the frozen datasets and the decisions (and the
   anonymised text for its hash, the clause offsets and the leak scan), changes neither, and stops if any disagreement
   has no decision. Each record covers a whole clause, because the decisions are per clause; `confidence` is null, and
   `ambiguous` is true where either annotator marked the clause ambiguous.

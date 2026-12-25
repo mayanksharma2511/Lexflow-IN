@@ -1,0 +1,556 @@
+{
+  "target": "incontract-adjudicated",
+  "model_sha256": "8efdf01d4ed732fa0013b7624f7ab7ad43c0786e84bdb2259487180f82afa9b2",
+  "seed": 2027,
+  "bootstrap_samples": 2000,
+  "labels": "adjudicated",
+  "contract_ids": [
+    "IN-DEB-001",
+    "IN-EMP-001",
+    "IN-GOV-001",
+    "IN-GOV-002",
+    "IN-GOV-003",
+    "IN-LEASE-001",
+    "IN-LEASE-002",
+    "IN-LEASE-009",
+    "IN-LEASE-011",
+    "IN-LEASE-012",
+    "IN-LEASE-013",
+    "IN-LEASE-014",
+    "IN-LEASE-015",
+    "IN-LEASE-016",
+    "IN-LIC-001",
+    "IN-LOAN-007",
+    "IN-SERV-001",
+    "IN-SERV-002",
+    "IN-SERV-004",
+    "IN-SERV-005",
+    "IN-SHA-001",
+    "IN-SUP-001",
+    "IN-SUP-002"
+  ],
+  "input_sha256": {
+    "IN-DEB-001.json": "92b182349e58d3b0a298d607d0977220d7f6106c341af6f3f1837e24ccb1f982",
+    "IN-EMP-001.json": "7c56c41f33890a66d5929c9efd2ae36abf52826a8e80f2a11a8ec39dab258886",
+    "IN-GOV-001.json": "2c8f42ef743d6b3f6a3b8f56623584afd4dd5d76d4a87b333c54369080200ccc",
+    "IN-GOV-002.json": "337bc497e14e3cfc6366c2180f2a3c895dc59d48cb783e917e417ad0207b0fb8",
+    "IN-GOV-003.json": "36cf0c5fc94564b468f595e0f0d8b54c9530505dc9fa0342559e2e6e1956e0ac",
+    "IN-LEASE-001.json": "0fd16e313876e71664f0d9cb3407dc1367a93e11f6424d729b2fe8a89a2eefec",
+    "IN-LEASE-002.json": "83820783d436907930131f37e0f7dc2569cded6efeb3f0e3dd19305bd934b8a4",
+    "IN-LEASE-009.json": "e08f4e933f820f1d206cb2b01bafc70d0769c759a8385a4db244a08bec62b3eb",
+    "IN-LEASE-011.json": "3463f8d4ef618ea42b25c9e2f3856b88cc6f05663993e9c750084533c99498f1",
+    "IN-LEASE-012.json": "0379e21cf4830b3887d3f786ddc3ecfeb90a812089f0d3dcdd287ea048189466",
+    "IN-LEASE-013.json": "dfd5fcdd847516529c7608b70b1deaef00603197ed10062a04a2e556860d04e2",
+    "IN-LEASE-014.json": "4a1579220883ab84e08556244b8cafcde9adc7dd36f836ab09a2f3f33c5be443",
+    "IN-LEASE-015.json": "e309e609d8e1fad856835c314d31f6c6dcfb5ec193483b135a731ac1185872d0",
+    "IN-LEASE-016.json": "eb753ab7b64fe030ccf5c11bb3b3a1c805b93ffdebe11953d5d13ad7eff20ec3",
+    "IN-LIC-001.json": "81deaa10548fb709155da7c7cfb50e04a65388dd23d1368b773929c1b42e3e73",
+    "IN-LOAN-007.json": "05b181a9cc2fd3cd107b92307202cc13648d8ed48e365bf87f7b4d8f99c23ddc",
+    "IN-SERV-001.json": "c135d7010d19b4467a99d31d5ef63fcb1a3f9226a574cfd92459c0a23a783767",
+    "IN-SERV-002.json": "165d0da58a7b01e7ec9fd44b1c109cc7346732e740c17684677d143c3e2964ea",
+    "IN-SERV-004.json": "459ddf801b661e6e1384f0ed3d8cfadff3923786c94fc6c62bfe26494a6bdfce",
+    "IN-SERV-005.json": "08c2c12d9d3b955f3d68da61316037af9d9fe719443a8279bb051b6df075fbd2",
+    "IN-SHA-001.json": "b45decf7aa085c638d44a692375768529b27faf9eecfd0bfe0f289e11d5efcd1",
+    "IN-SUP-001.json": "21bc3e13af766192f15fd55950072eb8cdd8a80702f72c59c86b12309d3765ad",
+    "IN-SUP-002.json": "a214d8f6570ffd5cbd10ccfb9ace0f16dd89790e464ec0323cfbe5cb80384777"
+  },
+  "labelled_clauses": {
+    "Effective Date": 37,
+    "Expiration Date": 28,
+    "Renewal Term": 20,
+    "Governing Law": 27,
+    "Termination For Convenience": 19,
+    "Anti-Assignment": 44,
+    "Exclusivity": 9,
+    "Non-Compete": 23,
+    "Cap On Liability": 21,
+    "Insurance": 25,
+    "Audit Rights": 34,
+    "License Grant": 24,
+    "Change Of Control": 7,
+    "Minimum Commitment": 2,
+    "Lock-in period": 32,
+    "Security deposit and refund": 131,
+    "Notice period": 30,
+    "Stamp duty and registration": 23,
+    "Arbitration seat and jurisdiction": 135,
+    "Indian governing law": 25
+  },
+  "contracts": 23,
+  "results": {
+    "All shared types": {
+      "contracts": 23,
+      "contracts_with_label": 23,
+      "labelled": 162,
+      "found": 121,
+      "recall": 0.7469135802469136,
+      "ci95": [
+        0.6839071190211345,
+        0.806060606060606
+      ],
+      "zero_width": false,
+      "cuad": {
+        "contracts": 102,
+        "contracts_with_label": 95,
+        "labelled": 636,
+        "found": 538,
+        "recall": 0.8459119496855346,
+        "ci95": [
+          0.8164218409964347,
+          0.8742091912309287
+        ],
+        "zero_width": false
+      },
+      "minus_cuad": {
+        "difference": -0.09899836943862106,
+        "ci95": [
+          -0.16651086710436344,
+          -0.032222675504398335
+        ]
+      }
+    },
+    "Effective Date": {
+      "contracts": 23,
+      "contracts_with_label": 21,
+      "labelled": 21,
+      "found": 16,
+      "recall": 0.7619047619047619,
+      "ci95": [
+        0.5714285714285714,
+        0.9444444444444444
+      ],
+      "zero_width": false,
+      "cuad": {
+        "contracts": 102,
+        "contracts_with_label": 70,
+        "labelled": 70,
+        "found": 45,
+        "recall": 0.6428571428571429,
+        "ci95": [
+          0.5312263257575758,
+          0.7536231884057971
+        ],
+        "zero_width": false
+      },
+      "minus_cuad": {
+        "difference": 0.11904761904761896,
+        "ci95": [
+          -0.09649656892763227,
+          0.3249055299539169
+        ]
+      }
+    },
+    "Expiration Date": {
+      "contracts": 23,
+      "contracts_with_label": 16,
+      "labelled": 16,
+      "found": 12,
+      "recall": 0.75,
+      "ci95": [
+        0.5,
+        0.9375
+      ],
+      "zero_width": false,
+      "cuad": {
+        "contracts": 102,
+        "contracts_with_label": 78,
+        "labelled": 78,
+        "found": 71,
+        "recall": 0.9102564102564102,
+        "ci95": [
+          0.84,
+          0.9722222222222222
+        ],
+        "zero_width": false
+      },
+      "minus_cuad": {
+        "difference": -0.16025641025641024,
+        "ci95": [
+          -0.4048210689924237,
+          0.04745934959349573
+        ]
+      }
+    },
+    "Renewal Term": {
+      "contracts": 23,
+      "contracts_with_label": 8,
+      "labelled": 8,
+      "found": 7,
+      "recall": 0.875,
+      "ci95": [
+        0.5714285714285714,
+        1.0
+      ],
+      "zero_width": false,
+      "cuad": {
+        "contracts": 102,
+        "contracts_with_label": 26,
+        "labelled": 26,
+        "found": 25,
+        "recall": 0.9615384615384616,
+        "ci95": [
+          0.8695652173913043,
+          1.0
+        ],
+        "zero_width": false
+      },
+      "minus_cuad": {
+        "difference": -0.08653846153846156,
+        "ci95": [
+          -0.4,
+          0.09999999999999998
+        ]
+      }
+    },
+    "Governing Law": {
+      "contracts": 23,
+      "contracts_with_label": 23,
+      "labelled": 23,
+      "found": 23,
+      "recall": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "zero_width": true,
+      "cuad": {
+        "contracts": 102,
+        "contracts_with_label": 83,
+        "labelled": 83,
+        "found": 80,
+        "recall": 0.963855421686747,
+        "ci95": [
+          0.9178041901692183,
+          1.0
+        ],
+        "zero_width": false
+      },
+      "minus_cuad": {
+        "difference": 0.03614457831325302,
+        "ci95": [
+          0.0,
+          0.08235294117647063
+        ]
+      }
+    },
+    "Termination For Convenience": {
+      "contracts": 23,
+      "contracts_with_label": 14,
+      "labelled": 14,
+      "found": 9,
+      "recall": 0.6428571428571429,
+      "ci95": [
+        0.38461538461538464,
+        0.9
+      ],
+      "zero_width": false,
+      "cuad": {
+        "contracts": 102,
+        "contracts_with_label": 29,
+        "labelled": 29,
+        "found": 25,
+        "recall": 0.8620689655172413,
+        "ci95": [
+          0.7297297297297297,
+          0.967741935483871
+        ],
+        "zero_width": false
+      },
+      "minus_cuad": {
+        "difference": -0.21921182266009842,
+        "ci95": [
+          -0.49999999999999994,
+          0.06131308843957387
+        ]
+      }
+    },
+    "Anti-Assignment": {
+      "contracts": 23,
+      "contracts_with_label": 18,
+      "labelled": 18,
+      "found": 15,
+      "recall": 0.8333333333333334,
+      "ci95": [
+        0.6470588235294118,
+        1.0
+      ],
+      "zero_width": false,
+      "cuad": {
+        "contracts": 102,
+        "contracts_with_label": 72,
+        "labelled": 72,
+        "found": 66,
+        "recall": 0.9166666666666666,
+        "ci95": [
+          0.8428571428571429,
+          0.9733333333333334
+        ],
+        "zero_width": false
+      },
+      "minus_cuad": {
+        "difference": -0.08333333333333326,
+        "ci95": [
+          -0.28789793539793546,
+          0.08612606418386279
+        ]
+      }
+    },
+    "Exclusivity": {
+      "contracts": 23,
+      "contracts_with_label": 5,
+      "labelled": 5,
+      "found": 0,
+      "recall": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "zero_width": true,
+      "cuad": {
+        "contracts": 102,
+        "contracts_with_label": 33,
+        "labelled": 33,
+        "found": 26,
+        "recall": 0.7878787878787878,
+        "ci95": [
+          0.6285714285714286,
+          0.918918918918919
+        ],
+        "zero_width": false
+      },
+      "minus_cuad": {
+        "difference": -0.7878787878787878,
+        "ci95": [
+          -0.9146428571428571,
+          -0.6330701754385967
+        ]
+      }
+    },
+    "Non-Compete": {
+      "contracts": 23,
+      "contracts_with_label": 4,
+      "labelled": 4,
+      "found": 3,
+      "recall": 0.75,
+      "ci95": [
+        0.0,
+        1.0
+      ],
+      "zero_width": false,
+      "cuad": {
+        "contracts": 102,
+        "contracts_with_label": 23,
+        "labelled": 23,
+        "found": 16,
+        "recall": 0.6956521739130435,
+        "ci95": [
+          0.5,
+          0.8947368421052632
+        ],
+        "zero_width": false
+      },
+      "minus_cuad": {
+        "difference": 0.05434782608695654,
+        "ci95": [
+          -0.5948183760683761,
+          0.45691287878787884
+        ]
+      }
+    },
+    "Cap On Liability": {
+      "contracts": 23,
+      "contracts_with_label": 12,
+      "labelled": 12,
+      "found": 8,
+      "recall": 0.6666666666666666,
+      "ci95": [
+        0.38461538461538464,
+        0.9166666666666666
+      ],
+      "zero_width": false,
+      "cuad": {
+        "contracts": 102,
+        "contracts_with_label": 44,
+        "labelled": 44,
+        "found": 42,
+        "recall": 0.9545454545454546,
+        "ci95": [
+          0.8888364779874214,
+          1.0
+        ],
+        "zero_width": false
+      },
+      "minus_cuad": {
+        "difference": -0.28787878787878796,
+        "ci95": [
+          -0.5750096153846154,
+          -0.03669661733615297
+        ]
+      }
+    },
+    "Insurance": {
+      "contracts": 23,
+      "contracts_with_label": 11,
+      "labelled": 11,
+      "found": 5,
+      "recall": 0.45454545454545453,
+      "ci95": [
+        0.15384615384615385,
+        0.75
+      ],
+      "zero_width": false,
+      "cuad": {
+        "contracts": 102,
+        "contracts_with_label": 32,
+        "labelled": 32,
+        "found": 26,
+        "recall": 0.8125,
+        "ci95": [
+          0.6666666666666666,
+          0.9354838709677419
+        ],
+        "zero_width": false
+      },
+      "minus_cuad": {
+        "difference": -0.35795454545454547,
+        "ci95": [
+          -0.6793604144897248,
+          -0.031226325757575887
+        ]
+      }
+    },
+    "Audit Rights": {
+      "contracts": 23,
+      "contracts_with_label": 15,
+      "labelled": 15,
+      "found": 10,
+      "recall": 0.6666666666666666,
+      "ci95": [
+        0.4,
+        0.9
+      ],
+      "zero_width": false,
+      "cuad": {
+        "contracts": 102,
+        "contracts_with_label": 38,
+        "labelled": 38,
+        "found": 33,
+        "recall": 0.868421052631579,
+        "ci95": [
+          0.7450752393980848,
+          0.9705882352941176
+        ],
+        "zero_width": false
+      },
+      "minus_cuad": {
+        "difference": -0.20175438596491235,
+        "ci95": [
+          -0.46706634358288773,
+          0.06421519656813743
+        ]
+      }
+    },
+    "License Grant": {
+      "contracts": 23,
+      "contracts_with_label": 8,
+      "labelled": 8,
+      "found": 7,
+      "recall": 0.875,
+      "ci95": [
+        0.6,
+        1.0
+      ],
+      "zero_width": false,
+      "cuad": {
+        "contracts": 102,
+        "contracts_with_label": 50,
+        "labelled": 50,
+        "found": 41,
+        "recall": 0.82,
+        "ci95": [
+          0.7083333333333334,
+          0.92
+        ],
+        "zero_width": false
+      },
+      "minus_cuad": {
+        "difference": 0.05500000000000005,
+        "ci95": [
+          -0.25191919191919193,
+          0.26
+        ]
+      }
+    },
+    "Change Of Control": {
+      "contracts": 23,
+      "contracts_with_label": 5,
+      "labelled": 5,
+      "found": 5,
+      "recall": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "zero_width": true,
+      "cuad": {
+        "contracts": 102,
+        "contracts_with_label": 26,
+        "labelled": 26,
+        "found": 21,
+        "recall": 0.8076923076923077,
+        "ci95": [
+          0.6521739130434783,
+          0.9523809523809523
+        ],
+        "zero_width": false
+      },
+      "minus_cuad": {
+        "difference": 0.1923076923076923,
+        "ci95": [
+          0.04761904761904767,
+          0.3480978260869565
+        ]
+      }
+    },
+    "Minimum Commitment": {
+      "contracts": 23,
+      "contracts_with_label": 2,
+      "labelled": 2,
+      "found": 1,
+      "recall": 0.5,
+      "ci95": [
+        0.0,
+        1.0
+      ],
+      "zero_width": false,
+      "cuad": {
+        "contracts": 102,
+        "contracts_with_label": 32,
+        "labelled": 32,
+        "found": 21,
+        "recall": 0.65625,
+        "ci95": [
+          0.4826896551724138,
+          0.8095559845559844
+        ],
+        "zero_width": false
+      },
+      "minus_cuad": {
+        "difference": -0.15625,
+        "ci95": [
+          -0.7575757575757576,
+          0.4639423076923077
+        ]
+      }
+    }
+  },
+  "india_only": {
+    "Lock-in period": 9,
+    "Security deposit and refund": 13,
+    "Notice period": 15,
+    "Stamp duty and registration": 12,
+    "Arbitration seat and jurisdiction": 22,
+    "Indian governing law": 23
+  },
+  "emissions_kg_co2eq": 8.335660154621364e-06
+}

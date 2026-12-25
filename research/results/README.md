@@ -15,10 +15,16 @@ Each folder is `<experiment>/<start time>/`, made by `research/scripts/record_ru
   ambiguous, for adjudication (IDs, offsets and labels only). Latest run: `2026-12-26T022015`, on all 27 contracts.
   `2026-12-24T140006` is the list for the 23 contracts that the 25 Dec adjudication decided; `2026-12-24T113758` has
   the same rows in contract order.
-- `annotation-adjudicated`: Annotator 1 and Annotator 2 scored against the adjudicated labels of 25 Dec 2026 (clause x
-  clause type: precision, recall, F1, Cohen's kappa). Latest run: `2026-12-25T030651`. Because the adjudicated labels
-  keep every answer the annotators shared, these scores are upper bounds (see `research/corpus/README.md`,
-  Adjudication).
-- `transfer-incontract`: recall of the CUAD-trained classifier on the 23 InContract contracts, adjudicated labels,
-  with 95% bootstrap intervals over contracts and the difference from CUAD's test contracts. Latest run:
-  `2026-12-26T011552`. Energy and emissions are CodeCarbon estimates, as for `cuad-classifier`.
+- `annotation-adjudicated`: Annotator 1 and Annotator 2 scored against the adjudicated labels (clause x clause type:
+  precision, recall, F1, Cohen's kappa). Latest run: `2026-12-26T025057`, on all 27 contracts (the 26 Dec build).
+  `2026-12-25T030651` is on the 23 contracts of the 25 Dec build. Because the adjudicated labels keep every answer the
+  annotators shared, these scores are upper bounds (see `research/corpus/README.md`, Adjudication).
+- `transfer-incontract`: recall of the CUAD-trained classifier on InContract, adjudicated labels, with 95% bootstrap
+  intervals over contracts and the difference from CUAD's test contracts. Latest run: `2026-12-26T025058`, on all 27
+  contracts (26 Dec build). On the 23 contracts of 24 Dec: `2026-12-26T011552` with the 25 Dec decisions and
+  `2026-12-26T025108` with the 26 Dec revised decisions, to show the effect of the revision (only Cap On Liability
+  changes). Energy and emissions are CodeCarbon estimates, as for `cuad-classifier`.
+- `transfer-failures`: for Exclusivity, Cap On Liability and Insurance, per contract with the type: the labelled
+  clauses, whether the classifier found the type, and its best scores against the threshold (IDs, offsets and scores
+  only). Latest run: `2026-12-26T025114`, on all 27 contracts (26 Dec build). `2026-12-26T013353` is on the 23
+  contracts of the 25 Dec build.
