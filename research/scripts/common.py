@@ -49,6 +49,44 @@ def _same_text(a: str, b: str) -> bool:
     return " ".join(a.replace("\\n", " ").split()) == " ".join(b.replace("\\n", " ").split())
 
 
+ANONYMISED = CORPUS / "raw" / "anonymised"
+ADJUDICATED = CORPUS / "annotations" / "adjudicated"
+
+
+def load_annotations(folder: Path = ADJUDICATED, text_dir: Path = ANONYMISED) -> list[dict]:
+    """Contracts from a committed, text-free annotation dataset (e.g. annotations/adjudicated/<contract_id>.json), in
+    the form load_export returns: title (the contract ID), text (from the anonymised .txt) and gold (clause type ->
+    labelled spans). Each file's text_sha256 and text_length must match the anonymised text.
+
+    Every problem stops the script: nothing is skipped or repaired silently."""
+    known = set(incontract_types())
+    files = sorted(folder.glob("*.json"))
+    if not files:
+        raise ValueError(f"{folder} has no annotation files")
+    data = [json.loads(f.read_text(encoding="utf-8")) for f in files]
+    for f, d in zip(files, data):
+        if d["contract_id"] != f.stem:
+            raise ValueError(f"{f.name} is for contract {d['contract_id']}")
+    require_in_corpus([{"title": d["contract_id"]} for d in data])
+    contracts = []
+    for d in data:
+        contract_id = d["contract_id"]
+        text = (text_dir / f"{contract_id}.txt").read_bytes().decode("utf-8")  # bytes, so offsets are not changed
+        if hashlib.sha256(text.encode("utf-8")).hexdigest() != d["text_sha256"] or len(text) != d["text_length"]:
+            raise ValueError(f"{contract_id}: the annotation file is for a different text than {text_dir}")
+        gold: dict[str, set[tuple[int, int]]] = {}
+        for r in d["records"]:
+            start, end = int(r["start"]), int(r["end"])
+            if not 0 <= start < end <= len(text):
+                raise ValueError(f"{contract_id}: {r['clause_id']} {start}-{end} is outside the text")
+            for label in r["labels"]:
+                if label not in known:
+                    raise ValueError(f"{contract_id}: unknown clause type {label!r}")
+                gold.setdefault(label, set()).add((start, end))
+        contracts.append({"title": contract_id, "text": text, "gold": {t: sorted(x) for t, x in gold.items()}})
+    return contracts
+
+
 def load_export(path: Path, allow_fixtures: bool = False) -> list[dict]:
     """Contracts from a Label Studio JSON export, in the form cuad_eval.load_contracts returns:
     title (the contract ID), text, and gold (clause type -> labelled spans).

@@ -5,6 +5,7 @@ TEST_FIXTURE in their data, the scripts refuse them, and they are written only t
 test on real data uses CUAD's own contracts and labels.
 """
 
+import hashlib
 import json
 import re
 import subprocess
@@ -224,3 +225,72 @@ def test_cuad_survives_the_label_studio_format(tmp_path):
     tasks = [task(c["title"], [(t, s) for t, spans in c["gold"].items() for s in spans], c["text"], fixture=False)
              for c in cuad]
     assert common.load_export(export(tmp_path / "cuad.json", tasks)) == cuad
+
+
+# ----- The committed annotation datasets (load_annotations) -----
+
+def annotation_file(folder, contract_id, records, text=TEXT):
+    folder.mkdir(exist_ok=True)
+    data = {"contract_id": contract_id, "text_sha256": hashlib.sha256(text.encode("utf-8")).hexdigest(),
+            "text_length": len(text), "records": records}
+    (folder / f"{contract_id}.json").write_text(json.dumps(data))
+    return data
+
+
+def rec(clause, span, labels):
+    return {"clause_id": clause, "start": span[0], "end": span[1], "labels": labels, "confidence": None,
+            "ambiguous": False}
+
+
+@pytest.fixture
+def annotations(tmp_path, monkeypatch):
+    texts, folder = tmp_path / "anonymised", tmp_path / "adjudicated"
+    texts.mkdir()
+    (texts / "FIXTURE-1.txt").write_text(TEXT, encoding="utf-8")
+    monkeypatch.setattr(common, "anonymised_ids", lambda: {"FIXTURE-1"})
+    annotation_file(folder, "FIXTURE-1", [rec("FIXTURE-1-P001", FIRST, ["Insurance", "Audit Rights"]),
+                                          rec("FIXTURE-1-P002", SECOND, ["Insurance"])])
+    return folder, texts
+
+
+def test_load_annotations_gives_the_load_export_form(annotations):
+    folder, texts = annotations
+    [c] = common.load_annotations(folder, texts)
+    assert c == {"title": "FIXTURE-1", "text": TEXT, "gold": {"Insurance": [FIRST, SECOND], "Audit Rights": [FIRST]}}
+    assert transfer_eval.clause_counts([c], ["Insurance", "Audit Rights", "Exclusivity"]) == {
+        "Insurance": 2, "Audit Rights": 1, "Exclusivity": 0}
+
+
+@pytest.mark.parametrize("change, message", [
+    (lambda d: d.update(text_sha256="0" * 64), "different text"),
+    (lambda d: d.update(text_length=d["text_length"] + 1), "different text"),
+    (lambda d: d["records"][0].update(end=len(TEXT) + 5), "outside the text"),
+    (lambda d: d["records"][0].update(labels=["Not A Type"]), "unknown clause type"),
+    (lambda d: d.update(contract_id="FIXTURE-2"), "is for contract"),
+])
+def test_load_annotations_stops_on_any_mismatch(annotations, change, message):
+    folder, texts = annotations
+    path = folder / "FIXTURE-1.json"
+    data = json.loads(path.read_text())
+    change(data)
+    path.write_text(json.dumps(data))
+    with pytest.raises(ValueError, match=message):
+        common.load_annotations(folder, texts)
+
+
+def test_load_annotations_requires_cleared_contracts(annotations, monkeypatch):
+    folder, texts = annotations
+    monkeypatch.setattr(common, "anonymised_ids", set)
+    with pytest.raises(SystemExit, match="anonymised = yes"):
+        common.load_annotations(folder, texts)
+
+
+def test_report_counts_labelled_clauses_and_flags_few():
+    shared, india = transfer_eval.groups()["shared"], transfer_eval.groups()["india"]
+    scores = [{t: {"labelled": True, "found": i == 0} for t in shared} for i in range(2)]
+    results = transfer_eval.evaluate(scores, None)
+    clauses = {t: 5 for t in shared + india} | {shared[0]: 4}
+    text = transfer_eval.report("TEST FIXTURE", 2, results, {t: 1 for t in india}, clauses, "Labels: TEST FIXTURE.")
+    assert f"| {shared[0]} | shared | 4 (fewer than 5) |" in text
+    assert f"| {shared[1]} | shared | 5 |" in text and f"| All shared types |  | {5 * 13 + 4} |" in text
+    assert "Labels: TEST FIXTURE." in text

@@ -4,8 +4,12 @@ Run from backend/ through record_run.py:
 
     ... -- python ../research/scripts/transfer_eval.py cuad                    # CUAD's test contracts
     ... -- python ../research/scripts/transfer_eval.py incontract EXPORT.json  # labelled Indian contracts
+    ... -- python ../research/scripts/transfer_eval.py incontract-adjudicated [DIR]  # the adjudicated labels
 
-`incontract` also scores CUAD's test contracts and reports the difference (Indian minus CUAD).
+`incontract` and `incontract-adjudicated` also score CUAD's test contracts and report the difference (Indian minus
+CUAD). `incontract-adjudicated` reads research/corpus/annotations/adjudicated/ (or DIR) with common.load_annotations,
+also counts the labelled clauses per type (types with fewer than 5 are flagged), and runs CodeCarbon (offline, India's
+grid) around the whole run; everything else is the same as `incontract`.
 
 A labelled clause type counts as found in a contract by the same rule as backend/evaluation/cuad_eval.py.
 The classifier and its thresholds are used as trained on CUAD; nothing is tuned here. Types are grouped by
@@ -23,7 +27,8 @@ from pathlib import Path
 
 import joblib
 import numpy as np
-from common import load_export, load_mapping, require_in_corpus, run_dir, sha256
+from codecarbon import OfflineEmissionsTracker
+from common import ADJUDICATED, load_annotations, load_export, load_mapping, require_in_corpus, run_dir, sha256
 
 from app.services.ai.clause_classifier import MODEL_FILE
 from evaluation.clause_classifier import score_classifier
@@ -68,6 +73,7 @@ def difference(target: np.ndarray, baseline: np.ndarray) -> dict | None:
 
 
 STATUSES = ("shared", "india_only", "cuad_only")
+FEW_CLAUSES = 5  # types with fewer labelled clauses than this are flagged
 
 
 def groups() -> dict[str, list[str]]:
@@ -100,14 +106,25 @@ def _cell(r: dict) -> str:
         " (zero width)" if r["zero_width"] else "")
 
 
-def report(title: str, n: int, results: dict, india: dict[str, int] | None) -> str:
+def clause_counts(contracts: list[dict], types: list[str]) -> dict[str, int]:
+    """Labelled clauses (spans) per type, over all contracts."""
+    return {t: sum(len(c["gold"].get(t, [])) for c in contracts) for t in types}
+
+
+def report(title: str, n: int, results: dict, india: dict[str, int] | None, clauses: dict[str, int] | None = None,
+           note: str = "") -> str:
     compared = any("cuad" in r for r in results.values())
     lines = [f"# {title}", "", f"{n} contracts. Recall with 95% bootstrap intervals over contracts "
-             f"({BOOTSTRAP_SAMPLES} samples, seed {SEED}).", "",
-             "| Clause type | Mapping | Recall |" + (" CUAD test | Difference (points) |" if compared else ""),
-             "|---|---|---|" + ("---|---|" if compared else "")]
+             f"({BOOTSTRAP_SAMPLES} samples, seed {SEED})." + (f" {note}" if note else ""), "",
+             "| Clause type | Mapping |" + (" Labelled clauses |" if clauses else "") + " Recall |"
+             + (" CUAD test | Difference (points) |" if compared else ""),
+             "|---|---|" + ("---|" if clauses else "") + "---|" + ("---|---|" if compared else "")]
     for name, r in results.items():
-        line = f"| {name} | {'' if name.startswith('All') else 'shared'} | {_cell(r)} |"
+        line = f"| {name} | {'' if name.startswith('All') else 'shared'} |"
+        if clauses:
+            k = sum(clauses[t] for t in groups()["shared"]) if name.startswith("All") else clauses[name]
+            line += f" {k}{' (fewer than 5)' if k < FEW_CLAUSES else ''} |"
+        line += f" {_cell(r)} |"
         if compared:
             d = r["minus_cuad"]
             line += f" {_cell(r['cuad'])} | " + (
@@ -115,7 +132,13 @@ def report(title: str, n: int, results: dict, india: dict[str, int] | None) -> s
         lines.append(line)
     if india is not None:
         lines += ["", "India-specific types (the CUAD classifier cannot find these):", "",
-                  "| Clause type | Contracts with a label |", "|---|---|"] + [f"| {t} | {k} |" for t, k in india.items()]
+                  "| Clause type | Contracts with a label |" + (" Labelled clauses |" if clauses else ""),
+                  "|---|---|" + ("---|" if clauses else "")]
+        lines += [f"| {t} | {k} |" + (f" {clauses[t]} |" if clauses else "") for t, k in india.items()]
+    if clauses:
+        lines += ["", "Recall is per contract and type: a type counts as found in a contract by the rule of "
+                  "backend/evaluation/cuad_eval.py, so \"x of y\" counts contracts. Labelled clauses are counted for "
+                  "information; types with fewer than 5 are marked."]
     return "\n".join(lines) + "\n"
 
 
@@ -124,17 +147,37 @@ def main() -> None:
     sub = parser.add_subparsers(dest="target", required=True)
     sub.add_parser("cuad")
     sub.add_parser("incontract").add_argument("export", type=Path)
+    sub.add_parser("incontract-adjudicated").add_argument("folder", type=Path, nargs="?", default=ADJUDICATED)
     args = parser.parse_args()
     out = run_dir()
+    if args.target == "incontract-adjudicated":
+        tracker = OfflineEmissionsTracker(country_iso_code="IND", project_name="lexflow-transfer-incontract",
+                                          output_dir=str(out), save_to_api=False)
+        tracker.start()
+        try:
+            record, text = run(args, out)
+        finally:
+            emissions = tracker.stop()
+        data = json.loads((out / "transfer.json").read_text())
+        data["emissions_kg_co2eq"] = emissions
+        (out / "transfer.json").write_text(json.dumps(data, indent=2) + "\n")
+    else:
+        record, text = run(args, out)
+    print(text)
+
+
+def run(args: argparse.Namespace, out: Path) -> tuple[dict, str]:
     bundle = joblib.load(MODEL_FILE)
     cuad, _ = score_classifier(bundle, load_contracts())
     record: dict = {"target": args.target, "model_sha256": sha256(MODEL_FILE), "seed": SEED,
                     "bootstrap_samples": BOOTSTRAP_SAMPLES}
+    clauses: dict[str, int] | None = None
+    note = ""
     if args.target == "cuad":
         n, india = len(cuad), None
         title = "Check of the transfer script on CUAD's test contracts (no Indian contracts)"
         results = evaluate(cuad, None)
-    else:
+    elif args.target == "incontract":
         contracts = load_export(args.export)
         require_in_corpus(contracts)
         scores, _ = score_classifier(bundle, contracts)
@@ -142,11 +185,24 @@ def main() -> None:
         india = {t: sum(t in c["gold"] for c in contracts) for t in groups()["india"]}
         results = evaluate(scores, cuad)
         record |= {"export_sha256": sha256(args.export), "contract_ids": [c["title"] for c in contracts]}
-    text = report(title, n, results, india)
+    else:
+        contracts = load_annotations(args.folder)
+        scores, _ = score_classifier(bundle, contracts)
+        n = len(contracts)
+        title = "CUAD-trained classifier on InContract, adjudicated labels"
+        note = ("Labels: the adjudicated labels (research/corpus/annotations/adjudicated/). How they were made, and "
+                "why scores against them are upper bounds, is in research/corpus/README.md, Adjudication.")
+        india = {t: sum(t in c["gold"] for c in contracts) for t in groups()["india"]}
+        clauses = clause_counts(contracts, [*groups()["shared"], *groups()["india"]])
+        results = evaluate(scores, cuad)
+        record |= {"labels": "adjudicated", "contract_ids": [c["title"] for c in contracts],
+                   "input_sha256": {f.name: sha256(f) for f in sorted(args.folder.glob("*.json"))},
+                   "labelled_clauses": clauses}
+    text = report(title, n, results, india, clauses, note)
     (out / "transfer.json").write_text(json.dumps(record | {"contracts": n, "results": results, "india_only": india},
                                                   indent=2) + "\n")
     (out / "transfer.md").write_text(text)
-    print(text)
+    return record, text
 
 
 if __name__ == "__main__":
