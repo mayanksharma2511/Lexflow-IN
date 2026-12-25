@@ -22,8 +22,8 @@ IN-LOAN-005,loan,https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/loa
 IN-LOAN-006,loan,https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/loans/Composite-Business-loan-Agreement-Term-loan.pdf,standard_format,2026-12-22,no,Pranshu
 IN-LOAN-007,loan,https://www.deutsche.bank.in/dam/india/pdf/UBL-Agreement.pdf,standard_format,2026-12-22,yes,Pranshu
 IN-DEB-001,debenture_subscription,https://www.sec.gov/Archives/edgar/data/1816319/000121390021019420/ff12021ex10-11_lytustech.htm,signed,2026-12-22,yes,Pranshu
-IN-DEB-002,debenture_subscription,https://www.sec.gov/Archives/edgar/data/1106056/000119312509126713/dex996.htm,signed,2026-12-22,no,Pranshu
-IN-DEB-003,debenture_subscription,https://www.sec.gov/Archives/edgar/data/1106056/000119312509126713/dex995.htm,signed,2026-12-22,no,Pranshu
+IN-DEB-002,debenture_subscription,https://www.sec.gov/Archives/edgar/data/1106056/000119312509126713/dex996.htm,signed,2026-12-22,yes,Pranshu
+IN-DEB-003,debenture_subscription,https://www.sec.gov/Archives/edgar/data/1106056/000119312509126713/dex995.htm,signed,2026-12-22,yes,Pranshu
 IN-SERV-002,services,https://www.sec.gov/Archives/edgar/data/1495153/000095012310068108/h04091exv10w6w1.htm,signed,2026-12-22,yes,Pranshu
 IN-SERV-003,services,https://www.sec.gov/Archives/edgar/data/1650575/000121390018008637/fs12018a2ex10-18_borqstechno.htm,standard_format,2026-12-22,no,Pranshu
 IN-SERV-004,services,https://www.sec.gov/Archives/edgar/data/1058299/000119312511132296/dex102.htm,signed,2026-12-22,yes,Pranshu
@@ -31,8 +31,8 @@ IN-SERV-005,services,https://www.sec.gov/Archives/edgar/data/1854275/00012139002
 IN-SUP-001,supply,https://www.sec.gov/Archives/edgar/data/1200375/000119312508080151/dex1013.htm,signed,2026-12-22,yes,Pranshu
 IN-SUP-002,supply,https://www.sec.gov/Archives/edgar/data/1342916/000106299309003883/exhibit10-18.htm,standard_format,2026-12-22,yes,Pranshu
 IN-LIC-001,software_licence,https://www.sec.gov/Archives/edgar/data/745274/000119312504156348/dex1045.htm,signed,2026-12-22,yes,Pranshu
-IN-JV-001,joint_venture,https://www.sec.gov/Archives/edgar/data/1004989/000091068005000288/india-agreement.txt,signed,2026-12-22,no,Pranshu
-IN-JV-002,joint_venture,https://www.sec.gov/Archives/edgar/data/790708/000095016803001327/dex1065.htm,signed,2026-12-22,no,Pranshu
+IN-JV-001,joint_venture,https://www.sec.gov/Archives/edgar/data/1004989/000091068005000288/india-agreement.txt,signed,2026-12-22,yes,Pranshu
+IN-JV-002,joint_venture,https://www.sec.gov/Archives/edgar/data/790708/000095016803001327/dex1065.htm,signed,2026-12-22,yes,Pranshu
 IN-JV-003,joint_venture,https://www.sec.gov/Archives/edgar/data/790708/000095016803001327/dex1066.htm,signed,2026-12-22,no,Pranshu
 IN-SHA-001,shareholders_agreement,https://www.sec.gov/Archives/edgar/data/1532981/000119312512141540/d282069dex102.htm,signed,2026-12-22,yes,Pranshu
 IN-GOV-001,conditions_of_contract,https://www.barc.gov.in/tenders/GCC-LPS.pdf,standard_format,2026-12-22,yes,Pranshu

@@ -57,19 +57,30 @@ labelling plan of 22 Dec 2026.
   Mayank and Pranshu, a separate step. The original datasets are never changed.
 - Contracts cleared later are annotated the same way.
 
-### Adjudication (25 Dec 2026)
+### Adjudication (25 Dec 2026, revised 26 Dec 2026)
 
 - The disagreements between Annotator 1 and Annotator 2 on the 23 contracts of 24 Dec 2026 were adjudicated by
   Mayank and Pranshu on 25 Dec 2026, using `annotation_guide.md` v1.1. A disagreement is a clause x clause type that
   only one annotator gave: 46 of them, in 45 clauses (recorded run
-  `research/results/annotation-disagreements/2026-12-24T140006`). Each got one decision, yes or no, in
-  `raw/annotations/adjudication/decisions.csv` (git-ignored; SHA-256
-  `3efa9be5de894f8a250d257e5c564cb764ccf0c9d0b94633ebcb6a1aff5a2b50`): 21 yes and 25 no.
+  `research/results/annotation-disagreements/2026-12-24T140006`). Each got one decision, yes or no: 21 yes and 25
+  no. The 25 Dec file is kept, git-ignored, as `raw/annotations/adjudication/decisions_2026-12-25_before_revision.csv`
+  (SHA-256 `3efa9be5de894f8a250d257e5c564cb764ccf0c9d0b94633ebcb6a1aff5a2b50`).
 - The committed copy is `annotations/adjudication/decisions_2026-12-25.csv` (SHA-256
   `4fb06eaf05a2e21f190fb5616aacc8a446aa81b772fb1fdd91a19a497d31590b`), with the columns n, contract_id, clause_id,
   type, annotator_1, annotator_2, decision, decided_by and note. The `recommended` and `reason` columns of the raw file
   are left out, because a reason quoted contract text; the decisions are the same, and the adjudicated dataset built
   from the copy is identical.
+- **Revision, 26 Dec 2026.** Mayank and Pranshu changed three Cap On Liability decisions from no to yes (rows 28, 29
+  and 44: IN-LIC-001-P043, IN-LIC-001-P048, IN-SUP-001-P249), so that clauses excluding categories of damages are
+  decided as in the agreed labels (guide v1.2 clarification under Cap On Liability). The revised decisions are 24 yes
+  and 22 no, in `raw/annotations/adjudication/decisions.csv` (git-ignored; SHA-256
+  `33c8eee0cd2832a82cbdc8aae45a57651ee380144bdc3891e946e6dca890abb8`), committed without the `recommended` and
+  `reason` columns as `annotations/adjudication/decisions_2026-12-26.csv` (SHA-256
+  `daf508015e4cef2fbbd40105e511f8be288de2f2fde3200d5aca717c4cfc1d1c`). `decisions_2026-12-25.csv` is kept unchanged.
+  The revision was made after the transfer study and its failure analysis of 26 Dec 2026
+  (`research/results/transfer-incontract/2026-12-26T011552`, `research/results/transfer-failures/2026-12-26T013353`),
+  which used the 25 Dec decisions. The adjudicated dataset in `annotations/adjudicated/` is still the one built from
+  the 25 Dec decisions; it has not been rebuilt.
 - The 277 clauses that were only marked ambiguous, with no type difference between the annotators, were **not
   adjudicated**. In the adjudicated dataset they keep the answer both annotators gave, and they remain flagged as
   ambiguous.
@@ -112,6 +123,10 @@ labelling plan of 22 Dec 2026.
 | IN-SHA-001 | Pranshu (tool-assisted) | 23 Dec 2026 | Mayank, 23 Dec 2026 |
 | IN-LEASE-002 | Pranshu (tool-assisted) | 23 Dec 2026 | Mayank, 23 Dec 2026 |
 | IN-SERV-002 | Pranshu (tool-assisted) | 23 Dec 2026 | Mayank, 23 Dec 2026 |
+| IN-DEB-002 | Pranshu (tool-assisted) | 26 Dec 2026 | Mayank, 26 Dec 2026 |
+| IN-JV-001 | Pranshu (tool-assisted) | 26 Dec 2026 | Mayank, 26 Dec 2026 |
+| IN-JV-002 | Pranshu (tool-assisted) | 26 Dec 2026 | Mayank, 26 Dec 2026 |
+| IN-DEB-003 | Pranshu (tool-assisted) | 26 Dec 2026 | Mayank, 26 Dec 2026 |
 
 ## Type mapping
 
