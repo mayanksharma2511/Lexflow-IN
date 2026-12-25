@@ -200,7 +200,7 @@ def test_report_has_only_shared_types():
     shared = transfer_eval.groups()["shared"]
     assert len(shared) == 14 and transfer_eval.groups()["india"] == common.incontract_types()[14:]
     # Invented scores for two test contracts; never written to research/results.
-    scores = [{t: {"labelled": True, "found": i == 0} for t in shared} for i in range(2)]
+    scores = [{t: {"labelled": True, "found": i == 0, "predicted": int(i == 0)} for t in shared} for i in range(2)]
     results = transfer_eval.evaluate(scores, None)
     assert list(results) == ["All shared types", *shared]
     assert results["All shared types"]["recall"] == 0.5
@@ -287,7 +287,7 @@ def test_load_annotations_requires_cleared_contracts(annotations, monkeypatch):
 
 def test_report_counts_labelled_clauses_and_flags_few():
     shared, india = transfer_eval.groups()["shared"], transfer_eval.groups()["india"]
-    scores = [{t: {"labelled": True, "found": i == 0} for t in shared} for i in range(2)]
+    scores = [{t: {"labelled": True, "found": i == 0, "predicted": int(i == 0)} for t in shared} for i in range(2)]
     results = transfer_eval.evaluate(scores, None)
     clauses = {t: 5 for t in shared + india} | {shared[0]: 4}
     text = transfer_eval.report("TEST FIXTURE", 2, results, {t: 1 for t in india}, clauses, "Labels: TEST FIXTURE.")
@@ -337,3 +337,20 @@ def test_only_keeps_the_named_contracts_and_refuses_unknown_ones():
     assert transfer_eval.only(contracts, ["FIXTURE-3", "FIXTURE-1"]) == [contracts[0], contracts[2]]
     with pytest.raises(ValueError, match="FIXTURE-9"):
         transfer_eval.only(contracts, ["FIXTURE-1", "FIXTURE-9"])
+
+
+def test_precision_and_f1_at_contract_level():
+    t = "Insurance"
+    # Invented scores for four test contracts; never written to research/results.
+    scores = [{t: {"labelled": True, "found": True, "predicted": 1}},    # correct
+              {t: {"labelled": True, "found": False, "predicted": 2}},   # labelled, but the prediction is elsewhere
+              {t: {"labelled": False, "found": False, "predicted": 1}},  # predicted without a label
+              {t: {"labelled": True, "found": False, "predicted": 0}}]   # missed
+    q = transfer_eval.precision_f1(transfer_eval.pf_counts(scores, [t]))
+    assert (q["found"], q["labelled"], q["predicted"]) == (1, 3, 3)
+    assert (q["false_positives_without_label"], q["false_positives_labelled_but_missed"]) == (1, 1)
+    assert q["precision"] == pytest.approx(1 / 3) and q["f1"] == pytest.approx(2 * 1 / (3 + 3))
+    assert q["precision_ci95"][0] <= q["precision"] <= q["precision_ci95"][1]
+    assert q == transfer_eval.precision_f1(transfer_eval.pf_counts(scores, [t]))  # same seed, same interval
+    none = transfer_eval.precision_f1(np.array([[0, 2, 0, 0]]))
+    assert none["precision"] is None and none["f1"] == 0.0

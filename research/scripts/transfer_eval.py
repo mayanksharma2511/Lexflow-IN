@@ -18,6 +18,12 @@ research/corpus/type_mapping.csv: shared types make up the main figure and are r
 India-only types, which the classifier does not know, are only counted. The script refuses a mapping row whose
 status is not shared, india_only or cuad_only.
 
+Precision and F1 are also reported, at contract x type, for InContract and for CUAD: an item is predicted if the
+classifier reports the type anywhere in the contract, and correct if the type is found there by the recall rule. So a
+false positive is either a type predicted where the labels have none, or a type predicted where it is labelled but
+no prediction matches a labelled clause; the two are counted separately. Precision = found / predicted, F1 = 2 x
+found / (labelled + predicted).
+
 Intervals are 95% percentile bootstrap intervals, resampling whole contracts. When every labelled clause is
 found (or none is), the interval has zero width; that is a limit of the method, not certainty, and is marked.
 """
@@ -40,6 +46,31 @@ def counts(scores: list[dict], types: list[str]) -> np.ndarray:
     """Contracts x (found, labelled), summed over the given types."""
     return np.array([[sum(s[t]["labelled"] and s[t]["found"] for t in types), sum(s[t]["labelled"] for t in types)]
                      for s in scores], dtype=int).reshape(-1, 2)
+
+
+def pf_counts(scores: list[dict], types: list[str]) -> np.ndarray:
+    """Contracts x (found, labelled, predicted, predicted without a label), summed over the given types."""
+    return np.array([[sum(s[t]["labelled"] and s[t]["found"] for t in types), sum(s[t]["labelled"] for t in types),
+                      sum(s[t]["predicted"] > 0 for t in types),
+                      sum(s[t]["predicted"] > 0 and not s[t]["labelled"] for t in types)] for s in scores],
+                    dtype=int).reshape(-1, 4)
+
+
+def precision_f1(c: np.ndarray) -> dict:
+    """Precision and F1 with bootstrap intervals over contracts (the same resamples for both)."""
+    found, labelled, predicted, unlabelled = (int(x) for x in c.sum(axis=0))
+    totals = c[np.random.default_rng(SEED).integers(0, len(c), (BOOTSTRAP_SAMPLES, len(c)))].sum(axis=1)
+    with np.errstate(invalid="ignore", divide="ignore"):
+        p, f1 = totals[:, 0] / totals[:, 2], 2 * totals[:, 0] / (totals[:, 1] + totals[:, 2])
+    out: dict = {"found": found, "labelled": labelled, "predicted": predicted, "false_positives": predicted - found,
+                 "false_positives_without_label": unlabelled,
+                 "false_positives_labelled_but_missed": predicted - found - unlabelled,
+                 "precision": None, "precision_ci95": None, "f1": None, "f1_ci95": None}
+    if predicted:
+        out |= {"precision": found / predicted, "precision_ci95": _interval(p)}
+    if labelled + predicted:
+        out |= {"f1": 2 * found / (labelled + predicted), "f1_ci95": _interval(f1)}
+    return out
 
 
 def _resampled_recall(c: np.ndarray, rng: np.random.Generator) -> np.ndarray:
@@ -92,10 +123,11 @@ def evaluate(scores: list[dict], baseline: list[dict] | None) -> dict:
     result = {}
     for name, types in rows.items():
         c = counts(scores, types)
-        result[name] = summarise(c)
+        result[name] = summarise(c) | {"precision_f1": precision_f1(pf_counts(scores, types))}
         if baseline is not None:
             b = counts(baseline, types)
-            result[name] |= {"cuad": summarise(b), "minus_cuad": difference(c, b)}
+            result[name] |= {"cuad": summarise(b) | {"precision_f1": precision_f1(pf_counts(baseline, types))},
+                             "minus_cuad": difference(c, b)}
     return result
 
 
@@ -105,6 +137,13 @@ def _cell(r: dict) -> str:
     low, high = r["ci95"]
     return f"{r['found']} of {r['labelled']}: {100 * r['recall']:.0f}% [{100 * low:.0f}, {100 * high:.0f}]" + (
         " (zero width)" if r["zero_width"] else "")
+
+
+def _ratio(q: dict, key: str) -> str:
+    if q[key] is None:
+        return "n/a"
+    low, high = q[f"{key}_ci95"]
+    return f"{100 * q[key]:.0f}% [{100 * low:.0f}, {100 * high:.0f}]"
 
 
 def only(contracts: list[dict], ids: list[str] | None) -> list[dict]:
@@ -140,6 +179,18 @@ def report(title: str, n: int, results: dict, india: dict[str, int] | None, clau
             d = r["minus_cuad"]
             line += f" {_cell(r['cuad'])} | " + (
                 f"{100 * d['difference']:+.0f} [{100 * d['ci95'][0]:+.0f}, {100 * d['ci95'][1]:+.0f}]" if d else "n/a") + " |"
+        lines.append(line)
+    lines += ["", "Precision and F1 at contract x type (predicted: the classifier reports the type in the contract; "
+              "correct: found by the recall rule). False positives: without a label / labelled but missed.", "",
+              "| Clause type | Predicted | Correct | False positives | Precision | F1 |"
+              + (" CUAD precision | CUAD F1 |" if compared else ""),
+              "|---|---|---|---|---|---|" + ("---|---|" if compared else "")]
+    for name, r in results.items():
+        q = r["precision_f1"]
+        line = (f"| {name} | {q['predicted']} | {q['found']} | {q['false_positives_without_label']} / "
+                f"{q['false_positives_labelled_but_missed']} | {_ratio(q, 'precision')} | {_ratio(q, 'f1')} |")
+        if compared:
+            line += f" {_ratio(r['cuad']['precision_f1'], 'precision')} | {_ratio(r['cuad']['precision_f1'], 'f1')} |"
         lines.append(line)
     if india is not None:
         lines += ["", "India-specific types (the CUAD classifier cannot find these):", "",
