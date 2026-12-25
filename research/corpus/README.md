@@ -89,8 +89,9 @@ contracts of 24 Dec 2026 (as revised on 26 Dec) and 12 for the 4 contracts clear
   12 with the revised ones (`transfer-incontract/2026-12-26T025108`); both runs are kept.
 - **4 more contracts, 26 Dec 2026.** The 4 contracts cleared on 26 Dec 2026 (IN-JV-002, IN-DEB-002, IN-JV-001,
   IN-DEB-003) have 12 clause x type disagreements, in 12 clauses (recorded run
-  `research/results/annotation-disagreements/2026-12-26T022015`). Mayank and Pranshu decided them on 26 Dec 2026:
-  4 yes and 8 no, in `raw/annotations/adjudication/decisions_new_2026-12-26.csv` (git-ignored;
+  `research/results/annotation-disagreements/2026-12-26T022015`). Mayank and Pranshu decided them on 26 Dec 2026,
+  using guide v1.2 (none of the 12 is a Cap On Liability decision, so the v1.2 clarification was not involved): 4 yes
+  and 8 no, in `raw/annotations/adjudication/decisions_new_2026-12-26.csv` (git-ignored;
   SHA-256 `17523656eab0543c90e459b7886b9ef4555c87e8ba1ff3e5e2ae2a0336a75711`), committed without the `recommended`
   and `reason` columns as `annotations/adjudication/decisions_new_2026-12-26.csv` (SHA-256
   `c97ca00e7ff203c041d3d9e8c392a4cd7cb50fbb59198823c853598011d8b325`).
