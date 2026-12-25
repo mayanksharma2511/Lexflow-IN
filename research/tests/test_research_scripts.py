@@ -294,3 +294,38 @@ def test_report_counts_labelled_clauses_and_flags_few():
     assert f"| {shared[0]} | shared | 4 (fewer than 5) |" in text
     assert f"| {shared[1]} | shared | 5 |" in text and f"| All shared types |  | {5 * 13 + 4} |" in text
     assert "Labels: TEST FIXTURE." in text
+
+
+# ----- transfer_failures.py -----
+
+def test_transfer_failures_lists_misses_and_near_misses(annotations, monkeypatch):
+    import transfer_failures as tf
+    folder, texts = annotations
+    contracts = common.load_annotations(folder, texts)  # Insurance on both passages, Audit Rights on the first
+    bundle = {"types": ["Insurance", "Audit Rights", "Exclusivity"],
+              "settings": {"Insurance": (0.9, 1), "Audit Rights": (0.8, 1), "Exclusivity": (0.8, 2)}}
+    probs = np.array([[0.85, 0.95, 0.0], [0.30, 0.10, 0.0]])  # Insurance: best 0.85, close below 0.9
+    monkeypatch.setattr(tf, "passages", lambda text: [FIRST, SECOND])
+    monkeypatch.setattr(tf, "probabilities", lambda b, t: probs)  # passages x the bundle's types
+    monkeypatch.setattr(tf, "score_classifier", lambda b, cs: (
+        [{"Insurance": {"found": False}, "Audit Rights": {"found": True}}], 0.0))
+    result = tf.analyse(bundle, contracts, folder, ("Insurance", "Audit Rights", "Exclusivity"))
+    ins = result["Insurance"]
+    assert (ins["threshold"], ins["top_k"]) == (0.9, 1)
+    [row] = ins["contracts"]
+    assert [x["clause_id"] for x in row["labelled_clauses"]] == ["FIXTURE-1-P001", "FIXTURE-1-P002"]
+    assert row["best"] == {"score": 0.85, "start": FIRST[0], "end": FIRST[1]} and not row["found"]
+    assert ins["summary"] == {"contracts_with_label": 1, "found": 0, "missed": 1, "missed_close": 1,
+                              "missed_close_on_labelled_clause": 1, "missed_with_a_passage_over_threshold": 0}
+    assert result["Audit Rights"]["summary"]["found"] == 1
+    assert result["Exclusivity"]["contracts"] == []  # no contract has the type
+    text = tf.report(result)
+    assert "| Insurance | 0.9 | 1 | 1 | 0 | 1 | 1 | 1 | 0 |" in text and "0.850" in text
+    tf.check_no_text([{"contract_id": "x", "text": text}], {"FIXTURE-1": TEXT})  # no contract text
+    assert A in tf.private_report(result, contracts)
+
+
+def test_close_means_at_most_0_1_below_the_threshold():
+    import transfer_failures as tf
+    assert tf.close(0.8, 0.9) and tf.close(0.85, 0.9)
+    assert not tf.close(0.79, 0.9) and not tf.close(0.9, 0.9) and not tf.close(None, 0.9)
