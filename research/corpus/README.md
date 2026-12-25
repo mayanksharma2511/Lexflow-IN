@@ -42,7 +42,7 @@ side of any train/test split.
 Team decision, 24 Dec 2026 (project guide's instruction). It replaces the double-annotated subset and the per-person
 labelling plan of 22 Dec 2026.
 
-- Every contract at `anonymised = yes` in `sources.csv` (23 on 24 Dec 2026) is annotated by both Annotator 1 and
+- Every contract at `anonymised = yes` in `sources.csv` (23 on 24 Dec 2026, 27 on 26 Dec 2026) is annotated by both Annotator 1 and
   Annotator 2, in two independent annotation runs under the same fixed instructions, built from
   `annotation_guide.md` v1.1 (`research/annotation/`, with the SHA-256 of every fixed input in `inputs.json`).
 - Each annotator annotates one contract at a time, in isolation, and never sees the other annotator's labels. Every
@@ -50,7 +50,8 @@ labelling plan of 22 Dec 2026.
 - Clauses are the passages of `passage_boundaries.py`, numbered `<contract_id>-P001`, ...; both annotators get the
   same clause list.
 - The two independent annotation datasets are frozen once complete (`raw/annotations/frozen_<date>/`, read-only,
-  with a manifest) and committed without text in `annotations/annotator_1/` and `annotations/annotator_2/`.
+  with a manifest; `frozen_2026-12-24` has 23 contracts, `frozen_2026-12-26` all 27, and its manifest checks that the
+  23 earlier files are byte-identical) and committed without text in `annotations/annotator_1/` and `annotations/annotator_2/`.
 - Inter-annotator agreement (Cohen's kappa) is computed by `research/scripts/kappa.py annotations` on clause x clause
   type (main unit) and contract x clause type (secondary), as a recorded run under `research/results/`.
 - Disagreements and ambiguous clauses are listed by `research/annotation/disagreements.py` for adjudication by
@@ -81,6 +82,9 @@ labelling plan of 22 Dec 2026.
   (`research/results/transfer-incontract/2026-12-26T011552`, `research/results/transfer-failures/2026-12-26T013353`),
   which used the 25 Dec decisions. The adjudicated dataset in `annotations/adjudicated/` is still the one built from
   the 25 Dec decisions; it has not been rebuilt.
+- The 4 contracts cleared on 26 Dec 2026 (IN-JV-002, IN-DEB-002, IN-JV-001, IN-DEB-003) have 12 clause x type
+  disagreements, in 12 clauses (`research/results/annotation-disagreements/2026-12-26T022015`). They are not decided
+  yet, so these contracts are not in the adjudicated dataset.
 - The 277 clauses that were only marked ambiguous, with no type difference between the annotators, were **not
   adjudicated**. In the adjudicated dataset they keep the answer both annotators gave, and they remain flagged as
   ambiguous.

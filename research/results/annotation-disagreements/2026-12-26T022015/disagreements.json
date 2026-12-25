@@ -1,0 +1,9141 @@
+[
+ {
+  "contract_id": "IN-DEB-002",
+  "clause_id": "IN-DEB-002-P161",
+  "only_1": [],
+  "only_2": [
+   "Security deposit and refund"
+  ],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": [
+   [
+    26396,
+    26491,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-DEB-002",
+  "clause_id": "IN-DEB-002-P171",
+  "only_1": [],
+  "only_2": [
+   "Security deposit and refund"
+  ],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": [
+   [
+    28363,
+    28454,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-DEB-002",
+  "clause_id": "IN-DEB-002-P189",
+  "only_1": [],
+  "only_2": [
+   "Security deposit and refund"
+  ],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": [
+   [
+    32098,
+    32339,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-DEB-002",
+  "clause_id": "IN-DEB-002-P251",
+  "only_1": [],
+  "only_2": [
+   "Change Of Control"
+  ],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": [
+   [
+    44847,
+    45356,
+    [
+     "Change Of Control"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-DEB-003",
+  "clause_id": "IN-DEB-003-P233",
+  "only_1": [
+   "Change Of Control"
+  ],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    40771,
+    40808,
+    [
+     "Change Of Control"
+    ]
+   ]
+  ],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-003",
+  "clause_id": "IN-DEB-003-P358",
+  "only_1": [],
+  "only_2": [
+   "Anti-Assignment"
+  ],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": [
+   [
+    66517,
+    66710,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-EMP-001",
+  "clause_id": "IN-EMP-001-P096",
+  "only_1": [
+   "Non-Compete"
+  ],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    15028,
+    15087,
+    [
+     "Non-Compete"
+    ]
+   ]
+  ],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-EMP-001",
+  "clause_id": "IN-EMP-001-P097",
+  "only_1": [
+   "Non-Compete"
+  ],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    15089,
+    15137,
+    [
+     "Non-Compete"
+    ]
+   ]
+  ],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-EMP-001",
+  "clause_id": "IN-EMP-001-P098",
+  "only_1": [
+   "Non-Compete"
+  ],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    15139,
+    15185,
+    [
+     "Non-Compete"
+    ]
+   ]
+  ],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-EMP-001",
+  "clause_id": "IN-EMP-001-P099",
+  "only_1": [
+   "Non-Compete"
+  ],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    15187,
+    15230,
+    [
+     "Non-Compete"
+    ]
+   ]
+  ],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-GOV-003",
+  "clause_id": "IN-GOV-003-P023",
+  "only_1": [],
+  "only_2": [
+   "Audit Rights"
+  ],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": [
+   [
+    6170,
+    6430,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-JV-001",
+  "clause_id": "IN-JV-001-P214",
+  "only_1": [],
+  "only_2": [
+   "Anti-Assignment"
+  ],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": [
+   [
+    40338,
+    40629,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-JV-002",
+  "clause_id": "IN-JV-002-P119",
+  "only_1": [],
+  "only_2": [
+   "Anti-Assignment"
+  ],
+  "both": [
+   "Lock-in period"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    24098,
+    24232,
+    [
+     "Lock-in period"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    24098,
+    24232,
+    [
+     "Lock-in period",
+     "Anti-Assignment"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-JV-002",
+  "clause_id": "IN-JV-002-P229",
+  "only_1": [],
+  "only_2": [
+   "License Grant"
+  ],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": [
+   [
+    43359,
+    43798,
+    [
+     "License Grant"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-JV-002",
+  "clause_id": "IN-JV-002-P232",
+  "only_1": [],
+  "only_2": [
+   "License Grant"
+  ],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": [
+   [
+    44417,
+    44647,
+    [
+     "License Grant"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-JV-002",
+  "clause_id": "IN-JV-002-P267",
+  "only_1": [],
+  "only_2": [
+   "Arbitration seat and jurisdiction"
+  ],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": [
+   [
+    51276,
+    51320,
+    [
+     "Arbitration seat and jurisdiction"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-JV-002",
+  "clause_id": "IN-JV-002-P273",
+  "only_1": [],
+  "only_2": [
+   "Arbitration seat and jurisdiction"
+  ],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": [
+   [
+    52474,
+    52518,
+    [
+     "Arbitration seat and jurisdiction"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-001",
+  "clause_id": "IN-LEASE-001-P022",
+  "only_1": [
+   "Effective Date"
+  ],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    4635,
+    4798,
+    [
+     "Effective Date"
+    ]
+   ]
+  ],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-001",
+  "clause_id": "IN-LEASE-001-P031",
+  "only_1": [
+   "Stamp duty and registration"
+  ],
+  "only_2": [],
+  "both": [
+   "Renewal Term"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    6693,
+    6963,
+    [
+     "Renewal Term",
+     "Stamp duty and registration"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    6693,
+    6963,
+    [
+     "Renewal Term"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-001",
+  "clause_id": "IN-LEASE-001-P045",
+  "only_1": [
+   "Security deposit and refund"
+  ],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    8929,
+    8974,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-002",
+  "clause_id": "IN-LEASE-002-P051",
+  "only_1": [],
+  "only_2": [
+   "Renewal Term"
+  ],
+  "both": [
+   "Lock-in period",
+   "Security deposit and refund"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    10799,
+    10964,
+    [
+     "Lock-in period",
+     "Security deposit and refund"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    10799,
+    10964,
+    [
+     "Renewal Term",
+     "Lock-in period",
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-002",
+  "clause_id": "IN-LEASE-002-P109",
+  "only_1": [],
+  "only_2": [
+   "Security deposit and refund"
+  ],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": [
+   [
+    16232,
+    16342,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-002",
+  "clause_id": "IN-LEASE-002-P129",
+  "only_1": [],
+  "only_2": [
+   "Security deposit and refund"
+  ],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": [
+   [
+    19223,
+    19389,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-002",
+  "clause_id": "IN-LEASE-002-P133",
+  "only_1": [],
+  "only_2": [
+   "Security deposit and refund"
+  ],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": [
+   [
+    19786,
+    19895,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-002",
+  "clause_id": "IN-LEASE-002-P234",
+  "only_1": [
+   "Audit Rights"
+  ],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    40216,
+    40490,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-011",
+  "clause_id": "IN-LEASE-011-P026",
+  "only_1": [],
+  "only_2": [
+   "Renewal Term"
+  ],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": [
+   [
+    4735,
+    4910,
+    [
+     "Renewal Term"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-011",
+  "clause_id": "IN-LEASE-011-P051",
+  "only_1": [],
+  "only_2": [
+   "Notice period"
+  ],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": [
+   [
+    8779,
+    8925,
+    [
+     "Notice period"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-011",
+  "clause_id": "IN-LEASE-011-P154",
+  "only_1": [
+   "Effective Date",
+   "Expiration Date"
+  ],
+  "only_2": [],
+  "both": [
+   "Security deposit and refund"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    29087,
+    29124,
+    [
+     "Effective Date",
+     "Expiration Date"
+    ]
+   ],
+   [
+    29126,
+    29212,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    29126,
+    29212,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-012",
+  "clause_id": "IN-LEASE-012-P053",
+  "only_1": [
+   "Renewal Term"
+  ],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    9083,
+    9232,
+    [
+     "Renewal Term"
+    ]
+   ]
+  ],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-012",
+  "clause_id": "IN-LEASE-012-P124",
+  "only_1": [],
+  "only_2": [
+   "License Grant"
+  ],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": [
+   [
+    21270,
+    21517,
+    [
+     "License Grant"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-012",
+  "clause_id": "IN-LEASE-012-P133",
+  "only_1": [],
+  "only_2": [
+   "Anti-Assignment"
+  ],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": [
+   [
+    23508,
+    23772,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-015",
+  "clause_id": "IN-LEASE-015-P060",
+  "only_1": [
+   "Security deposit and refund"
+  ],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    11084,
+    11579,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-015",
+  "clause_id": "IN-LEASE-015-P122",
+  "only_1": [
+   "Anti-Assignment"
+  ],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    25970,
+    26184,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-015",
+  "clause_id": "IN-LEASE-015-P141",
+  "only_1": [
+   "Security deposit and refund"
+  ],
+  "only_2": [],
+  "both": [
+   "Notice period"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    32322,
+    32745,
+    [
+     "Notice period",
+     "Security deposit and refund"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    32322,
+    32745,
+    [
+     "Notice period"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-015",
+  "clause_id": "IN-LEASE-015-P197",
+  "only_1": [],
+  "only_2": [
+   "Security deposit and refund"
+  ],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": [
+   [
+    41383,
+    41643,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-016",
+  "clause_id": "IN-LEASE-016-P027",
+  "only_1": [
+   "Renewal Term"
+  ],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [
+   [
+    5775,
+    6173,
+    [
+     "Renewal Term"
+    ]
+   ]
+  ],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-016",
+  "clause_id": "IN-LEASE-016-P045",
+  "only_1": [
+   "Renewal Term"
+  ],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [
+   [
+    10083,
+    10153,
+    [
+     "Renewal Term"
+    ]
+   ]
+  ],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-016",
+  "clause_id": "IN-LEASE-016-P097",
+  "only_1": [
+   "Anti-Assignment"
+  ],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    24593,
+    24977,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LIC-001",
+  "clause_id": "IN-LIC-001-P015",
+  "only_1": [],
+  "only_2": [
+   "License Grant"
+  ],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": [
+   [
+    2856,
+    2923,
+    [
+     "License Grant"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LIC-001",
+  "clause_id": "IN-LIC-001-P043",
+  "only_1": [],
+  "only_2": [
+   "Cap On Liability"
+  ],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": [
+   [
+    9974,
+    10241,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LIC-001",
+  "clause_id": "IN-LIC-001-P048",
+  "only_1": [],
+  "only_2": [
+   "Cap On Liability"
+  ],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": [
+   [
+    10599,
+    10754,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LOAN-007",
+  "clause_id": "IN-LOAN-007-P081",
+  "only_1": [
+   "Lock-in period"
+  ],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    20459,
+    20648,
+    [
+     "Lock-in period"
+    ]
+   ]
+  ],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LOAN-007",
+  "clause_id": "IN-LOAN-007-P156",
+  "only_1": [
+   "Change Of Control"
+  ],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [
+   [
+    36920,
+    37177,
+    [
+     "Change Of Control"
+    ]
+   ]
+  ],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LOAN-007",
+  "clause_id": "IN-LOAN-007-P237",
+  "only_1": [
+   "Anti-Assignment"
+  ],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    55789,
+    56235,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SERV-002",
+  "clause_id": "IN-SERV-002-P063",
+  "only_1": [
+   "Lock-in period"
+  ],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    7757,
+    7904,
+    [
+     "Lock-in period"
+    ]
+   ]
+  ],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SERV-002",
+  "clause_id": "IN-SERV-002-P250",
+  "only_1": [
+   "Cap On Liability"
+  ],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [
+   [
+    38897,
+    38975,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SERV-002",
+  "clause_id": "IN-SERV-002-P291",
+  "only_1": [],
+  "only_2": [
+   "Termination For Convenience"
+  ],
+  "both": [
+   "Lock-in period"
+  ],
+  "ambiguous": [],
+  "spans_1": [
+   [
+    46589,
+    46707,
+    [
+     "Lock-in period"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    46589,
+    46707,
+    [
+     "Lock-in period",
+     "Termination For Convenience"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-005",
+  "clause_id": "IN-SERV-005-P124",
+  "only_1": [
+   "Exclusivity"
+  ],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [
+   [
+    30193,
+    30357,
+    [
+     "Exclusivity"
+    ]
+   ]
+  ],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SHA-001",
+  "clause_id": "IN-SHA-001-P173",
+  "only_1": [
+   "Expiration Date"
+  ],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    32440,
+    32515,
+    [
+     "Expiration Date"
+    ]
+   ]
+  ],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SHA-001",
+  "clause_id": "IN-SHA-001-P174",
+  "only_1": [
+   "Expiration Date"
+  ],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    32521,
+    32593,
+    [
+     "Expiration Date"
+    ]
+   ]
+  ],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SHA-001",
+  "clause_id": "IN-SHA-001-P175",
+  "only_1": [
+   "Expiration Date"
+  ],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    32599,
+    32649,
+    [
+     "Expiration Date"
+    ]
+   ]
+  ],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SHA-001",
+  "clause_id": "IN-SHA-001-P176",
+  "only_1": [
+   "Expiration Date"
+  ],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    32655,
+    32701,
+    [
+     "Expiration Date"
+    ]
+   ]
+  ],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SHA-001",
+  "clause_id": "IN-SHA-001-P220",
+  "only_1": [
+   "Anti-Assignment"
+  ],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [
+   [
+    41308,
+    41471,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SHA-001",
+  "clause_id": "IN-SHA-001-P255",
+  "only_1": [
+   "Exclusivity"
+  ],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    47179,
+    47624,
+    [
+     "Exclusivity"
+    ]
+   ]
+  ],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SUP-001",
+  "clause_id": "IN-SUP-001-P043",
+  "only_1": [
+   "Audit Rights"
+  ],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    7444,
+    7701,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SUP-001",
+  "clause_id": "IN-SUP-001-P249",
+  "only_1": [
+   "Cap On Liability"
+  ],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    52349,
+    52767,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SUP-002",
+  "clause_id": "IN-SUP-002-P039",
+  "only_1": [],
+  "only_2": [
+   "Cap On Liability"
+  ],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": [
+   [
+    5439,
+    5736,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-DEB-001",
+  "clause_id": "IN-DEB-001-P042",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-001",
+  "clause_id": "IN-DEB-001-P043",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-001",
+  "clause_id": "IN-DEB-001-P044",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-001",
+  "clause_id": "IN-DEB-001-P052",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Insurance"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    7333,
+    7471,
+    [
+     "Insurance"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    7333,
+    7471,
+    [
+     "Insurance"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-DEB-001",
+  "clause_id": "IN-DEB-001-P056",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-001",
+  "clause_id": "IN-DEB-001-P058",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-002",
+  "clause_id": "IN-DEB-002-P047",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-002",
+  "clause_id": "IN-DEB-002-P048",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-002",
+  "clause_id": "IN-DEB-002-P128",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-002",
+  "clause_id": "IN-DEB-002-P155",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-002",
+  "clause_id": "IN-DEB-002-P156",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-002",
+  "clause_id": "IN-DEB-002-P158",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-002",
+  "clause_id": "IN-DEB-002-P159",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-002",
+  "clause_id": "IN-DEB-002-P160",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-002",
+  "clause_id": "IN-DEB-002-P196",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-002",
+  "clause_id": "IN-DEB-002-P212",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Change Of Control"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    37873,
+    37915,
+    [
+     "Change Of Control"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    37878,
+    37915,
+    [
+     "Change Of Control"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-DEB-002",
+  "clause_id": "IN-DEB-002-P242",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Stamp duty and registration"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    43776,
+    44067,
+    [
+     "Stamp duty and registration"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    43772,
+    44067,
+    [
+     "Stamp duty and registration"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-DEB-002",
+  "clause_id": "IN-DEB-002-P250",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Change Of Control"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    44649,
+    44845,
+    [
+     "Change Of Control"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    44645,
+    44845,
+    [
+     "Change Of Control"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-DEB-002",
+  "clause_id": "IN-DEB-002-P253",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Change Of Control"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    45491,
+    45687,
+    [
+     "Change Of Control"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    45487,
+    45687,
+    [
+     "Change Of Control"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-DEB-002",
+  "clause_id": "IN-DEB-002-P260",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-002",
+  "clause_id": "IN-DEB-002-P308",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Cap On Liability"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    59215,
+    59557,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    59215,
+    59557,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-DEB-002",
+  "clause_id": "IN-DEB-002-P326",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-003",
+  "clause_id": "IN-DEB-003-P047",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-003",
+  "clause_id": "IN-DEB-003-P159",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-003",
+  "clause_id": "IN-DEB-003-P160",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-003",
+  "clause_id": "IN-DEB-003-P163",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-003",
+  "clause_id": "IN-DEB-003-P165",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-003",
+  "clause_id": "IN-DEB-003-P177",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-003",
+  "clause_id": "IN-DEB-003-P197",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-003",
+  "clause_id": "IN-DEB-003-P207",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-003",
+  "clause_id": "IN-DEB-003-P248",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-003",
+  "clause_id": "IN-DEB-003-P262",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Stamp duty and registration"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    46829,
+    47124,
+    [
+     "Stamp duty and registration"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    46829,
+    47124,
+    [
+     "Stamp duty and registration"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-DEB-003",
+  "clause_id": "IN-DEB-003-P275",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-003",
+  "clause_id": "IN-DEB-003-P276",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-003",
+  "clause_id": "IN-DEB-003-P278",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-003",
+  "clause_id": "IN-DEB-003-P285",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-003",
+  "clause_id": "IN-DEB-003-P287",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-003",
+  "clause_id": "IN-DEB-003-P296",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-DEB-003",
+  "clause_id": "IN-DEB-003-P339",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Cap On Liability"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    63200,
+    63540,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    63200,
+    63540,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-DEB-003",
+  "clause_id": "IN-DEB-003-P375",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Expiration Date"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    69680,
+    69777,
+    [
+     "Expiration Date"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    69680,
+    69777,
+    [
+     "Expiration Date"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-EMP-001",
+  "clause_id": "IN-EMP-001-P033",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Insurance"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    3867,
+    4049,
+    [
+     "Insurance"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    3751,
+    4049,
+    [
+     "Insurance"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-EMP-001",
+  "clause_id": "IN-EMP-001-P034",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Insurance"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    4051,
+    4310,
+    [
+     "Insurance"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    4051,
+    4310,
+    [
+     "Insurance"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-EMP-001",
+  "clause_id": "IN-EMP-001-P044",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Notice period",
+   "Termination For Convenience"
+  ],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    6261,
+    6343,
+    [
+     "Termination For Convenience",
+     "Notice period"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    6261,
+    6343,
+    [
+     "Termination For Convenience",
+     "Notice period"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-EMP-001",
+  "clause_id": "IN-EMP-001-P052",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Notice period"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    7253,
+    7542,
+    [
+     "Notice period"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    7253,
+    7542,
+    [
+     "Notice period"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-EMP-001",
+  "clause_id": "IN-EMP-001-P053",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-EMP-001",
+  "clause_id": "IN-EMP-001-P054",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-EMP-001",
+  "clause_id": "IN-EMP-001-P092",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-EMP-001",
+  "clause_id": "IN-EMP-001-P104",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Exclusivity"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    16535,
+    16759,
+    [
+     "Exclusivity"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    16535,
+    16759,
+    [
+     "Exclusivity"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-GOV-001",
+  "clause_id": "IN-GOV-001-P004",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Effective Date"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    229,
+    354,
+    [
+     "Effective Date"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    229,
+    354,
+    [
+     "Effective Date"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-GOV-001",
+  "clause_id": "IN-GOV-001-P025",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Security deposit and refund"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    5521,
+    5710,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    5508,
+    5710,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-GOV-001",
+  "clause_id": "IN-GOV-001-P039",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Cap On Liability"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    9477,
+    9813,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    9477,
+    9813,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-GOV-001",
+  "clause_id": "IN-GOV-001-P040",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-GOV-001",
+  "clause_id": "IN-GOV-001-P041",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-GOV-001",
+  "clause_id": "IN-GOV-001-P042",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-GOV-001",
+  "clause_id": "IN-GOV-001-P056",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Cap On Liability"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    13117,
+    13455,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    13117,
+    13455,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-GOV-002",
+  "clause_id": "IN-GOV-002-P023",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Termination For Convenience"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    3074,
+    3801,
+    [
+     "Termination For Convenience"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    3074,
+    3801,
+    [
+     "Termination For Convenience"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-GOV-002",
+  "clause_id": "IN-GOV-002-P034",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-GOV-002",
+  "clause_id": "IN-GOV-002-P056",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-GOV-002",
+  "clause_id": "IN-GOV-002-P080",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-GOV-002",
+  "clause_id": "IN-GOV-002-P097",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-GOV-002",
+  "clause_id": "IN-GOV-002-P109",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-GOV-003",
+  "clause_id": "IN-GOV-003-P026",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Audit Rights"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    6769,
+    6933,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    6769,
+    6933,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-GOV-003",
+  "clause_id": "IN-GOV-003-P027",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Audit Rights"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    6934,
+    7204,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    6934,
+    7204,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-GOV-003",
+  "clause_id": "IN-GOV-003-P053",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-GOV-003",
+  "clause_id": "IN-GOV-003-P140",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-GOV-003",
+  "clause_id": "IN-GOV-003-P148",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-GOV-003",
+  "clause_id": "IN-GOV-003-P149",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Security deposit and refund"
+  ],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    30080,
+    30199,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    30080,
+    30199,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-GOV-003",
+  "clause_id": "IN-GOV-003-P155",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-GOV-003",
+  "clause_id": "IN-GOV-003-P168",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Termination For Convenience"
+  ],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    34925,
+    35056,
+    [
+     "Termination For Convenience"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    34887,
+    35056,
+    [
+     "Termination For Convenience"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-GOV-003",
+  "clause_id": "IN-GOV-003-P169",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Termination For Convenience"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    35057,
+    35307,
+    [
+     "Termination For Convenience"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    35057,
+    35307,
+    [
+     "Termination For Convenience"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-GOV-003",
+  "clause_id": "IN-GOV-003-P170",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-JV-001",
+  "clause_id": "IN-JV-001-P002",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Effective Date"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    60,
+    130,
+    [
+     "Effective Date"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    60,
+    130,
+    [
+     "Effective Date"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-JV-001",
+  "clause_id": "IN-JV-001-P070",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-JV-001",
+  "clause_id": "IN-JV-001-P201",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-JV-001",
+  "clause_id": "IN-JV-001-P206",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-JV-001",
+  "clause_id": "IN-JV-001-P222",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-JV-001",
+  "clause_id": "IN-JV-001-P232",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-JV-001",
+  "clause_id": "IN-JV-001-P241",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Change Of Control"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    47123,
+    47295,
+    [
+     "Change Of Control"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    47123,
+    47295,
+    [
+     "Change Of Control"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-JV-001",
+  "clause_id": "IN-JV-001-P243",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Change Of Control"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    47342,
+    47610,
+    [
+     "Change Of Control"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    47342,
+    47610,
+    [
+     "Change Of Control"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-JV-001",
+  "clause_id": "IN-JV-001-P271",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "License Grant"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    53057,
+    53439,
+    [
+     "License Grant"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    53057,
+    53439,
+    [
+     "License Grant"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-JV-001",
+  "clause_id": "IN-JV-001-P299",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-JV-001",
+  "clause_id": "IN-JV-001-P324",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Arbitration seat and jurisdiction"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    64751,
+    64793,
+    [
+     "Arbitration seat and jurisdiction"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    64751,
+    64793,
+    [
+     "Arbitration seat and jurisdiction"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-JV-002",
+  "clause_id": "IN-JV-002-P032",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Effective Date"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    7518,
+    7609,
+    [
+     "Effective Date"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    7518,
+    7609,
+    [
+     "Effective Date"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-JV-002",
+  "clause_id": "IN-JV-002-P062",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-JV-002",
+  "clause_id": "IN-JV-002-P117",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Anti-Assignment"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    23605,
+    23924,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    23605,
+    23924,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-JV-002",
+  "clause_id": "IN-JV-002-P132",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Anti-Assignment"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    26587,
+    26944,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    26587,
+    26944,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-JV-002",
+  "clause_id": "IN-JV-002-P139",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-JV-002",
+  "clause_id": "IN-JV-002-P163",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Exclusivity"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    30780,
+    30927,
+    [
+     "Exclusivity"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    30780,
+    30927,
+    [
+     "Exclusivity"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-JV-002",
+  "clause_id": "IN-JV-002-P175",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Audit Rights"
+  ],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    33069,
+    33333,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    33075,
+    33333,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-JV-002",
+  "clause_id": "IN-JV-002-P176",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Audit Rights"
+  ],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    33334,
+    33398,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    33334,
+    33398,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-JV-002",
+  "clause_id": "IN-JV-002-P177",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Audit Rights"
+  ],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    33400,
+    33620,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    33406,
+    33620,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-JV-002",
+  "clause_id": "IN-JV-002-P178",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Audit Rights"
+  ],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    33621,
+    33678,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    33621,
+    33678,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-JV-002",
+  "clause_id": "IN-JV-002-P187",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "License Grant"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    35091,
+    35303,
+    [
+     "License Grant"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    35097,
+    35303,
+    [
+     "License Grant"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-JV-002",
+  "clause_id": "IN-JV-002-P196",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-JV-002",
+  "clause_id": "IN-JV-002-P198",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Non-Compete"
+  ],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    37480,
+    37572,
+    [
+     "Non-Compete"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    37485,
+    37572,
+    [
+     "Non-Compete"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-JV-002",
+  "clause_id": "IN-JV-002-P199",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Non-Compete"
+  ],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    37573,
+    37957,
+    [
+     "Non-Compete"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    37573,
+    37957,
+    [
+     "Non-Compete"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-JV-002",
+  "clause_id": "IN-JV-002-P217",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Effective Date",
+   "Expiration Date"
+  ],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [
+   [
+    40824,
+    41052,
+    [
+     "Effective Date",
+     "Expiration Date"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    40824,
+    41052,
+    [
+     "Effective Date",
+     "Expiration Date"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-JV-002",
+  "clause_id": "IN-JV-002-P221",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-JV-002",
+  "clause_id": "IN-JV-002-P313",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-001",
+  "clause_id": "IN-LEASE-001-P021",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-001",
+  "clause_id": "IN-LEASE-001-P026",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Effective Date",
+   "Stamp duty and registration"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    5654,
+    5799,
+    [
+     "Effective Date",
+     "Stamp duty and registration"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    5654,
+    5799,
+    [
+     "Effective Date",
+     "Stamp duty and registration"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-001",
+  "clause_id": "IN-LEASE-001-P030",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Renewal Term"
+  ],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    6450,
+    6692,
+    [
+     "Renewal Term"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    6450,
+    6692,
+    [
+     "Renewal Term"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-001",
+  "clause_id": "IN-LEASE-001-P032",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Lock-in period",
+   "Security deposit and refund"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    6964,
+    7129,
+    [
+     "Lock-in period",
+     "Security deposit and refund"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    6964,
+    7129,
+    [
+     "Lock-in period",
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-001",
+  "clause_id": "IN-LEASE-001-P033",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Renewal Term"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    7131,
+    7287,
+    [
+     "Renewal Term"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    7131,
+    7287,
+    [
+     "Renewal Term"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-001",
+  "clause_id": "IN-LEASE-001-P056",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Security deposit and refund"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    10461,
+    10571,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    10461,
+    10571,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-001",
+  "clause_id": "IN-LEASE-001-P074",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Security deposit and refund"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    13410,
+    13579,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    13410,
+    13579,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-001",
+  "clause_id": "IN-LEASE-001-P075",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Security deposit and refund"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    13661,
+    13807,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    13580,
+    13807,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-001",
+  "clause_id": "IN-LEASE-001-P076",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Security deposit and refund"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    13808,
+    13962,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    13808,
+    13962,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-001",
+  "clause_id": "IN-LEASE-001-P120",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Insurance"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    22703,
+    22914,
+    [
+     "Insurance"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    22703,
+    22914,
+    [
+     "Insurance"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-001",
+  "clause_id": "IN-LEASE-001-P144",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Audit Rights"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    27920,
+    28197,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    27920,
+    28197,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-001",
+  "clause_id": "IN-LEASE-001-P154",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Cap On Liability"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    30119,
+    30473,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    30119,
+    30473,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-001",
+  "clause_id": "IN-LEASE-001-P158",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Lock-in period"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    31219,
+    31492,
+    [
+     "Lock-in period"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    31219,
+    31492,
+    [
+     "Lock-in period"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-001",
+  "clause_id": "IN-LEASE-001-P159",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-001",
+  "clause_id": "IN-LEASE-001-P160",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-001",
+  "clause_id": "IN-LEASE-001-P161",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-001",
+  "clause_id": "IN-LEASE-001-P171",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Notice period"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    34919,
+    35189,
+    [
+     "Notice period"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    34919,
+    35189,
+    [
+     "Notice period"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-001",
+  "clause_id": "IN-LEASE-001-P172",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Notice period",
+   "Security deposit and refund"
+  ],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [
+   [
+    35195,
+    35629,
+    [
+     "Notice period",
+     "Security deposit and refund"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    35195,
+    35629,
+    [
+     "Notice period",
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-002",
+  "clause_id": "IN-LEASE-002-P002",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Effective Date"
+  ],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    75,
+    239,
+    [
+     "Effective Date"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    75,
+    239,
+    [
+     "Effective Date"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-002",
+  "clause_id": "IN-LEASE-002-P031",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-002",
+  "clause_id": "IN-LEASE-002-P040",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-002",
+  "clause_id": "IN-LEASE-002-P041",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-002",
+  "clause_id": "IN-LEASE-002-P045",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Effective Date"
+  ],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    9259,
+    9409,
+    [
+     "Effective Date"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    9259,
+    9409,
+    [
+     "Effective Date"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-002",
+  "clause_id": "IN-LEASE-002-P050",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Renewal Term"
+  ],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [
+   [
+    10528,
+    10798,
+    [
+     "Renewal Term"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    10528,
+    10798,
+    [
+     "Renewal Term"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-002",
+  "clause_id": "IN-LEASE-002-P052",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Renewal Term"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    10966,
+    11122,
+    [
+     "Renewal Term"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    10966,
+    11122,
+    [
+     "Renewal Term"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-002",
+  "clause_id": "IN-LEASE-002-P096",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-002",
+  "clause_id": "IN-LEASE-002-P114",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Security deposit and refund"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    17026,
+    17198,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    17026,
+    17198,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-002",
+  "clause_id": "IN-LEASE-002-P116",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Security deposit and refund"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    17281,
+    17427,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    17281,
+    17427,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-002",
+  "clause_id": "IN-LEASE-002-P117",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Security deposit and refund"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    17428,
+    17582,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    17428,
+    17582,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-002",
+  "clause_id": "IN-LEASE-002-P163",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Security deposit and refund"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    25270,
+    25624,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    25267,
+    25624,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-002",
+  "clause_id": "IN-LEASE-002-P164",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Security deposit and refund"
+  ],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    25625,
+    25879,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    25625,
+    25879,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-002",
+  "clause_id": "IN-LEASE-002-P165",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Security deposit and refund"
+  ],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    25880,
+    26221,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    25880,
+    26221,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-002",
+  "clause_id": "IN-LEASE-002-P210",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Insurance"
+  ],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    34987,
+    35198,
+    [
+     "Insurance"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    34987,
+    35198,
+    [
+     "Insurance"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-002",
+  "clause_id": "IN-LEASE-002-P212",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Insurance"
+  ],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    35474,
+    35614,
+    [
+     "Insurance"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    35474,
+    35614,
+    [
+     "Insurance"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-002",
+  "clause_id": "IN-LEASE-002-P244",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Cap On Liability"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    42411,
+    42761,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    42411,
+    42761,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-002",
+  "clause_id": "IN-LEASE-002-P262",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Notice period",
+   "Security deposit and refund"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    46951,
+    47656,
+    [
+     "Notice period",
+     "Security deposit and refund"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    46951,
+    47656,
+    [
+     "Notice period",
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-009",
+  "clause_id": "IN-LEASE-009-P042",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-009",
+  "clause_id": "IN-LEASE-009-P046",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Renewal Term",
+   "Stamp duty and registration"
+  ],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [
+   [
+    6834,
+    7174,
+    [
+     "Stamp duty and registration",
+     "Renewal Term"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    6831,
+    7174,
+    [
+     "Stamp duty and registration",
+     "Renewal Term"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-009",
+  "clause_id": "IN-LEASE-009-P047",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Renewal Term"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    7175,
+    7414,
+    [
+     "Renewal Term"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    7175,
+    7414,
+    [
+     "Renewal Term"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-009",
+  "clause_id": "IN-LEASE-009-P074",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Audit Rights"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    13368,
+    13556,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    13353,
+    13556,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-009",
+  "clause_id": "IN-LEASE-009-P106",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Security deposit and refund"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    22126,
+    22459,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    22126,
+    22459,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-009",
+  "clause_id": "IN-LEASE-009-P110",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Security deposit and refund"
+  ],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    23466,
+    23790,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    23466,
+    23790,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-009",
+  "clause_id": "IN-LEASE-009-P119",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-009",
+  "clause_id": "IN-LEASE-009-P120",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-009",
+  "clause_id": "IN-LEASE-009-P122",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-009",
+  "clause_id": "IN-LEASE-009-P142",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Cap On Liability"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    29926,
+    30428,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    29926,
+    30428,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-009",
+  "clause_id": "IN-LEASE-009-P146",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-009",
+  "clause_id": "IN-LEASE-009-P148",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Anti-Assignment"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    31477,
+    31549,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    31477,
+    31549,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-009",
+  "clause_id": "IN-LEASE-009-P151",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Security deposit and refund"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    32115,
+    32413,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    32115,
+    32413,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-009",
+  "clause_id": "IN-LEASE-009-P155",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Lock-in period"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    32841,
+    32933,
+    [
+     "Lock-in period"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    32841,
+    32933,
+    [
+     "Lock-in period"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-009",
+  "clause_id": "IN-LEASE-009-P159",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-009",
+  "clause_id": "IN-LEASE-009-P174",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Security deposit and refund"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    37740,
+    38079,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    37740,
+    38079,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-009",
+  "clause_id": "IN-LEASE-009-P175",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Security deposit and refund"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    38085,
+    38382,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    38085,
+    38382,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-009",
+  "clause_id": "IN-LEASE-009-P176",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Security deposit and refund"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    38383,
+    38745,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    38383,
+    38745,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-011",
+  "clause_id": "IN-LEASE-011-P019",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Expiration Date"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    3750,
+    3809,
+    [
+     "Expiration Date"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    3750,
+    3809,
+    [
+     "Expiration Date"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-011",
+  "clause_id": "IN-LEASE-011-P024",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Renewal Term"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    4520,
+    4599,
+    [
+     "Renewal Term"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    4520,
+    4599,
+    [
+     "Renewal Term"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-011",
+  "clause_id": "IN-LEASE-011-P025",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Renewal Term"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    4600,
+    4734,
+    [
+     "Renewal Term"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    4600,
+    4734,
+    [
+     "Renewal Term"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-011",
+  "clause_id": "IN-LEASE-011-P028",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Notice period"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    5034,
+    5272,
+    [
+     "Notice period"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    5034,
+    5272,
+    [
+     "Notice period"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-011",
+  "clause_id": "IN-LEASE-011-P090",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Cap On Liability"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    17553,
+    17664,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    17553,
+    17664,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-011",
+  "clause_id": "IN-LEASE-011-P092",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Audit Rights"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    17916,
+    18032,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    17916,
+    18032,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-011",
+  "clause_id": "IN-LEASE-011-P100",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Notice period"
+  ],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [
+   [
+    20551,
+    21339,
+    [
+     "Notice period"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    20570,
+    21339,
+    [
+     "Notice period"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-011",
+  "clause_id": "IN-LEASE-011-P101",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Lock-in period"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    21340,
+    21397,
+    [
+     "Lock-in period"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    21340,
+    21397,
+    [
+     "Lock-in period"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-011",
+  "clause_id": "IN-LEASE-011-P105",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Anti-Assignment"
+  ],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    21559,
+    21933,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    21559,
+    21933,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-012",
+  "clause_id": "IN-LEASE-012-P003",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Effective Date"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    96,
+    176,
+    [
+     "Effective Date"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    96,
+    176,
+    [
+     "Effective Date"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-012",
+  "clause_id": "IN-LEASE-012-P010",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-012",
+  "clause_id": "IN-LEASE-012-P011",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-012",
+  "clause_id": "IN-LEASE-012-P025",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Security deposit and refund"
+  ],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [
+   [
+    4378,
+    4474,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    4378,
+    4474,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-012",
+  "clause_id": "IN-LEASE-012-P048",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "License Grant"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    7911,
+    8282,
+    [
+     "License Grant"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    7899,
+    8282,
+    [
+     "License Grant"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-012",
+  "clause_id": "IN-LEASE-012-P109",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Audit Rights"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    18721,
+    19038,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    18721,
+    19038,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-012",
+  "clause_id": "IN-LEASE-012-P129",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Anti-Assignment"
+  ],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    22623,
+    22898,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    22623,
+    22898,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-012",
+  "clause_id": "IN-LEASE-012-P131",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Anti-Assignment"
+  ],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    23063,
+    23209,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    23063,
+    23209,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-012",
+  "clause_id": "IN-LEASE-012-P143",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Notice period"
+  ],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [
+   [
+    26141,
+    26318,
+    [
+     "Notice period"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    26141,
+    26318,
+    [
+     "Notice period"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-012",
+  "clause_id": "IN-LEASE-012-P166",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-012",
+  "clause_id": "IN-LEASE-012-P193",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-012",
+  "clause_id": "IN-LEASE-012-P200",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-012",
+  "clause_id": "IN-LEASE-012-P202",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-012",
+  "clause_id": "IN-LEASE-012-P203",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-012",
+  "clause_id": "IN-LEASE-012-P223",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-012",
+  "clause_id": "IN-LEASE-012-P232",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-012",
+  "clause_id": "IN-LEASE-012-P238",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-013",
+  "clause_id": "IN-LEASE-013-P012",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Effective Date",
+   "Expiration Date",
+   "License Grant"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    2062,
+    2444,
+    [
+     "Effective Date",
+     "Expiration Date",
+     "License Grant"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    2062,
+    2444,
+    [
+     "Effective Date",
+     "Expiration Date",
+     "License Grant"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-013",
+  "clause_id": "IN-LEASE-013-P018",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-013",
+  "clause_id": "IN-LEASE-013-P039",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Audit Rights"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    9447,
+    9673,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    9447,
+    9673,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-013",
+  "clause_id": "IN-LEASE-013-P046",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-013",
+  "clause_id": "IN-LEASE-013-P093",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Arbitration seat and jurisdiction"
+  ],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    20516,
+    20590,
+    [
+     "Arbitration seat and jurisdiction"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    20516,
+    20590,
+    [
+     "Arbitration seat and jurisdiction"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-013",
+  "clause_id": "IN-LEASE-013-P096",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-013",
+  "clause_id": "IN-LEASE-013-P098",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-013",
+  "clause_id": "IN-LEASE-013-P111",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-013",
+  "clause_id": "IN-LEASE-013-P116",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Anti-Assignment",
+   "License Grant"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    25269,
+    25411,
+    [
+     "Anti-Assignment",
+     "License Grant"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    25269,
+    25411,
+    [
+     "Anti-Assignment",
+     "License Grant"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-014",
+  "clause_id": "IN-LEASE-014-P013",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Effective Date",
+   "Expiration Date",
+   "License Grant"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    2122,
+    2566,
+    [
+     "Effective Date",
+     "Expiration Date",
+     "License Grant"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    2122,
+    2566,
+    [
+     "Effective Date",
+     "Expiration Date",
+     "License Grant"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-014",
+  "clause_id": "IN-LEASE-014-P015",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Anti-Assignment",
+   "License Grant"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    2712,
+    2863,
+    [
+     "License Grant",
+     "Anti-Assignment"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    2712,
+    2863,
+    [
+     "License Grant",
+     "Anti-Assignment"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-014",
+  "clause_id": "IN-LEASE-014-P023",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "License Grant"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    5219,
+    5533,
+    [
+     "License Grant"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    5219,
+    5533,
+    [
+     "License Grant"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-014",
+  "clause_id": "IN-LEASE-014-P030",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "License Grant"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    7229,
+    7435,
+    [
+     "License Grant"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    7229,
+    7435,
+    [
+     "License Grant"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-014",
+  "clause_id": "IN-LEASE-014-P036",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Anti-Assignment"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    9615,
+    10194,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    9615,
+    10194,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-014",
+  "clause_id": "IN-LEASE-014-P037",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Anti-Assignment"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    10195,
+    10318,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    10195,
+    10318,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-014",
+  "clause_id": "IN-LEASE-014-P064",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Notice period"
+  ],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [
+   [
+    15406,
+    16009,
+    [
+     "Notice period"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    15406,
+    16009,
+    [
+     "Notice period"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-014",
+  "clause_id": "IN-LEASE-014-P070",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Cap On Liability"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    16747,
+    17440,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    16752,
+    17440,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-014",
+  "clause_id": "IN-LEASE-014-P071",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Cap On Liability"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    17442,
+    17778,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    17447,
+    17778,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-014",
+  "clause_id": "IN-LEASE-014-P087",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-014",
+  "clause_id": "IN-LEASE-014-P089",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Notice period"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    21656,
+    22074,
+    [
+     "Notice period"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    21656,
+    22074,
+    [
+     "Notice period"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-014",
+  "clause_id": "IN-LEASE-014-P094",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-014",
+  "clause_id": "IN-LEASE-014-P096",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-014",
+  "clause_id": "IN-LEASE-014-P097",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Notice period"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    23788,
+    24491,
+    [
+     "Notice period"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    23788,
+    24491,
+    [
+     "Notice period"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-014",
+  "clause_id": "IN-LEASE-014-P099",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-015",
+  "clause_id": "IN-LEASE-015-P021",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-015",
+  "clause_id": "IN-LEASE-015-P025",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Expiration Date",
+   "License Grant"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    4912,
+    5163,
+    [
+     "License Grant",
+     "Expiration Date"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    4912,
+    5163,
+    [
+     "License Grant",
+     "Expiration Date"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-015",
+  "clause_id": "IN-LEASE-015-P043",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-015",
+  "clause_id": "IN-LEASE-015-P049",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-015",
+  "clause_id": "IN-LEASE-015-P054",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-015",
+  "clause_id": "IN-LEASE-015-P070",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Security deposit and refund"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    13918,
+    14243,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    13918,
+    14243,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-015",
+  "clause_id": "IN-LEASE-015-P090",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Insurance"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    18500,
+    18703,
+    [
+     "Insurance"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    18500,
+    18703,
+    [
+     "Insurance"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-015",
+  "clause_id": "IN-LEASE-015-P104",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-015",
+  "clause_id": "IN-LEASE-015-P123",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Anti-Assignment"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    26185,
+    26698,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    26185,
+    26698,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-015",
+  "clause_id": "IN-LEASE-015-P124",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Anti-Assignment"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    26699,
+    27390,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    26699,
+    27390,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-015",
+  "clause_id": "IN-LEASE-015-P126",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Change Of Control"
+  ],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [
+   [
+    28108,
+    28538,
+    [
+     "Change Of Control"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    28108,
+    28538,
+    [
+     "Change Of Control"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-015",
+  "clause_id": "IN-LEASE-015-P129",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Audit Rights"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    28787,
+    29245,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    28787,
+    29245,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-015",
+  "clause_id": "IN-LEASE-015-P131",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-015",
+  "clause_id": "IN-LEASE-015-P138",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-015",
+  "clause_id": "IN-LEASE-015-P146",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-015",
+  "clause_id": "IN-LEASE-015-P147",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-015",
+  "clause_id": "IN-LEASE-015-P152",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-015",
+  "clause_id": "IN-LEASE-015-P160",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-015",
+  "clause_id": "IN-LEASE-015-P244",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-015",
+  "clause_id": "IN-LEASE-015-P247",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-016",
+  "clause_id": "IN-LEASE-016-P008",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Lock-in period"
+  ],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [
+   [
+    1222,
+    1485,
+    [
+     "Lock-in period"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    1229,
+    1485,
+    [
+     "Lock-in period"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-016",
+  "clause_id": "IN-LEASE-016-P009",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "License Grant"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    1487,
+    1794,
+    [
+     "License Grant"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    1493,
+    1794,
+    [
+     "License Grant"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-016",
+  "clause_id": "IN-LEASE-016-P013",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Expiration Date",
+   "License Grant",
+   "Lock-in period"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    2198,
+    2868,
+    [
+     "License Grant",
+     "Lock-in period",
+     "Expiration Date"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    2224,
+    2868,
+    [
+     "License Grant",
+     "Lock-in period",
+     "Expiration Date"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-016",
+  "clause_id": "IN-LEASE-016-P015",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Renewal Term"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    3022,
+    3146,
+    [
+     "Renewal Term"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    3022,
+    3146,
+    [
+     "Renewal Term"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-016",
+  "clause_id": "IN-LEASE-016-P017",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Effective Date",
+   "License Grant"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    3439,
+    3810,
+    [
+     "Effective Date",
+     "License Grant"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    3461,
+    3810,
+    [
+     "Effective Date",
+     "License Grant"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-016",
+  "clause_id": "IN-LEASE-016-P057",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Notice period",
+   "Security deposit and refund"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    13977,
+    14488,
+    [
+     "Security deposit and refund",
+     "Notice period"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    13982,
+    14488,
+    [
+     "Security deposit and refund",
+     "Notice period"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-016",
+  "clause_id": "IN-LEASE-016-P074",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Insurance"
+  ],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [
+   [
+    18407,
+    18861,
+    [
+     "Insurance"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    18413,
+    18861,
+    [
+     "Insurance"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-016",
+  "clause_id": "IN-LEASE-016-P078",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Audit Rights"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    19386,
+    19648,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    19392,
+    19648,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-016",
+  "clause_id": "IN-LEASE-016-P098",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LEASE-016",
+  "clause_id": "IN-LEASE-016-P104",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "License Grant"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    26689,
+    26926,
+    [
+     "License Grant"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    26689,
+    26926,
+    [
+     "License Grant"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-016",
+  "clause_id": "IN-LEASE-016-P105",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Insurance"
+  ],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [
+   [
+    26933,
+    27182,
+    [
+     "Insurance"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    26933,
+    27182,
+    [
+     "Insurance"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LEASE-016",
+  "clause_id": "IN-LEASE-016-P151",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LIC-001",
+  "clause_id": "IN-LIC-001-P008",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "License Grant"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    1104,
+    1367,
+    [
+     "License Grant"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    1104,
+    1367,
+    [
+     "License Grant"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LOAN-007",
+  "clause_id": "IN-LOAN-007-P014",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Effective Date"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    1948,
+    2057,
+    [
+     "Effective Date"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    1948,
+    2057,
+    [
+     "Effective Date"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LOAN-007",
+  "clause_id": "IN-LOAN-007-P167",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Termination For Convenience"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    39125,
+    39337,
+    [
+     "Termination For Convenience"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    39125,
+    39337,
+    [
+     "Termination For Convenience"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LOAN-007",
+  "clause_id": "IN-LOAN-007-P187",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LOAN-007",
+  "clause_id": "IN-LOAN-007-P196",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Stamp duty and registration"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    46930,
+    47154,
+    [
+     "Stamp duty and registration"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    46930,
+    47154,
+    [
+     "Stamp duty and registration"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LOAN-007",
+  "clause_id": "IN-LOAN-007-P197",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LOAN-007",
+  "clause_id": "IN-LOAN-007-P198",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LOAN-007",
+  "clause_id": "IN-LOAN-007-P227",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Change Of Control"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    54019,
+    54157,
+    [
+     "Change Of Control"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    54019,
+    54157,
+    [
+     "Change Of Control"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LOAN-007",
+  "clause_id": "IN-LOAN-007-P262",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LOAN-007",
+  "clause_id": "IN-LOAN-007-P263",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-LOAN-007",
+  "clause_id": "IN-LOAN-007-P333",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Cap On Liability"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    76593,
+    76950,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    76593,
+    76950,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-LOAN-007",
+  "clause_id": "IN-LOAN-007-P354",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Security deposit and refund"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    84880,
+    85130,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    84880,
+    85130,
+    [
+     "Security deposit and refund"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-001",
+  "clause_id": "IN-SERV-001-P008",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SERV-001",
+  "clause_id": "IN-SERV-001-P009",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SERV-001",
+  "clause_id": "IN-SERV-001-P031",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SERV-001",
+  "clause_id": "IN-SERV-001-P038",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Minimum Commitment"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    3770,
+    3890,
+    [
+     "Minimum Commitment"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    3770,
+    3890,
+    [
+     "Minimum Commitment"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-001",
+  "clause_id": "IN-SERV-001-P039",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SERV-001",
+  "clause_id": "IN-SERV-001-P063",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SERV-001",
+  "clause_id": "IN-SERV-001-P113",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SERV-001",
+  "clause_id": "IN-SERV-001-P127",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SERV-002",
+  "clause_id": "IN-SERV-002-P027",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Effective Date"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    2160,
+    2271,
+    [
+     "Effective Date"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    2160,
+    2271,
+    [
+     "Effective Date"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-002",
+  "clause_id": "IN-SERV-002-P105",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SERV-002",
+  "clause_id": "IN-SERV-002-P167",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "License Grant"
+  ],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    24386,
+    24570,
+    [
+     "License Grant"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    24386,
+    24570,
+    [
+     "License Grant"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-002",
+  "clause_id": "IN-SERV-002-P171",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "License Grant"
+  ],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    25060,
+    25146,
+    [
+     "License Grant"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    25060,
+    25146,
+    [
+     "License Grant"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-002",
+  "clause_id": "IN-SERV-002-P172",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "License Grant"
+  ],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    25148,
+    25173,
+    [
+     "License Grant"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    25148,
+    25173,
+    [
+     "License Grant"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-002",
+  "clause_id": "IN-SERV-002-P174",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SERV-002",
+  "clause_id": "IN-SERV-002-P205",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SERV-002",
+  "clause_id": "IN-SERV-002-P249",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Cap On Liability"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    38188,
+    38890,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    38188,
+    38890,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-002",
+  "clause_id": "IN-SERV-002-P256",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Cap On Liability"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    39761,
+    40372,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    39761,
+    40372,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-002",
+  "clause_id": "IN-SERV-002-P276",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Arbitration seat and jurisdiction"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    44156,
+    44309,
+    [
+     "Arbitration seat and jurisdiction"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    44188,
+    44309,
+    [
+     "Arbitration seat and jurisdiction"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-002",
+  "clause_id": "IN-SERV-002-P277",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Arbitration seat and jurisdiction"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    44316,
+    44441,
+    [
+     "Arbitration seat and jurisdiction"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    44316,
+    44441,
+    [
+     "Arbitration seat and jurisdiction"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-002",
+  "clause_id": "IN-SERV-002-P278",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Arbitration seat and jurisdiction"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    44448,
+    44614,
+    [
+     "Arbitration seat and jurisdiction"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    44448,
+    44614,
+    [
+     "Arbitration seat and jurisdiction"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-002",
+  "clause_id": "IN-SERV-002-P279",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Arbitration seat and jurisdiction"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    44621,
+    44822,
+    [
+     "Arbitration seat and jurisdiction"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    44621,
+    44822,
+    [
+     "Arbitration seat and jurisdiction"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-002",
+  "clause_id": "IN-SERV-002-P280",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Arbitration seat and jurisdiction"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    44830,
+    45029,
+    [
+     "Arbitration seat and jurisdiction"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    44830,
+    45029,
+    [
+     "Arbitration seat and jurisdiction"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-002",
+  "clause_id": "IN-SERV-002-P281",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Arbitration seat and jurisdiction"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    45038,
+    45196,
+    [
+     "Arbitration seat and jurisdiction"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    45038,
+    45196,
+    [
+     "Arbitration seat and jurisdiction"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-002",
+  "clause_id": "IN-SERV-002-P282",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Arbitration seat and jurisdiction"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    45197,
+    45300,
+    [
+     "Arbitration seat and jurisdiction"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    45197,
+    45300,
+    [
+     "Arbitration seat and jurisdiction"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-002",
+  "clause_id": "IN-SERV-002-P283",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Arbitration seat and jurisdiction"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    45302,
+    45443,
+    [
+     "Arbitration seat and jurisdiction"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    45302,
+    45443,
+    [
+     "Arbitration seat and jurisdiction"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-002",
+  "clause_id": "IN-SERV-002-P284",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Arbitration seat and jurisdiction"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    45444,
+    45541,
+    [
+     "Arbitration seat and jurisdiction"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    45444,
+    45541,
+    [
+     "Arbitration seat and jurisdiction"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-002",
+  "clause_id": "IN-SERV-002-P286",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Effective Date",
+   "Expiration Date"
+  ],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [
+   [
+    45609,
+    45957,
+    [
+     "Effective Date",
+     "Expiration Date"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    45609,
+    45957,
+    [
+     "Effective Date",
+     "Expiration Date"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-002",
+  "clause_id": "IN-SERV-002-P287",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SERV-002",
+  "clause_id": "IN-SERV-002-P299",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Renewal Term"
+  ],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [
+   [
+    48220,
+    48729,
+    [
+     "Renewal Term"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    48220,
+    48729,
+    [
+     "Renewal Term"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-002",
+  "clause_id": "IN-SERV-002-P303",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SERV-002",
+  "clause_id": "IN-SERV-002-P332",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Non-Compete"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    53924,
+    54199,
+    [
+     "Non-Compete"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    53924,
+    54199,
+    [
+     "Non-Compete"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-002",
+  "clause_id": "IN-SERV-002-P333",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Non-Compete"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    54200,
+    54382,
+    [
+     "Non-Compete"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    54200,
+    54382,
+    [
+     "Non-Compete"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-002",
+  "clause_id": "IN-SERV-002-P340",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Anti-Assignment"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    55124,
+    55375,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    55124,
+    55375,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-002",
+  "clause_id": "IN-SERV-002-P369",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SERV-004",
+  "clause_id": "IN-SERV-004-P011",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Exclusivity"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    1926,
+    2172,
+    [
+     "Exclusivity"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    1926,
+    2172,
+    [
+     "Exclusivity"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-004",
+  "clause_id": "IN-SERV-004-P022",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Stamp duty and registration"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    4086,
+    4373,
+    [
+     "Stamp duty and registration"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    4086,
+    4373,
+    [
+     "Stamp duty and registration"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-004",
+  "clause_id": "IN-SERV-004-P023",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Stamp duty and registration"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    4374,
+    4497,
+    [
+     "Stamp duty and registration"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    4374,
+    4497,
+    [
+     "Stamp duty and registration"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-004",
+  "clause_id": "IN-SERV-004-P028",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SERV-004",
+  "clause_id": "IN-SERV-004-P037",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Expiration Date"
+  ],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    7271,
+    7439,
+    [
+     "Expiration Date"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    7271,
+    7439,
+    [
+     "Expiration Date"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-004",
+  "clause_id": "IN-SERV-004-P046",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SERV-004",
+  "clause_id": "IN-SERV-004-P049",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Expiration Date"
+  ],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    9399,
+    9486,
+    [
+     "Expiration Date"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    9399,
+    9486,
+    [
+     "Expiration Date"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-004",
+  "clause_id": "IN-SERV-004-P050",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Expiration Date"
+  ],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    9487,
+    9587,
+    [
+     "Expiration Date"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    9487,
+    9587,
+    [
+     "Expiration Date"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-004",
+  "clause_id": "IN-SERV-004-P060",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SERV-004",
+  "clause_id": "IN-SERV-004-P062",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Anti-Assignment"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    13121,
+    13326,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    13121,
+    13326,
+    [
+     "Anti-Assignment"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-005",
+  "clause_id": "IN-SERV-005-P069",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SERV-005",
+  "clause_id": "IN-SERV-005-P070",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SERV-005",
+  "clause_id": "IN-SERV-005-P071",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Non-Compete"
+  ],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    14799,
+    15024,
+    [
+     "Non-Compete"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    14799,
+    15024,
+    [
+     "Non-Compete"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-005",
+  "clause_id": "IN-SERV-005-P078",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SERV-005",
+  "clause_id": "IN-SERV-005-P079",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SERV-005",
+  "clause_id": "IN-SERV-005-P080",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SERV-005",
+  "clause_id": "IN-SERV-005-P082",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SERV-005",
+  "clause_id": "IN-SERV-005-P083",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SERV-005",
+  "clause_id": "IN-SERV-005-P125",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Exclusivity"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    30358,
+    30575,
+    [
+     "Exclusivity"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    30358,
+    30575,
+    [
+     "Exclusivity"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-005",
+  "clause_id": "IN-SERV-005-P154",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Governing Law"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    37749,
+    37943,
+    [
+     "Governing Law"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    37749,
+    37943,
+    [
+     "Governing Law"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-005",
+  "clause_id": "IN-SERV-005-P158",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Arbitration seat and jurisdiction",
+   "Governing Law"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    38757,
+    38913,
+    [
+     "Arbitration seat and jurisdiction",
+     "Governing Law"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    38757,
+    38913,
+    [
+     "Arbitration seat and jurisdiction",
+     "Governing Law"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-005",
+  "clause_id": "IN-SERV-005-P159",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Arbitration seat and jurisdiction"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    38914,
+    39030,
+    [
+     "Arbitration seat and jurisdiction"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    38914,
+    39030,
+    [
+     "Arbitration seat and jurisdiction"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SERV-005",
+  "clause_id": "IN-SERV-005-P175",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SHA-001",
+  "clause_id": "IN-SHA-001-P088",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SHA-001",
+  "clause_id": "IN-SHA-001-P121",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Exclusivity"
+  ],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [
+   [
+    20822,
+    21231,
+    [
+     "Exclusivity"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    20822,
+    21231,
+    [
+     "Exclusivity"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SHA-001",
+  "clause_id": "IN-SHA-001-P126",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SHA-001",
+  "clause_id": "IN-SHA-001-P163",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Non-Compete"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    31034,
+    31073,
+    [
+     "Non-Compete"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    31034,
+    31073,
+    [
+     "Non-Compete"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SHA-001",
+  "clause_id": "IN-SHA-001-P164",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Non-Compete"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    31078,
+    31306,
+    [
+     "Non-Compete"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    31078,
+    31306,
+    [
+     "Non-Compete"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SHA-001",
+  "clause_id": "IN-SHA-001-P165",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Non-Compete"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    31311,
+    31368,
+    [
+     "Non-Compete"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    31311,
+    31368,
+    [
+     "Non-Compete"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SHA-001",
+  "clause_id": "IN-SHA-001-P166",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Non-Compete"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    31373,
+    31444,
+    [
+     "Non-Compete"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    31373,
+    31444,
+    [
+     "Non-Compete"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SHA-001",
+  "clause_id": "IN-SHA-001-P167",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Non-Compete"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    31453,
+    31517,
+    [
+     "Non-Compete"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    31453,
+    31517,
+    [
+     "Non-Compete"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SHA-001",
+  "clause_id": "IN-SHA-001-P172",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Effective Date",
+   "Expiration Date"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    32342,
+    32434,
+    [
+     "Effective Date",
+     "Expiration Date"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    32342,
+    32434,
+    [
+     "Effective Date",
+     "Expiration Date"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SHA-001",
+  "clause_id": "IN-SHA-001-P178",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Notice period"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    32747,
+    32900,
+    [
+     "Notice period"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    32747,
+    32900,
+    [
+     "Notice period"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SHA-001",
+  "clause_id": "IN-SHA-001-P182",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Notice period"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    33323,
+    33882,
+    [
+     "Notice period"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    33323,
+    33882,
+    [
+     "Notice period"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SHA-001",
+  "clause_id": "IN-SHA-001-P214",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Audit Rights"
+  ],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [
+   [
+    39644,
+    39790,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    39644,
+    39790,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SHA-001",
+  "clause_id": "IN-SHA-001-P242",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SHA-001",
+  "clause_id": "IN-SHA-001-P257",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Exclusivity"
+  ],
+  "ambiguous": [
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    48332,
+    48562,
+    [
+     "Exclusivity"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    48332,
+    48562,
+    [
+     "Exclusivity"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SHA-001",
+  "clause_id": "IN-SHA-001-P274",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SUP-001",
+  "clause_id": "IN-SUP-001-P040",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SUP-001",
+  "clause_id": "IN-SUP-001-P045",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SUP-001",
+  "clause_id": "IN-SUP-001-P071",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SUP-001",
+  "clause_id": "IN-SUP-001-P072",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SUP-001",
+  "clause_id": "IN-SUP-001-P073",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SUP-001",
+  "clause_id": "IN-SUP-001-P088",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SUP-001",
+  "clause_id": "IN-SUP-001-P098",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Audit Rights"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    18726,
+    19142,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    18726,
+    19142,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SUP-001",
+  "clause_id": "IN-SUP-001-P099",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Audit Rights"
+  ],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [
+   [
+    19143,
+    19304,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    19143,
+    19304,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SUP-001",
+  "clause_id": "IN-SUP-001-P102",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Audit Rights"
+  ],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [
+   [
+    19511,
+    19554,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    19511,
+    19554,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SUP-001",
+  "clause_id": "IN-SUP-001-P104",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Audit Rights"
+  ],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [
+   [
+    19664,
+    19817,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    19664,
+    19817,
+    [
+     "Audit Rights"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SUP-001",
+  "clause_id": "IN-SUP-001-P185",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Exclusivity"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    36243,
+    36406,
+    [
+     "Exclusivity"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    36243,
+    36406,
+    [
+     "Exclusivity"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SUP-001",
+  "clause_id": "IN-SUP-001-P208",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Arbitration seat and jurisdiction"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    43009,
+    43075,
+    [
+     "Arbitration seat and jurisdiction"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    43009,
+    43075,
+    [
+     "Arbitration seat and jurisdiction"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SUP-001",
+  "clause_id": "IN-SUP-001-P224",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Arbitration seat and jurisdiction"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    46465,
+    46717,
+    [
+     "Arbitration seat and jurisdiction"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    46465,
+    46717,
+    [
+     "Arbitration seat and jurisdiction"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SUP-001",
+  "clause_id": "IN-SUP-001-P228",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Effective Date",
+   "Expiration Date"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    47634,
+    47907,
+    [
+     "Expiration Date",
+     "Effective Date"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    47634,
+    47907,
+    [
+     "Expiration Date",
+     "Effective Date"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SUP-002",
+  "clause_id": "IN-SUP-002-P017",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SUP-002",
+  "clause_id": "IN-SUP-002-P026",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Minimum Commitment"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    3290,
+    3577,
+    [
+     "Minimum Commitment"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    3290,
+    3577,
+    [
+     "Minimum Commitment"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SUP-002",
+  "clause_id": "IN-SUP-002-P027",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SUP-002",
+  "clause_id": "IN-SUP-002-P051",
+  "only_1": [],
+  "only_2": [],
+  "both": [
+   "Cap On Liability"
+  ],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [
+   [
+    9148,
+    9479,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ],
+  "spans_2": [
+   [
+    9148,
+    9479,
+    [
+     "Cap On Liability"
+    ]
+   ]
+  ]
+ },
+ {
+  "contract_id": "IN-SUP-002",
+  "clause_id": "IN-SUP-002-P052",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ },
+ {
+  "contract_id": "IN-SUP-002",
+  "clause_id": "IN-SUP-002-P060",
+  "only_1": [],
+  "only_2": [],
+  "both": [],
+  "ambiguous": [
+   "Annotator 1",
+   "Annotator 2"
+  ],
+  "spans_1": [],
+  "spans_2": []
+ }
+]

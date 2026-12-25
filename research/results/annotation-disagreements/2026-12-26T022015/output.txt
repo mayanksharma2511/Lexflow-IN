@@ -1,0 +1,10 @@
+Private copy with clause text: /Users/mayanksharma/lexflow-in/research/corpus/raw/annotations/disagreements_private.md
+# Disagreements between Annotator 1 and Annotator 2
+
+For adjudication by Mayank and Pranshu. Nothing here is adjudicated, and neither dataset is changed. Only clause IDs, character offsets and labels are listed; the clause text is in a private copy.
+
+- Contracts: 27
+- Clauses where the annotators differ on at least one type: 57
+- Clause-type disagreements (a type given by only one annotator): 58
+- Clauses marked ambiguous by either annotator: 395 (Annotator 1: 325, Annotator 2: 326)
+

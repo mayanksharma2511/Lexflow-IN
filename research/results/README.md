@@ -7,13 +7,14 @@ Each folder is `<experiment>/<start time>/`, made by `research/scripts/record_ru
   measurement on this Mac needs administrator access. The model file stays on the computer that ran it;
   `metrics.json` has its SHA-256.
 - `transfer-check-cuad`: a check that the transfer script works, on CUAD's test contracts. It is not a transfer result.
-- `annotation-kappa`: inter-annotator agreement (Cohen's kappa) between Annotator 1 and Annotator 2 on the 23
-  contracts of 24 Dec 2026, by clause x clause type (main unit) and contract x clause type. Latest run:
-  `2026-12-24T140006`, with 95% bootstrap intervals for the pooled kappa (2,000 contract resamples, seed 2027). The
-  earlier run `2026-12-24T113749` has the same kappas without intervals.
+- `annotation-kappa`: inter-annotator agreement (Cohen's kappa) between Annotator 1 and Annotator 2, by clause x
+  clause type (main unit) and contract x clause type, with 95% bootstrap intervals for the pooled kappa (2,000
+  contract resamples, seed 2027). Latest run: `2026-12-26T022007`, on all 27 cleared contracts. `2026-12-24T140006`
+  is the same analysis on the 23 contracts of 24 Dec 2026; `2026-12-24T113749` has those kappas without intervals.
 - `annotation-disagreements`: the clauses where the two annotators differ on a type, then those only marked
-  ambiguous, for adjudication (IDs, offsets and labels only). Latest run: `2026-12-24T140006` (differing clauses
-  first). The earlier run `2026-12-24T113758` has the same rows in contract order.
+  ambiguous, for adjudication (IDs, offsets and labels only). Latest run: `2026-12-26T022015`, on all 27 contracts.
+  `2026-12-24T140006` is the list for the 23 contracts that the 25 Dec adjudication decided; `2026-12-24T113758` has
+  the same rows in contract order.
 - `annotation-adjudicated`: Annotator 1 and Annotator 2 scored against the adjudicated labels of 25 Dec 2026 (clause x
   clause type: precision, recall, F1, Cohen's kappa). Latest run: `2026-12-25T030651`. Because the adjudicated labels
   keep every answer the annotators shared, these scores are upper bounds (see `research/corpus/README.md`,
