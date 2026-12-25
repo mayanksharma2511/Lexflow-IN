@@ -4,12 +4,13 @@ Run from backend/ through record_run.py:
 
     ... -- python ../research/scripts/transfer_eval.py cuad                    # CUAD's test contracts
     ... -- python ../research/scripts/transfer_eval.py incontract EXPORT.json  # labelled Indian contracts
-    ... -- python ../research/scripts/transfer_eval.py incontract-adjudicated [DIR]  # the adjudicated labels
+    ... -- python ../research/scripts/transfer_eval.py incontract-adjudicated [DIR] [--contracts ID,ID,...]
 
 `incontract` and `incontract-adjudicated` also score CUAD's test contracts and report the difference (Indian minus
 CUAD). `incontract-adjudicated` reads research/corpus/annotations/adjudicated/ (or DIR) with common.load_annotations,
 also counts the labelled clauses per type (types with fewer than 5 are flagged), and runs CodeCarbon (offline, India's
-grid) around the whole run; everything else is the same as `incontract`.
+grid) around the whole run; everything else is the same as `incontract`. With --contracts, only those contracts of
+DIR are scored (e.g. the 23 contracts of an earlier study); an ID that is not in DIR stops the run.
 
 A labelled clause type counts as found in a contract by the same rule as backend/evaluation/cuad_eval.py.
 The classifier and its thresholds are used as trained on CUAD; nothing is tuned here. Types are grouped by
@@ -106,6 +107,16 @@ def _cell(r: dict) -> str:
         " (zero width)" if r["zero_width"] else "")
 
 
+def only(contracts: list[dict], ids: list[str] | None) -> list[dict]:
+    """The contracts with the given IDs, in the folder's order; all of them without IDs."""
+    if ids is None:
+        return contracts
+    missing = sorted(set(ids) - {c["title"] for c in contracts})
+    if missing:
+        raise ValueError(f"Not in the dataset: {', '.join(missing)}")
+    return [c for c in contracts if c["title"] in set(ids)]
+
+
 def clause_counts(contracts: list[dict], types: list[str]) -> dict[str, int]:
     """Labelled clauses (spans) per type, over all contracts."""
     return {t: sum(len(c["gold"].get(t, [])) for c in contracts) for t in types}
@@ -147,7 +158,9 @@ def main() -> None:
     sub = parser.add_subparsers(dest="target", required=True)
     sub.add_parser("cuad")
     sub.add_parser("incontract").add_argument("export", type=Path)
-    sub.add_parser("incontract-adjudicated").add_argument("folder", type=Path, nargs="?", default=ADJUDICATED)
+    adjudicated = sub.add_parser("incontract-adjudicated")
+    adjudicated.add_argument("folder", type=Path, nargs="?", default=ADJUDICATED)
+    adjudicated.add_argument("--contracts", type=lambda v: [x.strip() for x in v.split(",") if x.strip()])
     args = parser.parse_args()
     out = run_dir()
     if args.target == "incontract-adjudicated":
@@ -186,7 +199,7 @@ def run(args: argparse.Namespace, out: Path) -> tuple[dict, str]:
         results = evaluate(scores, cuad)
         record |= {"export_sha256": sha256(args.export), "contract_ids": [c["title"] for c in contracts]}
     else:
-        contracts = load_annotations(args.folder)
+        contracts = only(load_annotations(args.folder), args.contracts)
         scores, _ = score_classifier(bundle, contracts)
         n = len(contracts)
         title = "CUAD-trained classifier on InContract, adjudicated labels"
@@ -196,7 +209,7 @@ def run(args: argparse.Namespace, out: Path) -> tuple[dict, str]:
         clauses = clause_counts(contracts, [*groups()["shared"], *groups()["india"]])
         results = evaluate(scores, cuad)
         record |= {"labels": "adjudicated", "contract_ids": [c["title"] for c in contracts],
-                   "input_sha256": {f.name: sha256(f) for f in sorted(args.folder.glob("*.json"))},
+                   "input_sha256": {f"{c['title']}.json": sha256(args.folder / f"{c['title']}.json") for c in contracts},
                    "labelled_clauses": clauses}
     text = report(title, n, results, india, clauses, note)
     (out / "transfer.json").write_text(json.dumps(record | {"contracts": n, "results": results, "india_only": india},

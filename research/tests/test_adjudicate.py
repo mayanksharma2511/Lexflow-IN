@@ -98,3 +98,21 @@ def test_scores_against_the_adjudicated_labels(frozen_inputs, tmp_path):  # noqa
     assert one["by_type"]["Governing Law"]["kappa"] == pytest.approx(1.0)
     text = adjudicate.report(result)
     assert "## Annotator 1" in text and "Errors that both annotators made are not measured" in text
+
+
+def test_decisions_may_come_from_several_files(frozen_inputs, tmp_path):  # noqa: F811
+    raw, root = frozen_inputs
+    first = write_decisions(tmp_path / "first.csv", GOOD[:1])
+    second = write_decisions(tmp_path / "second.csv", GOOD[1:])
+    adjudicate.build(root, [first, second], tmp_path / "split", raw, root)
+    adjudicate.build(root, write_decisions(tmp_path / "all.csv", GOOD), tmp_path / "one", raw, root)
+    assert (tmp_path / "split" / f"{CID}.json").read_bytes() == (tmp_path / "one" / f"{CID}.json").read_bytes()
+
+
+def test_a_decision_in_two_files_is_refused(frozen_inputs, tmp_path):  # noqa: F811
+    raw, root = frozen_inputs
+    first = write_decisions(tmp_path / "first.csv", GOOD)
+    second = write_decisions(tmp_path / "second.csv", GOOD[1:])
+    with pytest.raises(ValueError, match="More than one decision"):
+        adjudicate.build(root, [first, second], tmp_path / "adjudicated", raw, root)
+    assert not (tmp_path / "adjudicated").exists()

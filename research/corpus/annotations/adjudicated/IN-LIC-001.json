@@ -358,7 +358,9 @@
    "clause_id": "IN-LIC-001-P043",
    "start": 9974,
    "end": 10241,
-   "labels": [],
+   "labels": [
+    "Cap On Liability"
+   ],
    "confidence": null,
    "ambiguous": true
   },
@@ -403,7 +405,9 @@
    "clause_id": "IN-LIC-001-P048",
    "start": 10599,
    "end": 10754,
-   "labels": [],
+   "labels": [
+    "Cap On Liability"
+   ],
    "confidence": null,
    "ambiguous": true
   },

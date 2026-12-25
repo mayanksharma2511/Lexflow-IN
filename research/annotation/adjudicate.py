@@ -5,7 +5,11 @@ Run from backend/. Build (writes research/corpus/annotations/adjudicated/<contra
 
     venv/bin/python ../research/annotation/adjudicate.py build \
         --frozen ../research/corpus/raw/annotations/frozen_2026-12-24 \
-        --decisions ../research/corpus/raw/annotations/adjudication/decisions.csv
+        --decisions ../research/corpus/raw/annotations/adjudication/decisions.csv [MORE_DECISIONS.csv ...] [--out DIR]
+
+Several decision files may be given (e.g. one per adjudication round); together they must give exactly one decision
+per disagreement, so a clause x type decided in two files is refused. --out writes elsewhere than
+research/corpus/annotations/adjudicated/ (e.g. to rebuild an earlier build for comparison).
 
 Score (through record_run.py; reads only the committed, text-free datasets):
 
@@ -85,10 +89,25 @@ def read_decisions(path: Path) -> tuple[dict[tuple[str, str], bool], dict[tuple[
     return out, stated
 
 
-def adjudicate(frozen: Path, decisions_path: Path, raw_dir: Path = RAW_DIR, root: Path = ANNOTATIONS) -> dict[str, dict]:
+def read_all(paths: list[Path]) -> tuple[dict[tuple[str, str], bool], dict[tuple[str, str], tuple[bool, bool]]]:
+    """The decisions of several files together; a clause x type in more than one file is refused."""
+    decisions: dict[tuple[str, str], bool] = {}
+    stated: dict[tuple[str, str], tuple[bool, bool]] = {}
+    for path in paths:
+        d, s = read_decisions(path)
+        twice = sorted(set(d) & set(decisions))
+        if twice:
+            raise ValueError(f"More than one decision for {twice[:3]} ({path.name} and an earlier file)")
+        decisions |= d
+        stated |= s
+    return decisions, stated
+
+
+def adjudicate(frozen: Path, decisions_paths: Path | list[Path], raw_dir: Path = RAW_DIR,
+               root: Path = ANNOTATIONS) -> dict[str, dict]:
     """contract ID -> adjudicated dataset. Raises ValueError if any disagreement has no decision, or the reverse."""
     names = label_names()
-    decisions, stated = read_decisions(decisions_path)
+    decisions, stated = read_all(decisions_paths if isinstance(decisions_paths, list) else [decisions_paths])
     ids = sorted(p.stem for p in (frozen / "annotator_1").glob("*.jsonl") if p.name != "runlog.jsonl")
     if ids != sorted(p.stem for p in (frozen / "annotator_2").glob("*.jsonl") if p.name != "runlog.jsonl"):
         raise ValueError("The frozen datasets have different contracts")
@@ -135,7 +154,7 @@ def adjudicate(frozen: Path, decisions_path: Path, raw_dir: Path = RAW_DIR, root
     return out
 
 
-def build(frozen: Path, decisions_path: Path, out: Path = OUT, raw_dir: Path = RAW_DIR,
+def build(frozen: Path, decisions_path: Path | list[Path], out: Path = OUT, raw_dir: Path = RAW_DIR,
           root: Path = ANNOTATIONS) -> list[Path]:
     data = adjudicate(frozen, decisions_path, raw_dir, root)
     planned = {out / f"{cid}.json": d for cid, d in data.items()}
@@ -227,7 +246,8 @@ def main() -> None:
     sub = parser.add_subparsers(dest="command", required=True)
     b = sub.add_parser("build", help="write the adjudicated dataset")
     b.add_argument("--frozen", type=Path, required=True)
-    b.add_argument("--decisions", type=Path, required=True)
+    b.add_argument("--decisions", type=Path, nargs="+", required=True)
+    b.add_argument("--out", type=Path, default=OUT)
     s = sub.add_parser("score", help="score each annotator against the adjudicated dataset (through record_run.py)")
     s.add_argument("first", type=Path, metavar="ANNOTATOR_1_DIR")
     s.add_argument("second", type=Path, metavar="ANNOTATOR_2_DIR")
@@ -235,8 +255,9 @@ def main() -> None:
     args = parser.parse_args()
     try:
         if args.command == "build":
-            paths = build(args.frozen, args.decisions)
-            print(f"Wrote {len(paths)} files to {OUT} (decisions SHA-256 {sha256_file(args.decisions)})")
+            paths = build(args.frozen, args.decisions, args.out)
+            hashes = ", ".join(f"{p.name} {sha256_file(p)}" for p in args.decisions)
+            print(f"Wrote {len(paths)} files to {args.out} (decisions SHA-256: {hashes})")
             return
         out = run_dir()
         result = score([args.first, args.second], args.adjudicated)

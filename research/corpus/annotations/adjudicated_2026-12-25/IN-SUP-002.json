@@ -1,0 +1,535 @@
+{
+ "contract_id": "IN-SUP-002",
+ "text_sha256": "52643e3dacc0aadf8d6a35a1eed262297179004a875490d3736d8fe151426bb1",
+ "text_length": 11175,
+ "records": [
+  {
+   "clause_id": "IN-SUP-002-P001",
+   "start": 0,
+   "end": 73,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P002",
+   "start": 75,
+   "end": 138,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P003",
+   "start": 140,
+   "end": 196,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P004",
+   "start": 198,
+   "end": 250,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P005",
+   "start": 252,
+   "end": 298,
+   "labels": [
+    "Effective Date"
+   ],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P006",
+   "start": 300,
+   "end": 392,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P007",
+   "start": 394,
+   "end": 470,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P008",
+   "start": 472,
+   "end": 596,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P009",
+   "start": 597,
+   "end": 701,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P010",
+   "start": 702,
+   "end": 898,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P011",
+   "start": 900,
+   "end": 1137,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P012",
+   "start": 1139,
+   "end": 1331,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P013",
+   "start": 1333,
+   "end": 1485,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P014",
+   "start": 1486,
+   "end": 1560,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P015",
+   "start": 1562,
+   "end": 1772,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P016",
+   "start": 1774,
+   "end": 1917,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P017",
+   "start": 1918,
+   "end": 2019,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-SUP-002-P018",
+   "start": 2020,
+   "end": 2172,
+   "labels": [
+    "Security deposit and refund"
+   ],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P019",
+   "start": 2174,
+   "end": 2281,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P020",
+   "start": 2282,
+   "end": 2405,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P021",
+   "start": 2406,
+   "end": 2505,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P022",
+   "start": 2507,
+   "end": 2766,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P023",
+   "start": 2768,
+   "end": 3010,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P024",
+   "start": 3012,
+   "end": 3173,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P025",
+   "start": 3174,
+   "end": 3278,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P026",
+   "start": 3280,
+   "end": 3577,
+   "labels": [
+    "Minimum Commitment"
+   ],
+   "confidence": null,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-SUP-002-P027",
+   "start": 3578,
+   "end": 3762,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-SUP-002-P028",
+   "start": 3763,
+   "end": 3855,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P029",
+   "start": 3857,
+   "end": 4009,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P030",
+   "start": 4011,
+   "end": 4242,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P031",
+   "start": 4243,
+   "end": 4350,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P032",
+   "start": 4351,
+   "end": 4469,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P033",
+   "start": 4470,
+   "end": 4597,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P034",
+   "start": 4599,
+   "end": 4941,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P035",
+   "start": 4942,
+   "end": 5114,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P036",
+   "start": 5116,
+   "end": 5202,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P037",
+   "start": 5203,
+   "end": 5304,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P038",
+   "start": 5306,
+   "end": 5437,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P039",
+   "start": 5439,
+   "end": 5736,
+   "labels": [
+    "Cap On Liability"
+   ],
+   "confidence": null,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-SUP-002-P040",
+   "start": 5737,
+   "end": 5859,
+   "labels": [
+    "Cap On Liability"
+   ],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P041",
+   "start": 5861,
+   "end": 5938,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P042",
+   "start": 5940,
+   "end": 6106,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P043",
+   "start": 6107,
+   "end": 6312,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P044",
+   "start": 6313,
+   "end": 6525,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P045",
+   "start": 6527,
+   "end": 6818,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P046",
+   "start": 6819,
+   "end": 6987,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P047",
+   "start": 6989,
+   "end": 7936,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P048",
+   "start": 7938,
+   "end": 8562,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P049",
+   "start": 8564,
+   "end": 8913,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P050",
+   "start": 8914,
+   "end": 9126,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P051",
+   "start": 9128,
+   "end": 9479,
+   "labels": [
+    "Cap On Liability"
+   ],
+   "confidence": null,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-SUP-002-P052",
+   "start": 9481,
+   "end": 9785,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-SUP-002-P053",
+   "start": 9787,
+   "end": 9889,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P054",
+   "start": 9891,
+   "end": 10084,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P055",
+   "start": 10086,
+   "end": 10263,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P056",
+   "start": 10265,
+   "end": 10521,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P057",
+   "start": 10523,
+   "end": 10674,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P058",
+   "start": 10676,
+   "end": 10837,
+   "labels": [
+    "Governing Law",
+    "Arbitration seat and jurisdiction",
+    "Indian governing law"
+   ],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P059",
+   "start": 10839,
+   "end": 10896,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P060",
+   "start": 10898,
+   "end": 10950,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-SUP-002-P061",
+   "start": 10952,
+   "end": 11035,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P062",
+   "start": 11037,
+   "end": 11103,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P063",
+   "start": 11105,
+   "end": 11145,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-SUP-002-P064",
+   "start": 11147,
+   "end": 11175,
+   "labels": [],
+   "confidence": null,
+   "ambiguous": false
+  }
+ ]
+}

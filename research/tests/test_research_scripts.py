@@ -329,3 +329,11 @@ def test_close_means_at_most_0_1_below_the_threshold():
     import transfer_failures as tf
     assert tf.close(0.8, 0.9) and tf.close(0.85, 0.9)
     assert not tf.close(0.79, 0.9) and not tf.close(0.9, 0.9) and not tf.close(None, 0.9)
+
+
+def test_only_keeps_the_named_contracts_and_refuses_unknown_ones():
+    contracts = [{"title": "FIXTURE-1"}, {"title": "FIXTURE-2"}, {"title": "FIXTURE-3"}]
+    assert transfer_eval.only(contracts, None) == contracts
+    assert transfer_eval.only(contracts, ["FIXTURE-3", "FIXTURE-1"]) == [contracts[0], contracts[2]]
+    with pytest.raises(ValueError, match="FIXTURE-9"):
+        transfer_eval.only(contracts, ["FIXTURE-1", "FIXTURE-9"])

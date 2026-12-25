@@ -2063,7 +2063,9 @@
    "clause_id": "IN-SUP-001-P249",
    "start": 52349,
    "end": 52767,
-   "labels": [],
+   "labels": [
+    "Cap On Liability"
+   ],
    "confidence": null,
    "ambiguous": true
   },
