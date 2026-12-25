@@ -1,0 +1,2759 @@
+{
+ "contract_id": "IN-DEB-002",
+ "text_sha256": "6d7afada9df442e42cfc7bab0f1785b92048b16e75362f6fc5428f33e1457c89",
+ "text_length": 63980,
+ "records": [
+  {
+   "clause_id": "IN-DEB-002-P001",
+   "start": 0,
+   "end": 99,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P002",
+   "start": 101,
+   "end": 179,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P003",
+   "start": 181,
+   "end": 228,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P004",
+   "start": 230,
+   "end": 302,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P005",
+   "start": 304,
+   "end": 359,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P006",
+   "start": 361,
+   "end": 421,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P007",
+   "start": 423,
+   "end": 506,
+   "labels": [
+    "Effective Date"
+   ],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P008",
+   "start": 508,
+   "end": 779,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P009",
+   "start": 781,
+   "end": 1081,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P010",
+   "start": 1083,
+   "end": 1375,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P011",
+   "start": 1377,
+   "end": 1490,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P012",
+   "start": 1492,
+   "end": 1721,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P013",
+   "start": 1723,
+   "end": 1952,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P014",
+   "start": 1954,
+   "end": 2088,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P015",
+   "start": 2090,
+   "end": 2213,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P016",
+   "start": 2215,
+   "end": 2448,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P017",
+   "start": 2450,
+   "end": 2614,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P018",
+   "start": 2616,
+   "end": 2711,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P019",
+   "start": 2713,
+   "end": 2798,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P020",
+   "start": 2800,
+   "end": 2885,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P021",
+   "start": 2887,
+   "end": 3047,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P022",
+   "start": 3049,
+   "end": 3180,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P023",
+   "start": 3181,
+   "end": 3542,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P024",
+   "start": 3544,
+   "end": 3654,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P025",
+   "start": 3656,
+   "end": 4166,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P026",
+   "start": 4168,
+   "end": 4295,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P027",
+   "start": 4297,
+   "end": 4354,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P028",
+   "start": 4356,
+   "end": 4570,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P029",
+   "start": 4572,
+   "end": 4745,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P030",
+   "start": 4747,
+   "end": 4831,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P031",
+   "start": 4833,
+   "end": 4873,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P032",
+   "start": 4875,
+   "end": 4963,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P033",
+   "start": 4965,
+   "end": 5087,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P034",
+   "start": 5089,
+   "end": 5162,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P035",
+   "start": 5164,
+   "end": 5244,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P036",
+   "start": 5246,
+   "end": 5558,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P037",
+   "start": 5560,
+   "end": 5729,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P038",
+   "start": 5731,
+   "end": 5805,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P039",
+   "start": 5807,
+   "end": 5891,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P040",
+   "start": 5893,
+   "end": 5987,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P041",
+   "start": 5989,
+   "end": 6072,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P042",
+   "start": 6074,
+   "end": 6561,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P043",
+   "start": 6563,
+   "end": 6634,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P044",
+   "start": 6636,
+   "end": 6851,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P045",
+   "start": 6853,
+   "end": 6909,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P046",
+   "start": 6911,
+   "end": 7305,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P047",
+   "start": 7307,
+   "end": 7419,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P048",
+   "start": 7421,
+   "end": 7581,
+   "labels": [],
+   "confidence": 0.6,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-DEB-002-P049",
+   "start": 7583,
+   "end": 7695,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P050",
+   "start": 7697,
+   "end": 7793,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P051",
+   "start": 7795,
+   "end": 7978,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P052",
+   "start": 7980,
+   "end": 8063,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P053",
+   "start": 8065,
+   "end": 8144,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P054",
+   "start": 8146,
+   "end": 8259,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P055",
+   "start": 8261,
+   "end": 8637,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P056",
+   "start": 8639,
+   "end": 8881,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P057",
+   "start": 8883,
+   "end": 8960,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P058",
+   "start": 8962,
+   "end": 9042,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P059",
+   "start": 9044,
+   "end": 9121,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P060",
+   "start": 9123,
+   "end": 9313,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P061",
+   "start": 9315,
+   "end": 9438,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P062",
+   "start": 9440,
+   "end": 9721,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P063",
+   "start": 9723,
+   "end": 9786,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P064",
+   "start": 9788,
+   "end": 9882,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P065",
+   "start": 9884,
+   "end": 9991,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P066",
+   "start": 9993,
+   "end": 10143,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P067",
+   "start": 10145,
+   "end": 10501,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P068",
+   "start": 10503,
+   "end": 10570,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P069",
+   "start": 10572,
+   "end": 10647,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P070",
+   "start": 10649,
+   "end": 10813,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P071",
+   "start": 10814,
+   "end": 10933,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P072",
+   "start": 10934,
+   "end": 11096,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P073",
+   "start": 11098,
+   "end": 11151,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P074",
+   "start": 11153,
+   "end": 11234,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P075",
+   "start": 11236,
+   "end": 11316,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P076",
+   "start": 11318,
+   "end": 11424,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P077",
+   "start": 11426,
+   "end": 11716,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P078",
+   "start": 11718,
+   "end": 11967,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P079",
+   "start": 11969,
+   "end": 12090,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P080",
+   "start": 12092,
+   "end": 12161,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P081",
+   "start": 12163,
+   "end": 12243,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P082",
+   "start": 12245,
+   "end": 12344,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P083",
+   "start": 12346,
+   "end": 12428,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P084",
+   "start": 12430,
+   "end": 12516,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P085",
+   "start": 12518,
+   "end": 12790,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P086",
+   "start": 12792,
+   "end": 12862,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P087",
+   "start": 12864,
+   "end": 12943,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P088",
+   "start": 12945,
+   "end": 13025,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P089",
+   "start": 13027,
+   "end": 13106,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P090",
+   "start": 13108,
+   "end": 13351,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P091",
+   "start": 13353,
+   "end": 13396,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P092",
+   "start": 13398,
+   "end": 13507,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P093",
+   "start": 13509,
+   "end": 13610,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P094",
+   "start": 13612,
+   "end": 13696,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P095",
+   "start": 13698,
+   "end": 13787,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P096",
+   "start": 13789,
+   "end": 13868,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P097",
+   "start": 13870,
+   "end": 14756,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P098",
+   "start": 14758,
+   "end": 14836,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P099",
+   "start": 14838,
+   "end": 14952,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P100",
+   "start": 14954,
+   "end": 15094,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P101",
+   "start": 15096,
+   "end": 15404,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P102",
+   "start": 15406,
+   "end": 15850,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P103",
+   "start": 15852,
+   "end": 15928,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P104",
+   "start": 15930,
+   "end": 16002,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P105",
+   "start": 16004,
+   "end": 16133,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P106",
+   "start": 16135,
+   "end": 16194,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P107",
+   "start": 16196,
+   "end": 16299,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P108",
+   "start": 16301,
+   "end": 16365,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P109",
+   "start": 16367,
+   "end": 16468,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P110",
+   "start": 16470,
+   "end": 16800,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P111",
+   "start": 16802,
+   "end": 16876,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P112",
+   "start": 16878,
+   "end": 16958,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P113",
+   "start": 16960,
+   "end": 17229,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P114",
+   "start": 17231,
+   "end": 17491,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P115",
+   "start": 17493,
+   "end": 18072,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P116",
+   "start": 18074,
+   "end": 18155,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P117",
+   "start": 18157,
+   "end": 18391,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P118",
+   "start": 18392,
+   "end": 18530,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P119",
+   "start": 18532,
+   "end": 18811,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P120",
+   "start": 18812,
+   "end": 18927,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P121",
+   "start": 18929,
+   "end": 19242,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P122",
+   "start": 19244,
+   "end": 19475,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P123",
+   "start": 19477,
+   "end": 19659,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P124",
+   "start": 19661,
+   "end": 19869,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P125",
+   "start": 19871,
+   "end": 19989,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P126",
+   "start": 19990,
+   "end": 20217,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P127",
+   "start": 20219,
+   "end": 20410,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P128",
+   "start": 20412,
+   "end": 20622,
+   "labels": [],
+   "confidence": 0.7,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-DEB-002-P129",
+   "start": 20624,
+   "end": 20753,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P130",
+   "start": 20755,
+   "end": 20799,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P131",
+   "start": 20801,
+   "end": 21239,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P132",
+   "start": 21240,
+   "end": 21396,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P133",
+   "start": 21397,
+   "end": 21573,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P134",
+   "start": 21575,
+   "end": 21621,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P135",
+   "start": 21623,
+   "end": 21768,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P136",
+   "start": 21770,
+   "end": 21817,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P137",
+   "start": 21819,
+   "end": 21987,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P138",
+   "start": 21988,
+   "end": 22158,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P139",
+   "start": 22160,
+   "end": 22386,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P140",
+   "start": 22388,
+   "end": 22433,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P141",
+   "start": 22435,
+   "end": 22807,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P142",
+   "start": 22808,
+   "end": 22968,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P143",
+   "start": 22970,
+   "end": 23031,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P144",
+   "start": 23033,
+   "end": 23562,
+   "labels": [
+    "Stamp duty and registration"
+   ],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P145",
+   "start": 23564,
+   "end": 23770,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P146",
+   "start": 23772,
+   "end": 23884,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P147",
+   "start": 23886,
+   "end": 24008,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P148",
+   "start": 24010,
+   "end": 24052,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P149",
+   "start": 24054,
+   "end": 24140,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P150",
+   "start": 24142,
+   "end": 24186,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P151",
+   "start": 24188,
+   "end": 24357,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P152",
+   "start": 24358,
+   "end": 24501,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P153",
+   "start": 24502,
+   "end": 25215,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P154",
+   "start": 25216,
+   "end": 25378,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P155",
+   "start": 25380,
+   "end": 25728,
+   "labels": [],
+   "confidence": 0.65,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-DEB-002-P156",
+   "start": 25729,
+   "end": 25940,
+   "labels": [],
+   "confidence": 0.7,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-DEB-002-P157",
+   "start": 25942,
+   "end": 26015,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P158",
+   "start": 26017,
+   "end": 26139,
+   "labels": [],
+   "confidence": 0.78,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P159",
+   "start": 26141,
+   "end": 26251,
+   "labels": [],
+   "confidence": 0.68,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-DEB-002-P160",
+   "start": 26252,
+   "end": 26389,
+   "labels": [],
+   "confidence": 0.82,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P161",
+   "start": 26396,
+   "end": 26491,
+   "labels": [
+    "Security deposit and refund"
+   ],
+   "confidence": 0.55,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-DEB-002-P162",
+   "start": 26493,
+   "end": 26698,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P163",
+   "start": 26699,
+   "end": 26985,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P164",
+   "start": 26987,
+   "end": 27124,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P165",
+   "start": 27126,
+   "end": 27369,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P166",
+   "start": 27371,
+   "end": 27648,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P167",
+   "start": 27650,
+   "end": 27923,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P168",
+   "start": 27925,
+   "end": 28096,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P169",
+   "start": 28098,
+   "end": 28261,
+   "labels": [],
+   "confidence": 0.8,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P170",
+   "start": 28263,
+   "end": 28357,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P171",
+   "start": 28363,
+   "end": 28454,
+   "labels": [
+    "Security deposit and refund"
+   ],
+   "confidence": 0.5,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-DEB-002-P172",
+   "start": 28456,
+   "end": 28519,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P173",
+   "start": 28521,
+   "end": 28633,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P174",
+   "start": 28635,
+   "end": 28772,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P175",
+   "start": 28774,
+   "end": 28933,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P176",
+   "start": 28934,
+   "end": 29049,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P177",
+   "start": 29050,
+   "end": 29215,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P178",
+   "start": 29217,
+   "end": 29266,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P179",
+   "start": 29268,
+   "end": 29697,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P180",
+   "start": 29698,
+   "end": 30024,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P181",
+   "start": 30026,
+   "end": 30486,
+   "labels": [],
+   "confidence": 0.82,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P182",
+   "start": 30487,
+   "end": 30808,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P183",
+   "start": 30810,
+   "end": 30888,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P184",
+   "start": 30890,
+   "end": 31037,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P185",
+   "start": 31039,
+   "end": 31323,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P186",
+   "start": 31325,
+   "end": 31424,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P187",
+   "start": 31426,
+   "end": 31937,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P188",
+   "start": 31939,
+   "end": 32092,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P189",
+   "start": 32098,
+   "end": 32339,
+   "labels": [
+    "Security deposit and refund"
+   ],
+   "confidence": 0.55,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-DEB-002-P190",
+   "start": 32341,
+   "end": 32498,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P191",
+   "start": 32500,
+   "end": 32680,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P192",
+   "start": 32682,
+   "end": 32911,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P193",
+   "start": 32913,
+   "end": 33100,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P194",
+   "start": 33101,
+   "end": 33180,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P195",
+   "start": 33182,
+   "end": 33397,
+   "labels": [],
+   "confidence": 0.8,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P196",
+   "start": 33399,
+   "end": 33915,
+   "labels": [],
+   "confidence": 0.72,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-DEB-002-P197",
+   "start": 33917,
+   "end": 34158,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P198",
+   "start": 34160,
+   "end": 34579,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P199",
+   "start": 34581,
+   "end": 34776,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P200",
+   "start": 34778,
+   "end": 35005,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P201",
+   "start": 35007,
+   "end": 35370,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P202",
+   "start": 35372,
+   "end": 36119,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P203",
+   "start": 36121,
+   "end": 36250,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P204",
+   "start": 36252,
+   "end": 36397,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P205",
+   "start": 36399,
+   "end": 36553,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P206",
+   "start": 36555,
+   "end": 36710,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P207",
+   "start": 36712,
+   "end": 36861,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P208",
+   "start": 36863,
+   "end": 37088,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P209",
+   "start": 37090,
+   "end": 37243,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P210",
+   "start": 37245,
+   "end": 37452,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P211",
+   "start": 37454,
+   "end": 37871,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P212",
+   "start": 37878,
+   "end": 37915,
+   "labels": [
+    "Change Of Control"
+   ],
+   "confidence": 0.65,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-DEB-002-P213",
+   "start": 37917,
+   "end": 37959,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P214",
+   "start": 37961,
+   "end": 38081,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P215",
+   "start": 38083,
+   "end": 38366,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P216",
+   "start": 38368,
+   "end": 38556,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P217",
+   "start": 38557,
+   "end": 38659,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P218",
+   "start": 38661,
+   "end": 39082,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P219",
+   "start": 39084,
+   "end": 39295,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P220",
+   "start": 39297,
+   "end": 39525,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P221",
+   "start": 39527,
+   "end": 39884,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P222",
+   "start": 39886,
+   "end": 40185,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P223",
+   "start": 40187,
+   "end": 40274,
+   "labels": [],
+   "confidence": 0.82,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P224",
+   "start": 40276,
+   "end": 40338,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P225",
+   "start": 40340,
+   "end": 40623,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P226",
+   "start": 40625,
+   "end": 40941,
+   "labels": [],
+   "confidence": 0.94,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P227",
+   "start": 40942,
+   "end": 41249,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P228",
+   "start": 41251,
+   "end": 41310,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P229",
+   "start": 41312,
+   "end": 41364,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P230",
+   "start": 41366,
+   "end": 41521,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P231",
+   "start": 41523,
+   "end": 41594,
+   "labels": [],
+   "confidence": 0.96,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P232",
+   "start": 41596,
+   "end": 41821,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P233",
+   "start": 41822,
+   "end": 41874,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P234",
+   "start": 41876,
+   "end": 42245,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P235",
+   "start": 42247,
+   "end": 42935,
+   "labels": [],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P236",
+   "start": 42936,
+   "end": 42995,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P237",
+   "start": 42997,
+   "end": 43056,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P238",
+   "start": 43058,
+   "end": 43391,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P239",
+   "start": 43393,
+   "end": 43581,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P240",
+   "start": 43583,
+   "end": 43627,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P241",
+   "start": 43629,
+   "end": 43770,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P242",
+   "start": 43772,
+   "end": 44067,
+   "labels": [
+    "Stamp duty and registration"
+   ],
+   "confidence": 0.6,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-DEB-002-P243",
+   "start": 44069,
+   "end": 44127,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P244",
+   "start": 44129,
+   "end": 44208,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P245",
+   "start": 44210,
+   "end": 44312,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P246",
+   "start": 44314,
+   "end": 44385,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P247",
+   "start": 44387,
+   "end": 44454,
+   "labels": [],
+   "confidence": 0.75,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P248",
+   "start": 44456,
+   "end": 44509,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P249",
+   "start": 44511,
+   "end": 44643,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P250",
+   "start": 44645,
+   "end": 44845,
+   "labels": [
+    "Change Of Control"
+   ],
+   "confidence": 0.65,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-DEB-002-P251",
+   "start": 44847,
+   "end": 45356,
+   "labels": [
+    "Change Of Control"
+   ],
+   "confidence": 0.45,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-DEB-002-P252",
+   "start": 45358,
+   "end": 45485,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P253",
+   "start": 45487,
+   "end": 45687,
+   "labels": [
+    "Change Of Control"
+   ],
+   "confidence": 0.65,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-DEB-002-P254",
+   "start": 45689,
+   "end": 45737,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P255",
+   "start": 45739,
+   "end": 46124,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P256",
+   "start": 46126,
+   "end": 46307,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P257",
+   "start": 46309,
+   "end": 46352,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P258",
+   "start": 46354,
+   "end": 46517,
+   "labels": [],
+   "confidence": 0.7,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P259",
+   "start": 46518,
+   "end": 46608,
+   "labels": [],
+   "confidence": 0.75,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P260",
+   "start": 46610,
+   "end": 46935,
+   "labels": [],
+   "confidence": 0.6,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-DEB-002-P261",
+   "start": 46937,
+   "end": 47154,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P262",
+   "start": 47156,
+   "end": 47373,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P263",
+   "start": 47375,
+   "end": 47989,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P264",
+   "start": 47991,
+   "end": 48082,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P265",
+   "start": 48084,
+   "end": 48161,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P266",
+   "start": 48163,
+   "end": 48270,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P267",
+   "start": 48272,
+   "end": 48508,
+   "labels": [],
+   "confidence": 0.8,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P268",
+   "start": 48509,
+   "end": 48715,
+   "labels": [],
+   "confidence": 0.7,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P269",
+   "start": 48717,
+   "end": 49110,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P270",
+   "start": 49112,
+   "end": 49443,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P271",
+   "start": 49445,
+   "end": 49709,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P272",
+   "start": 49711,
+   "end": 50104,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P273",
+   "start": 50106,
+   "end": 50214,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P274",
+   "start": 50216,
+   "end": 50317,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P275",
+   "start": 50319,
+   "end": 50429,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P276",
+   "start": 50431,
+   "end": 50714,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P277",
+   "start": 50716,
+   "end": 51276,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P278",
+   "start": 51278,
+   "end": 51591,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P279",
+   "start": 51593,
+   "end": 51670,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P280",
+   "start": 51672,
+   "end": 51784,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P281",
+   "start": 51786,
+   "end": 52024,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P282",
+   "start": 52026,
+   "end": 52254,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P283",
+   "start": 52256,
+   "end": 52357,
+   "labels": [],
+   "confidence": 0.75,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P284",
+   "start": 52359,
+   "end": 52504,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P285",
+   "start": 52506,
+   "end": 52736,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P286",
+   "start": 52738,
+   "end": 52789,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P287",
+   "start": 52791,
+   "end": 53141,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P288",
+   "start": 53142,
+   "end": 53214,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P289",
+   "start": 53216,
+   "end": 53260,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P290",
+   "start": 53262,
+   "end": 53737,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P291",
+   "start": 53739,
+   "end": 53864,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P292",
+   "start": 53866,
+   "end": 53982,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P293",
+   "start": 53984,
+   "end": 54061,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P294",
+   "start": 54063,
+   "end": 54318,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P295",
+   "start": 54320,
+   "end": 54708,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P296",
+   "start": 54710,
+   "end": 55770,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P297",
+   "start": 55772,
+   "end": 56156,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P298",
+   "start": 56158,
+   "end": 56501,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P299",
+   "start": 56503,
+   "end": 56848,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P300",
+   "start": 56850,
+   "end": 57029,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P301",
+   "start": 57030,
+   "end": 57226,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P302",
+   "start": 57228,
+   "end": 57571,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P303",
+   "start": 57573,
+   "end": 57826,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P304",
+   "start": 57828,
+   "end": 58029,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P305",
+   "start": 58031,
+   "end": 58927,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P306",
+   "start": 58928,
+   "end": 59003,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P307",
+   "start": 59004,
+   "end": 59213,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P308",
+   "start": 59215,
+   "end": 59557,
+   "labels": [
+    "Cap On Liability"
+   ],
+   "confidence": 0.55,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-DEB-002-P309",
+   "start": 59559,
+   "end": 59916,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P310",
+   "start": 59918,
+   "end": 60143,
+   "labels": [],
+   "confidence": 0.85,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P311",
+   "start": 60145,
+   "end": 60186,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P312",
+   "start": 60188,
+   "end": 60384,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P313",
+   "start": 60385,
+   "end": 60691,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P314",
+   "start": 60693,
+   "end": 60737,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P315",
+   "start": 60739,
+   "end": 60798,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P316",
+   "start": 60800,
+   "end": 60844,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P317",
+   "start": 60846,
+   "end": 60896,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P318",
+   "start": 60898,
+   "end": 60944,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P319",
+   "start": 60946,
+   "end": 60990,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P320",
+   "start": 60992,
+   "end": 61162,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P321",
+   "start": 61163,
+   "end": 61351,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P322",
+   "start": 61353,
+   "end": 61540,
+   "labels": [],
+   "confidence": 0.93,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P323",
+   "start": 61542,
+   "end": 61854,
+   "labels": [],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P324",
+   "start": 61856,
+   "end": 62002,
+   "labels": [],
+   "confidence": 0.88,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P325",
+   "start": 62003,
+   "end": 62333,
+   "labels": [
+    "Anti-Assignment"
+   ],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P326",
+   "start": 62334,
+   "end": 62528,
+   "labels": [],
+   "confidence": 0.6,
+   "ambiguous": true
+  },
+  {
+   "clause_id": "IN-DEB-002-P327",
+   "start": 62550,
+   "end": 62667,
+   "labels": [
+    "Governing Law",
+    "Indian governing law",
+    "Arbitration seat and jurisdiction"
+   ],
+   "confidence": 0.95,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P328",
+   "start": 62669,
+   "end": 62837,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P329",
+   "start": 62839,
+   "end": 63231,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P330",
+   "start": 63271,
+   "end": 63370,
+   "labels": [
+    "Effective Date"
+   ],
+   "confidence": 0.92,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P331",
+   "start": 63371,
+   "end": 63468,
+   "labels": [
+    "Expiration Date"
+   ],
+   "confidence": 0.65,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P332",
+   "start": 63470,
+   "end": 63604,
+   "labels": [],
+   "confidence": 0.9,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P333",
+   "start": 63606,
+   "end": 63663,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P334",
+   "start": 63665,
+   "end": 63709,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P335",
+   "start": 63711,
+   "end": 63752,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P336",
+   "start": 63754,
+   "end": 63798,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P337",
+   "start": 63800,
+   "end": 63886,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P338",
+   "start": 63888,
+   "end": 63932,
+   "labels": [],
+   "confidence": 0.98,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P339",
+   "start": 63934,
+   "end": 63975,
+   "labels": [],
+   "confidence": 0.97,
+   "ambiguous": false
+  },
+  {
+   "clause_id": "IN-DEB-002-P340",
+   "start": 63977,
+   "end": 63980,
+   "labels": [],
+   "confidence": 0.99,
+   "ambiguous": false
+  }
+ ]
+}
