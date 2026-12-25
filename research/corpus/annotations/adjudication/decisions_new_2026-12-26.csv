@@ -1,0 +1,13 @@
+n,contract_id,clause_id,type,annotator_1,annotator_2,decision,decided_by,note
+1,IN-DEB-002,IN-DEB-002-P161,Security deposit and refund,no,yes,yes,"Mayank and Pranshu, 26 Dec 2026",
+2,IN-DEB-002,IN-DEB-002-P171,Security deposit and refund,no,yes,yes,"Mayank and Pranshu, 26 Dec 2026",
+3,IN-DEB-002,IN-DEB-002-P189,Security deposit and refund,no,yes,yes,"Mayank and Pranshu, 26 Dec 2026",
+4,IN-DEB-002,IN-DEB-002-P251,Change Of Control,no,yes,yes,"Mayank and Pranshu, 26 Dec 2026",
+5,IN-DEB-003,IN-DEB-003-P233,Change Of Control,yes,no,no,"Mayank and Pranshu, 26 Dec 2026",
+6,IN-DEB-003,IN-DEB-003-P358,Anti-Assignment,no,yes,no,"Mayank and Pranshu, 26 Dec 2026",
+7,IN-JV-001,IN-JV-001-P214,Anti-Assignment,no,yes,no,"Mayank and Pranshu, 26 Dec 2026",
+8,IN-JV-002,IN-JV-002-P119,Anti-Assignment,no,yes,no,"Mayank and Pranshu, 26 Dec 2026",
+9,IN-JV-002,IN-JV-002-P229,License Grant,no,yes,no,"Mayank and Pranshu, 26 Dec 2026",
+10,IN-JV-002,IN-JV-002-P232,License Grant,no,yes,no,"Mayank and Pranshu, 26 Dec 2026",
+11,IN-JV-002,IN-JV-002-P267,Arbitration seat and jurisdiction,no,yes,no,"Mayank and Pranshu, 26 Dec 2026",
+12,IN-JV-002,IN-JV-002-P273,Arbitration seat and jurisdiction,no,yes,no,"Mayank and Pranshu, 26 Dec 2026",
