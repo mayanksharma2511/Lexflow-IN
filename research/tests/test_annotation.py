@@ -58,7 +58,7 @@ def test_fixture_has_three_clauses():
 
 def test_prompt_template_copies_the_guide_word_for_word():
     squash = lambda s: " ".join(s.split())  # noqa: E731  (the guide wraps lines; the words must be the same)
-    guide = ac.GUIDE.read_text(encoding="utf-8")
+    guide = ac.PROMPT_GUIDE.read_text(encoding="utf-8")  # v1.1: the prompt was built from it
     prompt = squash(ac.PROMPT_TEMPLATE.read_text(encoding="utf-8"))
     rows = re.findall(r"^\| \d+ \| [^|]+? \| ([^|]+?) \|", guide, re.M)
     pieces = [p for row in rows for p in re.split(r"<br>\*\*Clarification(?: \([^)]*\))?:\*\* ", row)]
@@ -82,6 +82,15 @@ def test_schemas_use_the_20_config_labels_and_the_validator_fields():
 def test_inputs_json_matches_the_fixed_inputs():
     recorded = ac.check_fixed_inputs()
     assert recorded["model"] == ra.MODEL
+
+
+def test_guide_v1_2_differs_from_the_prompt_guide_only_by_the_v1_2_changes():
+    v11 = ac.PROMPT_GUIDE.read_text(encoding="utf-8")
+    v12 = ac.GUIDE.read_text(encoding="utf-8")
+    assert json.loads(ac.INPUTS.read_text())["guide_version"] == "v1.1" and "(v1.1)" in v11.splitlines()[0]
+    assert "**Clarification (v1.2, 26 Dec 2026):** a clause excluding categories of damages" in v12
+    assert "| v1.2 | 26 Dec 2026 |" in v12 and "v1.2" not in v11
+    assert "Clarification (v1.2" not in ac.PROMPT_TEMPLATE.read_text(encoding="utf-8")  # the prompt was not rebuilt
 
 
 # Validator

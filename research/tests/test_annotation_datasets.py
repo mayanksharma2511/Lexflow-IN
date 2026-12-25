@@ -172,3 +172,41 @@ def test_disagreements_put_differing_clauses_before_ambiguous_only_ones():
     text = disagreements.report(found, 2)
     part1, part2 = text.index("## Part 1"), text.index("## Part 2")
     assert part1 < text.index("B-P001") < part2 < text.index("A-P001")
+
+
+def unlock(folder: Path) -> None:
+    for path in [folder, *folder.rglob("*")]:
+        path.chmod(stat.S_IRWXU)
+
+
+def test_a_later_freeze_needs_the_earlier_files_unchanged(frozen_inputs, tmp_path):
+    raw, root = frozen_inputs
+    first, second, third = tmp_path / "frozen_1", tmp_path / "frozen_2", tmp_path / "frozen_3"
+    try:
+        freeze.freeze(first, root, [CID], raw)
+        before = {p: p.read_bytes() for p in first.rglob("*") if p.is_file()}
+        manifest = freeze.freeze(second, root, [CID], raw, previous=first)
+        assert manifest["previous_freeze"] == {"folder": "frozen_1", "unchanged_contracts": [CID],
+                                               "manifest_sha256": freeze.sha256_file(first / "manifest.json")}
+        assert {p: p.read_bytes() for p in first.rglob("*") if p.is_file()} == before  # only read
+        records = good_records()
+        records[0]["confidence"] = 0.5  # an earlier contract changed after the first freeze
+        write_jsonl(root / "annotator_1" / f"{CID}.jsonl", records)
+        with pytest.raises(SystemExit, match="Changed since the earlier freeze"):
+            freeze.freeze(third, root, [CID], raw, previous=first)
+        assert not third.exists()
+    finally:
+        for folder in (first, second):
+            if folder.exists():
+                unlock(folder)
+
+
+def test_export_leaves_identical_files_and_refuses_differing_ones(frozen_inputs, tmp_path):
+    raw, root = frozen_inputs
+    out = tmp_path / "committed"
+    assert len(export_dataset.export(root, out, raw)) == 2
+    assert export_dataset.export(root, out, raw) == []  # same output again: nothing written
+    path = out / "annotator_2" / f"{CID}.json"
+    path.write_text(path.read_text().replace('"confidence": 0.9', '"confidence": 0.1'))
+    with pytest.raises(SystemExit, match="differ"):
+        export_dataset.export(root, out, raw)

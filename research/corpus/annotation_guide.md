@@ -1,15 +1,17 @@
-# InContract annotation guide (v1.1)
+# InContract annotation guide (v1.2)
 
-Started 20 Dec 2026. **Status: v1.1, 24 Dec 2026.** v1.0 was agreed by Mayank Sharma and Pranshu Kaushik on 24 Dec
-2026; the v1.1 clarifications were decided by Mayank Sharma on 24 Dec 2026. The 7 questions in section 5 were decided
+Started 20 Dec 2026. **Status: v1.2, 26 Dec 2026.** v1.0 was agreed by Mayank Sharma and Pranshu Kaushik on 24 Dec
+2026; the v1.1 clarifications were decided by Mayank Sharma on 24 Dec 2026; the v1.2 clarification (Cap On Liability)
+was decided by Mayank Sharma and Pranshu Kaushik on 26 Dec 2026, with the adjudication revision. The independent
+annotation used v1.1. The 7 questions in section 5 were decided
 together on 22 Dec 2026, and the 6 India-specific definitions were agreed on 24 Dec 2026.
 Not yet reviewed by the project guide, Dr. V. S. Saranya.
 There are 20 clause types: 14 from CUAD and 6 specific to India.
 
 ## 1. CUAD types (14)
 
-The definitions are CUAD's own wording. Only repeated spaces were removed. The clarifications marked v1.1 are the
-team's, not CUAD's. The names are spelled as in
+The definitions are CUAD's own wording. Only repeated spaces were removed. The clarifications marked v1.1 and v1.2 are
+the team's, not CUAD's. The names are spelled as in
 LexFlow's code, which differs from this CUAD file only in capital letters.
 
 | # | Clause type | CUAD's definition |
@@ -22,7 +24,7 @@ LexFlow's code, which differs from this CUAD file only in capital letters.
 | 6 | Anti-Assignment | Is consent or notice required of a party if the contract is assigned to a third party? |
 | 7 | Exclusivity | Is there an exclusive dealing commitment with the counterparty? This includes a commitment to procure all “requirements” from one party of certain technology, goods, or services or a prohibition on licensing or selling technology, goods or services to third parties, or a prohibition on collaborating or working with other parties), whether during the contract or after the contract ends (or both). |
 | 8 | Non-Compete | Is there a restriction on the ability of a party to compete with the counterparty or operate in a certain geography or business or technology sector? |
-| 9 | Cap On Liability | Does the contract include a cap on liability upon the breach of a party’s obligation? This includes time limitation for the counterparty to bring claims or maximum amount for recovery. |
+| 9 | Cap On Liability | Does the contract include a cap on liability upon the breach of a party’s obligation? This includes time limitation for the counterparty to bring claims or maximum amount for recovery.<br>**Clarification (v1.2, 26 Dec 2026):** a clause excluding categories of damages (e.g. indirect, consequential, loss of profits) counts as Cap On Liability, as in the agreed labels. |
 | 10 | Insurance | Is there a requirement for insurance that must be maintained by one party for the benefit of the counterparty? |
 | 11 | Audit Rights | Does a party have the right to audit the books, records, or physical locations of the counterparty to ensure compliance with the contract? |
 | 12 | License Grant | Does the contract contain a license granted by one party to its counterparty? |
@@ -102,3 +104,4 @@ Decided by Mayank Sharma and Pranshu Kaushik together on 22 Dec 2026.
 | Draft v0.3 | 22 Dec 2026 | Recorded the team's decisions on the 7 questions in section 5 (Mayank Sharma and Pranshu Kaushik, 22 Dec 2026). The 6 India-specific definitions are unchanged and still DRAFT |
 | v1.0 | 24 Dec 2026 | Agreed the 6 India-specific definitions with clarifications; removed the 'may be rare' notes (Mayank Sharma and Pranshu Kaushik) |
 | v1.1 | 24 Dec 2026 | Clarified Effective Date and Expiration Date: dates only in a title, cover page, page header, filing header or signature/execution block are not labelled. Filing-header clauses (EDGAR exhibit lines) stay in the clause lists and get a decision like any other clause; passages are unchanged. Rule 7 and question 7 reworded for the independent annotation (Mayank Sharma) |
+| v1.2 | 26 Dec 2026 | Clarified Cap On Liability: a clause excluding categories of damages (e.g. indirect, consequential, loss of profits) counts, as in the agreed labels; decided with the adjudication revision of 26 Dec 2026 (Mayank Sharma and Pranshu Kaushik). The prompt was not rebuilt: the independent annotation of all 27 contracts used v1.1 (`research/annotation/annotation_guide_v1.1.md`) |

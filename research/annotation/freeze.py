@@ -9,6 +9,10 @@ Copies annotator_<n>/<contract_id>.jsonl and runlog.jsonl to DEST/annotator_<n>/
 file list with SHA-256 and record counts, the inputs.json and prompt hashes, the model ID, the run ID of each
 contract's successful run and the git commit. Files become read-only (0444) and folders 0555. Frozen files are never
 edited; a second freeze into the same DEST is refused.
+
+With --previous OLD_DEST (an earlier freeze), every contract file of the earlier freeze must be byte-identical in the
+new one (same SHA-256), or nothing is frozen; the manifest records the earlier manifest's SHA-256 and those contracts.
+The earlier freeze is only read.
 """
 
 import argparse
@@ -54,9 +58,25 @@ def successful_runs(runlog: Path) -> dict[str, str]:
     return found
 
 
-def freeze(dest: Path, root: Path = ANNOTATIONS, contract_ids: list[str] | None = None, raw_dir: Path = RAW_DIR) -> dict:
+def unchanged_since(previous: Path, root: Path) -> list[str]:
+    """The contracts of an earlier freeze, after checking that their files are unchanged in the annotator folders."""
+    old = json.loads((previous / "manifest.json").read_text(encoding="utf-8"))
+    changed = []
+    for n in ANNOTATORS:
+        for f in old["annotators"][f"Annotator {n}"]["files"]:
+            name = f["file"].split("/", 1)[1]
+            if name != "runlog.jsonl" and sha256_file(annotator_dir(n, root) / name) != f["sha256"]:
+                changed.append(f["file"])
+    if changed:
+        sys.exit("Changed since the earlier freeze, nothing frozen: " + ", ".join(changed))
+    return list(old["contracts"])
+
+
+def freeze(dest: Path, root: Path = ANNOTATIONS, contract_ids: list[str] | None = None, raw_dir: Path = RAW_DIR,
+           previous: Path | None = None) -> dict:
     if dest.exists():
         sys.exit(f"{dest} exists; frozen datasets are never changed")
+    kept = unchanged_since(previous, root) if previous else []
     ids = sorted(contract_ids or anonymised_ids())
     names = label_names()
     problems = []
@@ -73,6 +93,12 @@ def freeze(dest: Path, root: Path = ANNOTATIONS, contract_ids: list[str] | None 
         "git_commit": subprocess.run(["git", "rev-parse", "HEAD"], cwd=REPO, capture_output=True, text=True).stdout.strip(),
         "inputs_json_sha256": sha256_file(INPUTS), "prompt_template_sha256": sha256_file(PROMPT_TEMPLATE),
         "model": json.loads(INPUTS.read_text(encoding="utf-8"))["model"], "contracts": ids, "annotators": {}}
+    if previous:
+        missing = sorted(set(kept) - set(ids))
+        if missing:
+            sys.exit(f"Contracts of the earlier freeze are missing: {missing}")
+        manifest["previous_freeze"] = {"folder": previous.name, "manifest_sha256": sha256_file(previous / "manifest.json"),
+                                       "unchanged_contracts": kept}
     for n in ANNOTATORS:
         src, out = annotator_dir(n, root), dest / f"annotator_{n}"
         out.mkdir(parents=True)
@@ -98,8 +124,9 @@ def freeze(dest: Path, root: Path = ANNOTATIONS, contract_ids: list[str] | None 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--dest", type=Path, required=True)
+    parser.add_argument("--previous", type=Path, help="an earlier freeze whose contract files must be unchanged")
     args = parser.parse_args()
-    manifest = freeze(args.dest)
+    manifest = freeze(args.dest, previous=args.previous)
     print(json.dumps({k: v for k, v in manifest.items() if k != "annotators"}, indent=1))
     for name, a in manifest["annotators"].items():
         print(f"{name}: {len(a['files']) - 1} contracts, {a['records']} records")

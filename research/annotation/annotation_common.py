@@ -14,7 +14,10 @@ from passage_boundaries import clause_list  # noqa: E402
 
 RAW_DIR = CORPUS / "raw" / "anonymised"
 ANNOTATIONS = CORPUS / "raw" / "annotations"  # git-ignored, under research/corpus/raw/
-GUIDE = CORPUS / "annotation_guide.md"
+GUIDE = CORPUS / "annotation_guide.md"  # the current guide (v1.2 from 26 Dec 2026)
+# The guide the prompt was built from: v1.1, a byte-identical copy kept when v1.2 was written. inputs.json records its
+# SHA-256 (under the guide's original path), and the runner checks that hash, so the prompt stays tied to v1.1.
+PROMPT_GUIDE = HERE / "annotation_guide_v1.1.md"
 CONFIG = CORPUS / "label_studio_config.xml"
 PROMPT_TEMPLATE = HERE / "prompt_template.md"
 BATCH_CONTEXT = HERE / "batch_context.md"
@@ -81,7 +84,7 @@ def clauses_for(contract_id: str, text: str, root: Path = ANNOTATIONS) -> dict:
 
 
 def fixed_inputs() -> dict[str, Path]:
-    return {"annotation_guide": GUIDE, "label_config": CONFIG, "prompt_template": PROMPT_TEMPLATE,
+    return {"annotation_guide": PROMPT_GUIDE, "label_config": CONFIG, "prompt_template": PROMPT_TEMPLATE,
             "batch_context": BATCH_CONTEXT, "system_prompt": SYSTEM_PROMPT, "response_schema": RESPONSE_SCHEMA,
             "record_schema": RECORD_SCHEMA}
 

@@ -9,7 +9,8 @@ text_length (characters) and records of clause_id, start, end, labels, confidenc
 justification and ambiguity_reason are left out, because they quote the contract; they stay in the frozen files under
 the git-ignored research/corpus/raw/. Before anything is written, every output is scanned with strip_ls_export's
 check: if any 30 characters in a row from any contract appear in it, nothing is written. Existing files are not
-replaced.
+replaced: an existing file that is byte-identical to the new output is left as it is (so a later freeze that adds
+contracts writes only the new ones); if any existing file differs, nothing is written.
 """
 
 import argparse
@@ -43,14 +44,15 @@ def export(frozen: Path, out: Path = OUT, raw_dir: Path = RAW_DIR) -> list[Path]
             planned[out / f"annotator_{n}" / f"{cid}.json"] = dataset(cid, read_records(path), text)
     if not planned:
         sys.exit(f"No frozen datasets in {frozen}")
-    existing = [str(p) for p in planned if p.exists()]
-    if existing:
-        sys.exit(f"Not replacing existing files: {existing[:3]}{' ...' if len(existing) > 3 else ''}")
+    differing = [str(p) for p, r in planned.items() if p.exists() and p.read_text(encoding="utf-8") != serialise(r)]
+    if differing:
+        sys.exit(f"Not replacing existing files that differ: {differing[:3]}{' ...' if len(differing) > 3 else ''}")
+    new = {p: r for p, r in planned.items() if not p.exists()}
     check_no_text(list(planned.values()), sources)  # raises before anything is written
-    for path, record in planned.items():
+    for path, record in new.items():
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(serialise(record), encoding="utf-8")
-    return list(planned)
+    return list(new)
 
 
 def main() -> None:
