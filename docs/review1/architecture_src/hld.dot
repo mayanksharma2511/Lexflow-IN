@@ -11,15 +11,18 @@ digraph HLD {
   subgraph cluster_research { label="Research pipeline (offline, on the research laptop)"; style="rounded"; color="#2E7D32"; fontsize=10;
     collect [label="1. Collect, log and\nanonymise contracts", fillcolor="#FFF4CC", color="#B8860B"];
     raw [label="Anonymised text\n(raw/, git-ignored)", shape=cylinder, fillcolor="#FFFFFF", color="#2E7D32"];
-    ls [label="2. Label Studio\n(two annotators,\n20 clause types)", fillcolor="#FFF4CC", color="#B8860B"];
-    strip [label="3. strip_ls_export\n+ passage_boundaries", fillcolor="#DFF2E1", color="#2E7D32"];
-    spans [label="Labels as offsets\n(spans/, passages/)", shape=cylinder, fillcolor="#FFFFFF", color="#2E7D32"];
+    annot [label="2. Independent annotation\nAnnotator 1, Annotator 2\n(fixed instructions from\nguide v1.1, 20 clause types)", fillcolor="#DFF2E1", color="#2E7D32"];
+    freeze [label="3. validate, freeze,\nexport without text", fillcolor="#DFF2E1", color="#2E7D32"];
+    spans [label="Annotation datasets\n(annotator_1/, annotator_2/,\noffsets only)", shape=cylinder, fillcolor="#FFFFFF", color="#2E7D32"];
     kappa [label="4. kappa.py\n(Cohen's kappa)", fillcolor="#DFF2E1", color="#2E7D32"];
-    train [label="5. train_classifier\n(TF-IDF + LR, CodeCarbon)", fillcolor="#DFF2E1", color="#2E7D32"];
+    adj [label="5. Adjudication of\ndisagreements\n(Mayank and Pranshu)", fillcolor="#FFF4CC", color="#B8860B"];
+    adjd [label="Adjudicated labels\n(adjudicate.py build)", shape=cylinder, fillcolor="#FFFFFF", color="#2E7D32"];
+    train [label="6. train_classifier\n(TF-IDF + LR, CodeCarbon)", fillcolor="#DFF2E1", color="#2E7D32"];
     model [label="Classifier model\n(.joblib)", shape=cylinder, fillcolor="#FFFFFF", color="#2E7D32"];
-    transfer [label="6. transfer_eval\n(recall + bootstrap CI)", fillcolor="#DFF2E1", color="#2E7D32"];
+    transfer [label="7. transfer_eval\n(recall, precision, F1\n+ bootstrap CI)", fillcolor="#DFF2E1", color="#2E7D32"];
     results [label="results/ (each run with\ncommand, commit, packages)", shape=cylinder, fillcolor="#FFFFFF", color="#2E7D32"];
-    e3 [label="7. InContract-trained classifier,\nInLegalBERT baseline,\nfused evaluation (Sprint 2)", fillcolor="#FFFFFF", color="#777777", style="rounded,dashed"];
+    ls [label="Label Studio\n(kept for possible\nlater review)", fillcolor="#FFFFFF", color="#B8860B", style="rounded,dashed"];
+    e3 [label="8. InContract-trained classifier,\nInLegalBERT baseline,\nfused evaluation (Sprint 2)", fillcolor="#FFFFFF", color="#777777", style="rounded,dashed"];
   }
 
   subgraph cluster_app { label="LexFlow web application (Docker)"; style="rounded"; color="#2F6DB5"; fontsize=10;
@@ -33,12 +36,14 @@ digraph HLD {
   groq [label="Groq API\n(LLM gpt-oss-20b)", fillcolor="#EEEEEE", color="#777777"];
   user [label="User / study\nparticipant", shape=box, style="filled", fillcolor="#FFF4CC", color="#B8860B"];
 
-  src -> collect -> raw -> ls -> strip -> spans -> kappa -> results;
-  raw -> strip [style=dotted, label="hash check"];
+  src -> collect -> raw -> annot -> freeze -> spans -> kappa -> results;
+  raw -> freeze [style=dotted, label="hash check"];
+  spans -> adj [label="disagreements"]; adj -> adjd [label="decision files"];
+  raw -> ls [style=dashed, color="#B8860B"];
   cuad -> train -> model;
   train -> results;
-  model -> transfer; spans -> transfer; transfer -> results;
-  spans -> e3 [style=dashed, color="#777777"];
+  model -> transfer; adjd -> transfer; transfer -> results;
+  adjd -> e3 [style=dashed, color="#777777"];
   user -> fe -> api -> svc;
   svc -> db; svc -> files;
   svc -> groq [label="HTTPS"];
@@ -48,12 +53,12 @@ digraph HLD {
   subgraph cluster_legend { label="Legend"; style="rounded"; color="#BBBBBB"; fontsize=10;
     l1 [label="Existing LexFlow app\n(reused, approved by guide)", fillcolor="#DCEBFA", color="#2F6DB5", fontsize=8.5];
     l2 [label="Built in Sprint 1\n(scripts, tested)", fillcolor="#DFF2E1", color="#2E7D32", fontsize=8.5];
-    l3 [label="Manual step\n(done by the team)", fillcolor="#FFF4CC", color="#B8860B", fontsize=8.5];
+    l3 [label="Manual step\n(done by Mayank and Pranshu)", fillcolor="#FFF4CC", color="#B8860B", fontsize=8.5];
     l4 [label="External system\nor dataset", fillcolor="#EEEEEE", color="#777777", fontsize=8.5];
     l5 [label="Planned\n(Sprint 2-3)", fillcolor="#FFFFFF", color="#777777", style="rounded,dashed", fontsize=8.5];
     l6 [label="Data store", shape=cylinder, fillcolor="#FFFFFF", fontsize=8.5];
     l1 -> l2 -> l3 -> l4 -> l5 -> l6 [style=invis];
-    ln1 [label="solid arrow = data flow\ndotted = integrity check\ndashed = runtime load / planned", shape=plaintext, style="", fontsize=8.5];
+    ln1 [label="solid arrow = data flow\ndotted = integrity check\ndashed = runtime load / planned\nor kept for later", shape=plaintext, style="", fontsize=8.5];
     l6 -> ln1 [style=invis];
   }
 }

@@ -17,8 +17,8 @@ digraph DEP {
   groq [label="Groq cloud API\n(openai/gpt-oss-20b)", shape=box3d, style=filled, fillcolor="#EEEEEE"];
 
   subgraph cluster_lap { label="«device» Research laptop (MacBook Air M3, macOS 15.5)"; style=rounded; color="#2E7D32"; fontsize=10; bgcolor="#F6FBF6";
-    venv [label="Python 3.13 venv\nresearch/scripts, CodeCarbon", fillcolor="#DFF2E1", color="#2E7D32"];
-    lsn [label="Label Studio (local)\none account per annotator", fillcolor="#FFF4CC", color="#B8860B"];
+    venv [label="Python 3.13 venv\nresearch/scripts, research/annotation,\nCodeCarbon", fillcolor="#DFF2E1", color="#2E7D32"];
+    lsn [label="Label Studio (local)\nkept for possible later review", fillcolor="#FFFFFF", color="#B8860B", style="rounded,dashed"];
     raw [label="research/corpus/raw/\n(private, git-ignored)", shape=cylinder];
     repo [label="git working copy\n(branch sprint-1-setup)", shape=cylinder];
   }
@@ -32,9 +32,9 @@ digraph DEP {
   be -> db [label="SQL :5432"];
   be -> up;
   be -> groq [label="HTTPS"];
-  lsn -> raw [dir=both, label="reads text,\nexports JSON"];
+  lsn -> raw [dir=both, style=dashed, label="reads text,\nexports JSON"];
   venv -> raw;
-  venv -> repo [label="writes spans/,\npassages/, results/"];
+  venv -> repo [label="writes annotations/\n(no text), results/"];
   repo -> gh [label="git push (no raw\ntext, no .env)"];
   venv -> cuad [label="HTTPS download\n(training)"];
   venv -> gd [label="manual upload\nof .joblib", style=dashed];
@@ -45,7 +45,7 @@ digraph DEP {
     k3 [label="External node", shape=box3d, style=filled, fillcolor="#EEEEEE", fontsize=8];
     k4 [label="Artifact / process", fillcolor="#DCEBFA", color="#2F6DB5", fontsize=8];
     k5 [label="Storage", shape=cylinder, fontsize=8];
-    k6 [label="arrow = network or file\naccess (protocol:port)\ndashed = manual step", shape=plaintext, style="", fontsize=8];
+    k6 [label="arrow = network or file\naccess (protocol:port)\ndashed = manual step or\nkept for later", shape=plaintext, style="", fontsize=8];
     k1 -> k2 -> k3 -> k4 -> k5 -> k6 [style=invis];
   }
 }

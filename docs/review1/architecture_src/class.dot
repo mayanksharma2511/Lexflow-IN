@@ -34,30 +34,30 @@ digraph CLS {
    <TR><TD BGCOLOR="#2E7D32"><FONT COLOR="white"><B>SourceRecord</B> (sources.csv row)</FONT></TD></TR>
    <TR><TD ALIGN="LEFT">contract_id (key)<BR ALIGN="LEFT"/>contract_type<BR ALIGN="LEFT"/>source (URL)<BR ALIGN="LEFT"/>doc_kind: signed | standard_format<BR ALIGN="LEFT"/>date_collected<BR ALIGN="LEFT"/>anonymised: yes | no<BR ALIGN="LEFT"/>collected_by<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
   Spans [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" BGCOLOR="#DFF2E1" COLOR="#2E7D32">
-   <TR><TD BGCOLOR="#2E7D32"><FONT COLOR="white"><B>SpanFile</B> (spans/&lt;id&gt;.json)</FONT></TD></TR>
-   <TR><TD ALIGN="LEFT">contract_id<BR ALIGN="LEFT"/>text_sha256, text_length<BR ALIGN="LEFT"/>annotations: list of Annotation<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+   <TR><TD BGCOLOR="#2E7D32"><FONT COLOR="white"><B>AnnotationFile</B> (annotations/&lt;set&gt;/&lt;id&gt;.json)</FONT></TD></TR>
+   <TR><TD ALIGN="LEFT">set: annotator_1 | annotator_2 | adjudicated<BR ALIGN="LEFT"/>contract_id<BR ALIGN="LEFT"/>text_sha256, text_length<BR ALIGN="LEFT"/>records: list of Record<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
   Ann [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" BGCOLOR="#DFF2E1" COLOR="#2E7D32">
-   <TR><TD BGCOLOR="#2E7D32"><FONT COLOR="white"><B>Annotation</B></FONT></TD></TR>
-   <TR><TD ALIGN="LEFT">annotator (Label Studio user ID)<BR ALIGN="LEFT"/>completed_at<BR ALIGN="LEFT"/>spans: list of {start, end, label}<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+   <TR><TD BGCOLOR="#2E7D32"><FONT COLOR="white"><B>Record</B></FONT></TD></TR>
+   <TR><TD ALIGN="LEFT">clause_id (&lt;id&gt;-P001, ...)<BR ALIGN="LEFT"/>start, end (span offsets)<BR ALIGN="LEFT"/>labels: list of clause types (empty = no label)<BR ALIGN="LEFT"/>confidence: float?<BR ALIGN="LEFT"/>ambiguous: bool<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
   Pass [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" BGCOLOR="#DFF2E1" COLOR="#2E7D32">
-   <TR><TD BGCOLOR="#2E7D32"><FONT COLOR="white"><B>PassageFile</B> (passages/&lt;id&gt;.json)</FONT></TD></TR>
-   <TR><TD ALIGN="LEFT">contract_id<BR ALIGN="LEFT"/>text_sha256<BR ALIGN="LEFT"/>passages: list of {start, end}<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+   <TR><TD BGCOLOR="#2E7D32"><FONT COLOR="white"><B>Decision</B> (adjudication/decisions_&lt;date&gt;.csv row)</FONT></TD></TR>
+   <TR><TD ALIGN="LEFT">contract_id, clause_id, type<BR ALIGN="LEFT"/>annotator_1, annotator_2: yes | no<BR ALIGN="LEFT"/>decision: yes | no<BR ALIGN="LEFT"/>decided_by, note<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
   Map [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" BGCOLOR="#DFF2E1" COLOR="#2E7D32">
    <TR><TD BGCOLOR="#2E7D32"><FONT COLOR="white"><B>TypeMapping</B> (type_mapping.csv row)</FONT></TD></TR>
-   <TR><TD ALIGN="LEFT">incontract_type<BR ALIGN="LEFT"/>cuad_type<BR ALIGN="LEFT"/>status: shared | india_only | cuad_only | undecided<BR ALIGN="LEFT"/>reason<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+   <TR><TD ALIGN="LEFT">incontract_type<BR ALIGN="LEFT"/>cuad_type<BR ALIGN="LEFT"/>status: shared | india_only | cuad_only<BR ALIGN="LEFT"/>reason<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
   Run [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" BGCOLOR="#DFF2E1" COLOR="#2E7D32">
    <TR><TD BGCOLOR="#2E7D32"><FONT COLOR="white"><B>RunRecord</B> (results/&lt;name&gt;/&lt;time&gt;/run.json)</FONT></TD></TR>
    <TR><TD ALIGN="LEFT">command, folder<BR ALIGN="LEFT"/>start, end, exit code<BR ALIGN="LEFT"/>git commit, uncommitted files<BR ALIGN="LEFT"/>Python version, platform, packages<BR ALIGN="LEFT"/>+ output.txt and result files<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
-  Source -> Spans [arrowhead=none, taillabel="1", headlabel="0..1"];
+  Source -> Spans [arrowhead=none, taillabel="1", headlabel="0..3"];
   Spans -> Ann [dir=back, arrowtail=diamond, arrowhead=none, taillabel="1", headlabel="1..*"];
-  Source -> Pass [arrowhead=none, taillabel="1", headlabel="0..1"];
-  Spans -> Pass [style=dashed, label="same text_sha256", arrowhead=none];
+  Source -> Pass [arrowhead=none, taillabel="1", headlabel="0..*"];
+  Pass -> Spans [style=dashed, label="decides a disagreement\nin the adjudicated set", arrowhead=none];
   }
 
   subgraph cluster_legend { label="Legend (UML class notation)"; style=rounded; color="#BBBBBB"; fontsize=10;
     k1 [label=<<TABLE BORDER="1" CELLBORDER="0" BGCOLOR="#DCEBFA" COLOR="#2F6DB5"><TR><TD>App entity (SQLAlchemy table)</TD></TR></TABLE>>, fontsize=8];
     k2 [label=<<TABLE BORDER="1" CELLBORDER="0" BGCOLOR="#DFF2E1" COLOR="#2E7D32"><TR><TD>Research record (file)</TD></TR></TABLE>>, fontsize=8];
-    k3 [label="line = association, with multiplicity\n(1, 0..*, 0..1, 1..*)\nfilled diamond = composition\n(part deleted with whole)\ndashed line = must match\nPK / FK = primary / foreign key; ? = may be empty", fontsize=8];
+    k3 [label="line = association, with multiplicity\n(1, 0..*, 0..1, 1..*)\nfilled diamond = composition\n(part deleted with whole)\ndashed line = dependency\nPK / FK = primary / foreign key; ? = may be empty", fontsize=8];
     k1 -> k2 -> k3 [style=invis];
   }
 }
