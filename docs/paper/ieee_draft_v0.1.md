@@ -19,8 +19,8 @@ India-specific. Every contract was annotated in two independent annotation exerc
 Cohen's kappa 0.96 (95% CI 0.95–0.97), and disagreements were adjudicated. A CUAD-trained classifier, used
 without tuning, finds 76% (70–81) of contract-level clause occurrences on InContract against 85% (82–87) on CUAD's
 test contracts, a drop of 9 points (3–15). The drop is concentrated in Exclusivity, Insurance and Cap On
-Liability; inspection shows Indian drafting that expresses exclusivity as restrictions and limits liability
-through exemptions rather than caps. [Final sentence: release of corpus and code.]
+Liability; inspection of the missed clauses suggests Indian drafting that expresses exclusivity as restrictions
+and limits liability through exemptions rather than caps. [Final sentence: release of corpus and code.]
 
 ## I. Introduction [to write]
 - Problem: contract review in India; clause extraction tools trained on US data.
