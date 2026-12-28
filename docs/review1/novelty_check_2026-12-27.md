@@ -28,8 +28,9 @@ This work must be cited in the related work.
 - **ICAT (Indian Contracts in Adjudicated Texts), Hugging Face schematise/ICAT-version1, CC BY-SA 4.0:** contract
   clauses quoted in Indian court judgments (datasheet of 60), built with an automated pipeline. Judgment text, not
   agreements; no clause-type span labels on whole contracts.
-- **aniketh703/legal-contract-analyzer (GitHub):** CUAD-trained clause typing plus 151 hand-written Indian clauses
-  (3 types) and Indian Contract Act retrieval. Page could not be read in full on 27 Dec; no evaluation seen.
+- **aniketh703/legal-contract-analyzer (GitHub; project page aniketh.is-a.dev, 2025):** CUAD-trained clause
+  typing plus 151 hand-written Indian clauses (3 types) and Indian Contract Act retrieval with InLegalBERT, FAISS and
+  BM25. A software project; no transfer measurement on Indian contracts seen (checked again 28 Dec).
 - **LAUKIN (arXiv 2606.13184, June 2026):** already in our list. Clause-equivalence pairs across India, UK and
   Australia, not clause-type extraction.
 

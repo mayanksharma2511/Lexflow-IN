@@ -40,8 +40,8 @@ and limits liability through exemptions rather than caps. [Final sentence: relea
   data only and 0.78–0.81 with Indian clauses added. Ours differs in using CUAD's extraction task on whole
   contracts, span-level labels with inter-annotator agreement, several contract kinds and India-specific types.
 - **Base method.** LLM analysis of rental contract clauses [9]; we adopt its method on Indian agreements.
-- **LLM benchmarks on contracts.** ContractEval [10]; CLAUSE [11]. [Add Hamsini et al., COMPACT after
-  verification.]
+- **LLM benchmarks on contracts.** ContractEval [10]; CLAUSE [11]; COMPACT, clause-graph reasoning for
+  compliance over 633 contracts [13]. [Hamsini et al. (LNNS 1341) left out: not found on 28 Dec.]
 
 ## III. Corpus
 - Sources: public documents only — SEC EDGAR exhibits of Indian companies under Indian law (23), a lender's
@@ -135,20 +135,24 @@ India-specific types (not in CUAD; counted only): lock-in period 10 contracts, s
 
 ## VIII. Conclusion [to write]
 
-## References (checked 27–28 Dec unless marked)
+## References (all details checked 27–28 Dec 2026)
 [1] D. Hendrycks, C. Burns, A. Chen and S. Ball, "CUAD: An Expert-Annotated NLP Dataset for Legal Contract
     Review," NeurIPS Datasets and Benchmarks, 2021. arXiv:2103.06268.
-[2] D. Tuggener et al., "LEDGAR: A Large-Scale Multi-label Corpus for Text Classification of Legal Provisions in
-    Contracts," LREC 2020. [verify page numbers]
+[2] D. Tuggener, P. von Däniken, T. Peetz and M. Cieliebak, "LEDGAR: A Large-Scale Multi-label Corpus for Text
+    Classification of Legal Provisions in Contracts," in Proc. 12th Language Resources and Evaluation Conference
+    (LREC), Marseille, France, 2020, pp. 1235–1241.
 [3] I. Chalkidis et al., "LexGLUE: A Benchmark Dataset for Legal Language Understanding in English," ACL 2022.
-[4] ACORD: An Expert-Annotated Retrieval Dataset for Legal Contract Drafting, arXiv:2501.06582. [authors to add]
+[4] S. H. Wang, M. Zubkov, K. Fan, S. Harrell, Y. Sun, W. Chen, A. Plesner and R. Wattenhofer, "ACORD: An
+    Expert-Annotated Retrieval Dataset for Legal Contract Drafting," in Proc. 63rd Annual Meeting of the ACL
+    (Volume 1: Long Papers), Vienna, Austria, 2025, pp. 24739–24762, doi:10.18653/v1/2025.acl-long.1206.
 [5] S. Paul, A. Mandal, P. Goyal and S. Ghosh, "Pre-trained Language Models for the Legal Domain: A Case Study
     on Indian Law," ICAIL 2023. arXiv:2209.06049.
 [6] Schematise, "Indian Contracts in Adjudicated Texts (ICAT) version 1," Hugging Face dataset
     schematise/ICAT-version1, CC BY-SA 4.0.
-[7] "LAUKIN: A Multi-jurisdictional Common Law Contract Dataset," arXiv:2606.13184, June 2026. [authors to add]
-[8] M. Naskar, "Indian contract clause classifier (InLegalBERT)," Hugging Face model
-    Moinaknaskar/indian-contract-clause-classifier, no date given. [check date and author name before citing]
+[7] A. Singh, A. Joshi, J. Jiang, H.-Y. Paik and M. F. Cheong, "LAUKIN: A Multi-jurisdictional Common Law Contract
+    Dataset," arXiv:2606.13184, June 2026.
+[8] Moinaknaskar (Hugging Face user), "Indian contract clause classifier (InLegalBERT)," Hugging Face model
+    Moinaknaskar/indian-contract-clause-classifier, MIT licence, undated; accessed 27 Dec 2026.
 [9] V. Carneiro-Diaz, A. Grille-Zallas and D. Lage-Etchart, "Automated legal analysis of rental contract clauses
     using large language models," SoftwareX, vol. 31, 102337, 2025, doi:10.1016/j.softx.2025.102337.
 [10] S. Liu, Z. Li, R. Ma, H. Zhao and M. Du, "ContractEval: Benchmarking LLMs for Clause-Level Legal Risk
@@ -157,3 +161,6 @@ India-specific types (not in CUAD; counted only): lock-in period 10 contracts, s
     Auditing LLMs Legal Reasoning Capabilities," arXiv:2511.00340, 2025.
 [12] J. Cohen, "A coefficient of agreement for nominal scales," Educational and Psychological Measurement,
     vol. 20, no. 1, pp. 37–46, 1960.
+[13] A. Singh, D. Aggarwal, P. Bhagat, A. Khan, S. Malik and A. P. Azad, "COMPACT: Building Compliance Paralegals
+    via Clause Graph Reasoning over Contracts," in Proc. 19th Conf. European Chapter of the ACL (EACL), Volume 1:
+    Long Papers, Rabat, Morocco, 2026, pp. 8081–8112.
