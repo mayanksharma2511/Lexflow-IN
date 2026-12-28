@@ -71,5 +71,6 @@ Sprint 1: 20 Dec 2026 – 5 Jan 2027. All Review 1 work is finished by 5 Jan; 6�
 | Run transfer study on the annotations | US2.4 | Mayank | 30–31 Dec (done 26 Dec on the adjudicated labels: `research/results/transfer-incontract/2026-12-26T011552`; latest, on 27 contracts with precision and F1: `2026-12-26T031318`) |
 | Architecture, functional, test-case documents | — | Mayank (arch), Pranshu (functional) | 29 Dec – 2 Jan (done 27–29 Dec: Architecture draft 0.3, Functional document and test cases updated; final check in the 3–4 Jan docs pass) |
 | IEEE draft with real results | US5.1 | Both | 31 Dec – 3 Jan |
+| Final check of all Review I documents against the latest runs | — | Both | 3–4 Jan |
 | Retrospective, RRL declaration, deck, script | — | Both | 2–4 Jan |
 | Rehearsal; validation form signed by guide | — | Both | 4–5 Jan |
