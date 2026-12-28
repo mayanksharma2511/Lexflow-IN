@@ -9,7 +9,7 @@ digraph HLD {
   }
 
   subgraph cluster_research { label="Research pipeline (offline, on the research laptop)"; style="rounded"; color="#2E7D32"; fontsize=10;
-    collect [label="1. Collect, log and\nanonymise contracts", fillcolor="#FFF4CC", color="#B8860B"];
+    collect [label="1. Collect and log contracts;\nanonymise: script first pass,\nchecked by Pranshu,\npassed by Mayank", fillcolor="#FFF4CC:#DFF2E1", gradientangle=0, color="#B8860B"];
     raw [label="Anonymised text\n(raw/, git-ignored)", shape=cylinder, fillcolor="#FFFFFF", color="#2E7D32"];
     annot [label="2. Independent annotation\nAnnotator 1, Annotator 2\n(fixed instructions from\nguide v1.1, 20 clause types)", fillcolor="#DFF2E1", color="#2E7D32"];
     freeze [label="3. validate, freeze,\nexport without text", fillcolor="#DFF2E1", color="#2E7D32"];
@@ -54,10 +54,11 @@ digraph HLD {
     l1 [label="Existing LexFlow app\n(reused, approved by guide)", fillcolor="#DCEBFA", color="#2F6DB5", fontsize=8.5];
     l2 [label="Built in Sprint 1\n(scripts, tested)", fillcolor="#DFF2E1", color="#2E7D32", fontsize=8.5];
     l3 [label="Manual step\n(done by Mayank and Pranshu)", fillcolor="#FFF4CC", color="#B8860B", fontsize=8.5];
+    l3b [label="Tool-assisted step\n(script, then checked\nby Mayank and Pranshu)", fillcolor="#FFF4CC:#DFF2E1", gradientangle=0, color="#B8860B", fontsize=8.5];
     l4 [label="External system\nor dataset", fillcolor="#EEEEEE", color="#777777", fontsize=8.5];
     l5 [label="Planned\n(Sprint 2-3)", fillcolor="#FFFFFF", color="#777777", style="rounded,dashed", fontsize=8.5];
     l6 [label="Data store", shape=cylinder, fillcolor="#FFFFFF", fontsize=8.5];
-    l1 -> l2 -> l3 -> l4 -> l5 -> l6 [style=invis];
+    l1 -> l2 -> l3 -> l3b -> l4 -> l5 -> l6 [style=invis];
     ln1 [label="solid arrow = data flow\ndotted = integrity check\ndashed = runtime load / planned\nor kept for later", shape=plaintext, style="", fontsize=8.5];
     l6 -> ln1 [style=invis];
   }

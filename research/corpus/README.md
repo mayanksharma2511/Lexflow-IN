@@ -1,7 +1,8 @@
 # InContract corpus
 
-Only real, public contracts, one row per contract in `sources.csv`. The file starts empty: a row is added
-when a contract is actually collected.
+Only real, public contracts, one row per contract in `sources.csv`; a row is added only when a contract is actually
+collected. On 29 Dec 2026 it has 40 rows, 27 of them with `anonymised = yes` (counts by kind and source:
+`research/results/corpus-stats/2026-12-29T021423`).
 
 | Column | What to enter |
 |---|---|
@@ -157,12 +158,13 @@ contracts of 24 Dec 2026 (as revised on 26 Dec) and 12 for the 4 contracts clear
 
 `type_mapping.csv` relates InContract's 20 types to CUAD's 41 categories: `shared`, `india_only` or `cuad_only`,
 with a reason. The overlaps that were undecided were settled by the team's decisions of 22 Dec 2026 (annotation
-guide section 5, questions 1-4), and the reasons cite those questions. Whether
-a shared type actually occurs in Indian contracts is not known until contracts are labelled.
+guide section 5, questions 1-4), and the reasons cite those questions. All 14 shared types occur in the 27
+labelled contracts, in 2 to 27 contracts each (`research/results/transfer-incontract/2026-12-26T031318`).
 
 ## Label Studio
 
-Kept for possible later review; the 25 Dec 2026 adjudication was recorded in decisions.csv. One local Label Studio
+Kept for possible later review; it was not used for the adjudication, whose decisions (25 Dec 2026, revised and
+extended 26 Dec 2026) are in `decisions.csv` and `decisions_new_2026-12-26.csv` (see Adjudication). One local Label Studio
 on Mayank's laptop (http://localhost:8080, reachable from that laptop only, set up 22 Dec 2026), with one account each
 for Mayank and Pranshu and `label_studio_config.xml` in both projects:
 

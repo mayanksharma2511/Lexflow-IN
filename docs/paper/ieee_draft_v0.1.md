@@ -50,6 +50,8 @@ and limits liability through exemptions rather than caps. [Final sentence: relea
 - Kinds (27): leave-and-licence 5, lease 4, services 4, debenture subscription 3, government conditions of
   contract 3, supply 2, joint venture 2, employment 1, loan 1, software licence 1, shareholders' agreement 1.
   Signed 20, standard format 7.
+- Size: 186,093 words (anonymised texts split on white space) and 5,884 clauses; counts by kind and source in
+  research/results/corpus-stats/2026-12-29T021423.
 - Anonymisation: rules and per-contract check log (research/corpus/README.md); two-person check.
 - Annotation guide: 14 CUAD types with CUAD's definitions; 6 India-specific types (lock-in period, security
   deposit and refund, notice period, stamp duty and registration, arbitration seat and jurisdiction, Indian

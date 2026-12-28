@@ -35,10 +35,10 @@ Sprint 1 scope:
 - **E1 InContract v0.1** (owner: Pranshu): collect 40–60 real Indian lending, corporate and government agreements from public sources (20–25 Dec), annotation guide, independent annotation of every cleared contract by Annotator 1 and Annotator 2, compute Cohen's kappa, list disagreements for adjudication by Mayank and Pranshu (recorded in decisions.csv, 25 Dec 2026; Label Studio kept for possible later review).
 - **E2 Transfer study** (owner: Mayank): train the CUAD classifier, evaluate on the labelled Indian contracts, recall per clause type with bootstrap intervals; CUAD types with no Indian equivalent and India-specific types with no CUAD equivalent are reported separately, not forced.
 
-## Repo facts (verified 20 Dec 2026)
-- GitHub: https://github.com/mayanksharma2511/Lexflow-IN, HEAD 6a5f644 "README: CUAD evaluation results". Local copy at ~/lexflow-in matches HEAD with no uncommitted changes.
-- Not present locally yet: Python venv, `.env`, CUAD data (`backend/evaluation/data/`), trained model (`backend/ml/`).
-- Checked in a clean Python 3.13 environment: `pytest -q` → 44 passed; `ruff check .` → clean; `mypy` → no issues (87 files).
+## Repo facts (re-verified 29 Dec 2026)
+- GitHub: https://github.com/mayanksharma2511/Lexflow-IN. `main` (local and origin) is still at 6a5f644 "README: CUAD evaluation results"; Sprint 1 work is on branch `sprint-1-setup`.
+- Present locally, git-ignored: Python venv (`backend/venv`, Python 3.13.14), CUAD data (`backend/evaluation/data/`), trained model (`backend/ml/clause_classifier.joblib`). No `.env`.
+- Checked on 29 Dec 2026 in `backend/venv` (Python 3.13.14), from `backend/`: `pytest -q` → 44 passed (fresh SQLite database); `ruff check .` → clean; `mypy` → no issues (87 files). Research tests: see `docs/review1/test_runs/`.
 - Backend: FastAPI, SQLAlchemy, PostgreSQL (SQLite for tests), Groq LLM (`openai/gpt-oss-20b`), scikit-learn TF-IDF + logistic regression classifier (14 CUAD types), RapidFuzz quote grounding (exact or ≥90/100), PyMuPDF + Tesseract OCR. Frontend: React + TypeScript + Vite.
 - Key code: `backend/app/services/ai/` (clause_classifier.py, grounding.py, hybrid_nlp.py, llm_service.py), `backend/evaluation/` (cuad_eval.py, clause_classifier.py).
 
