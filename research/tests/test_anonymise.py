@@ -53,7 +53,7 @@ def test_signatures():
     ("Rent of Rs. 1,25,000/- (Rupees One Lakh Twenty Five Thousand only) per month",
      "Rent of [AMOUNT] ([AMOUNT]) per month"),
     ("a fee of INR 4,50,000 per year", "a fee of [AMOUNT] per year"),
-    ("US$ 21,000 per month (US Dollars Twenty One Thousand per month)", "[AMOUNT] per month ([AMOUNT])"),
+    ("US$ 23,400 per month (US Dollars Twenty Three Thousand Four Hundred per month)", "[AMOUNT] per month ([AMOUNT])"),
     ("a sum of 50,000/- per day", "a sum of [AMOUNT] per day"),
     ("Rs.65/- per sq. ft.", "[AMOUNT] per sq. ft."),
 ])
@@ -133,8 +133,8 @@ def test_locations_are_tagged_last_without_changing_address_tags():
 
 
 def test_amount_in_words_after_an_amount_tag_is_replaced():
-    text = ("a deposit of Rs. 4,36,250 (Forty-Four Lakh Thirty-Six Thousand Two Hundred and Fifty Only) and a fee of "
-            "Rs. -900,000 per month; the Zorvex (Plonk Holdings) clause stays.")
+    text = ("a deposit of Rs. 3,72,840 (Three Lakh Seventy-Two Thousand Eight Hundred and Forty Only) and a fee of "
+            "Rs. -730,000 per month; the Zorvex (Plonk Holdings) clause stays.")
     assert run(text)[0] == ("a deposit of [AMOUNT] ([AMOUNT]) and a fee of [AMOUNT] per month; "
                             "the Zorvex (Plonk Holdings) clause stays.")
 

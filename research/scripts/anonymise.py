@@ -194,7 +194,7 @@ def anonymise(text: str, people: list[str], addresses: list[str] | None = None, 
     sub(r"\((?:US\s+)?Dollars\b[^()]{3,250}\)", "([AMOUNT])", key="[AMOUNT]")
     sub(r"\bRupees\s+(?:[A-Z][a-z]+[\s-]+){1,12}(?:only|Only|ONLY)\b", "[AMOUNT]", flags=0)
     sub(r"\b\d{1,3}(?:,\d{2,3})+(?:\.\d+)?\s*/-", "[AMOUNT]")
-    # An amount in words in brackets right after an [AMOUNT] tag, e.g. "[AMOUNT] (Forty-Four Lakh ... Only)".
+    # An amount in words in brackets right after an [AMOUNT] tag, e.g. "[AMOUNT] (Three Lakh ... Only)".
     sub(rf"(\[AMOUNT\]\s*)\(\s*(?:(?:Rs\.?|Rupees|INR)\s*)?-?{NUMBER_WORD}(?:[\s,-]+{NUMBER_WORD})*\s*\.?\s*\)", r"\1([AMOUNT])", key="[AMOUNT]")
     # An amount in words right before a bracketed [AMOUNT], e.g. "one hundred dollars ([AMOUNT])".
     sub(rf"\b{AMOUNT_WORDS}\s+(?:US\s+)?(?:dollars|rupees)(?=\s*\(\s*\[AMOUNT\]\s*\))", "[AMOUNT]")
