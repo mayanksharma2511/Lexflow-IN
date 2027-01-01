@@ -54,7 +54,7 @@ digraph HLD {
     l1 [label="Existing LexFlow app\n(reused, approved by guide)", fillcolor="#DCEBFA", color="#2F6DB5", fontsize=8.5];
     l2 [label="Built in Sprint 1\n(scripts, tested)", fillcolor="#DFF2E1", color="#2E7D32", fontsize=8.5];
     l3 [label="Manual step\n(done by Mayank and Pranshu)", fillcolor="#FFF4CC", color="#B8860B", fontsize=8.5];
-    l3b [label="Tool-assisted step\n(script, then checked\nby Mayank and Pranshu)", fillcolor="#FFF4CC:#DFF2E1", gradientangle=0, color="#B8860B", fontsize=8.5];
+    l3b [label="Anonymisation step\n(script, then checked\nby Mayank and Pranshu)", fillcolor="#FFF4CC:#DFF2E1", gradientangle=0, color="#B8860B", fontsize=8.5];
     l4 [label="External system\nor dataset", fillcolor="#EEEEEE", color="#777777", fontsize=8.5];
     l5 [label="Planned\n(Sprint 2-3)", fillcolor="#FFFFFF", color="#777777", style="rounded,dashed", fontsize=8.5];
     l6 [label="Data store", shape=cylinder, fillcolor="#FFFFFF", fontsize=8.5];
